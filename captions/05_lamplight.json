@@ -1,0 +1,289 @@
+{
+ "song": "05_lamplight",
+ "title": "Lamplight (路灯下)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 159.68,
+ "key": "unclear",
+ "key_match": 0.691,
+ "key_runner_up": "D minor",
+ "tempo_bpm": 57.5,
+ "tempo_could_be_felt_at": 115.0,
+ "tempo_by_stretch": [
+  57.5,
+  57.5,
+  57.54
+ ],
+ "vocal_range": "A3 to A4",
+ "withheld_notes_needing_ear": [
+  57.46,
+  57.73,
+  58.05,
+  58.51,
+  59.46,
+  100.75,
+  100.91,
+  101.33,
+  101.78,
+  102.33,
+  102.62,
+  103.11,
+  103.77,
+  104.27,
+  107.57,
+  107.71,
+  108.1,
+  108.59,
+  132.59,
+  132.76,
+  133.14,
+  137.28,
+  137.46,
+  137.82,
+  141.03,
+  141.17,
+  141.3,
+  141.55,
+  142.02
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, slow tempo, piano, upright bass, brushed drums, muted trumpet, noir, melancholic, vintage 1920s",
+ "events": [
+  {
+   "t": 6.19,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 6.24,
+   "lane": "lyric",
+   "zh": "路灯下 雨丝飘飘",
+   "en": "Under the streetlamp, thin rain drifts"
+  },
+  {
+   "t": 6.54,
+   "lane": "vocal",
+   "text": "A4, her highest note of the song"
+  },
+  {
+   "t": 22.83,
+   "lane": "lyric",
+   "zh": "旧街上 人影寥寥",
+   "en": "hardly anyone left on the old street"
+  },
+  {
+   "t": 29.55,
+   "lane": "lyric",
+   "zh": "你说过 八点来找",
+   "en": "You said you'd come find me at eight"
+  },
+  {
+   "t": 32.68,
+   "lane": "lyric",
+   "zh": "钟声响了 你没来到",
+   "en": "The clock struck, and you didn't come"
+  },
+  {
+   "t": 37.6,
+   "lane": "music",
+   "text": "drums and bass enter"
+  },
+  {
+   "t": 40.05,
+   "lane": "music",
+   "text": "[chorus] 5 dB louder than the last section"
+  },
+  {
+   "t": 40.1,
+   "lane": "lyric",
+   "zh": "路灯下 我在等你",
+   "en": "Under the streetlamp, I'm waiting for you"
+  },
+  {
+   "t": 44.12,
+   "lane": "lyric",
+   "zh": "等一句 迟来的消息",
+   "en": "waiting for one late word from you"
+  },
+  {
+   "t": 48.28,
+   "lane": "lyric",
+   "zh": "雨停了 心还在下雨",
+   "en": "The rain has stopped, and my heart's still raining"
+  },
+  {
+   "t": 52.43,
+   "lane": "lyric",
+   "zh": "路灯下 我在等你",
+   "en": "Under the streetlamp, I'm waiting for you"
+  },
+  {
+   "t": 62.81,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 62.86,
+   "lane": "lyric",
+   "zh": "咖啡凉了 烟也灭了",
+   "en": "The coffee's cold, the cigarette's out"
+  },
+  {
+   "t": 63.1,
+   "lane": "music",
+   "text": "drums and bass stop"
+  },
+  {
+   "t": 66.85,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 69.35,
+   "lane": "lyric",
+   "zh": "那首老歌 谁在唱着",
+   "en": "Who's that singing the old song?"
+  },
+  {
+   "t": 74.35,
+   "lane": "lyric",
+   "zh": "我把思念 折成小船",
+   "en": "I fold my missing you into a paper boat",
+   "heard": "我把思念这只小船"
+  },
+  {
+   "t": 76.94,
+   "lane": "lyric",
+   "zh": "放在水里 随它漂着",
+   "en": "and set it on the water to go where it goes",
+   "heard": "放在水里随它飘着"
+  },
+  {
+   "t": 81.81,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 81.86,
+   "lane": "lyric",
+   "zh": "路灯下 我在等你",
+   "en": "Under the streetlamp, I'm waiting for you"
+  },
+  {
+   "t": 85.85,
+   "lane": "lyric",
+   "zh": "等一句 迟来的消息",
+   "en": "waiting for one late word from you"
+  },
+  {
+   "t": 90.01,
+   "lane": "lyric",
+   "zh": "雨停了 心还在下雨",
+   "en": "The rain has stopped, and my heart's still raining"
+  },
+  {
+   "t": 94.18,
+   "lane": "lyric",
+   "zh": "路灯下 我在等你",
+   "en": "Under the streetlamp, I'm waiting for you"
+  },
+  {
+   "t": 99.12,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 99.17,
+   "lane": "lyric",
+   "zh": "Don't keep me waiting all night long",
+   "en": "Don't keep me waiting all night long",
+   "approx": true
+  },
+  {
+   "t": 108.94,
+   "lane": "lyric",
+   "zh": "我的歌 快要唱完",
+   "en": "my song is nearly over"
+  },
+  {
+   "t": 112.46,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 112.51,
+   "lane": "lyric",
+   "zh": "路灯下 我在等你",
+   "en": "Under the streetlamp, I'm waiting for you"
+  },
+  {
+   "t": 113.0,
+   "lane": "music",
+   "text": "drums stop"
+  },
+  {
+   "t": 116.95,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 119.25,
+   "lane": "lyric",
+   "zh": "等一句 迟来的消息",
+   "en": "waiting for one late word from you",
+   "heard": "弹一曲迟来的消息"
+  },
+  {
+   "t": 123.42,
+   "lane": "lyric",
+   "zh": "雨停了 心还在下雨",
+   "en": "The rain has stopped, and my heart's still raining"
+  },
+  {
+   "t": 127.58,
+   "lane": "lyric",
+   "zh": "路灯下 我在等你",
+   "en": "Under the streetlamp, I'm waiting for you"
+  },
+  {
+   "t": 132.35,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 142.15,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 142.2,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 145.14,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 145.19,
+   "lane": "lyric",
+   "zh": "路灯下",
+   "en": "Under the streetlamp"
+  },
+  {
+   "t": 148.57,
+   "lane": "lyric",
+   "zh": "我在等你",
+   "en": "I'm waiting for you"
+  },
+  {
+   "t": 150.35,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 159.63,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

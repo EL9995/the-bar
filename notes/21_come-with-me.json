@@ -1,0 +1,1537 @@
+{
+ "song": "21_come-with-me",
+ "stem": "songs/21_come-with-me/stems/vocals_dry.wav",
+ "bpm": 123.0,
+ "tuning_offset_st": 0.013,
+ "key": "A# major",
+ "tonic_pc": 10,
+ "mode": "major",
+ "key_corr": 0.878,
+ "pc_hist_s": [
+  7.8,
+  1.6,
+  9.3,
+  4.2,
+  0.4,
+  9.3,
+  0.0,
+  2.3,
+  0.0,
+  2.9,
+  9.4,
+  0.2
+ ],
+ "voiced_frac": 0.488,
+ "n_phrases": 16,
+ "n_notes": 178,
+ "range_midi": [
+  53,
+  70
+ ],
+ "phrases": [
+  {
+   "t": 8.83,
+   "end": 14.57,
+   "notes": [
+    {
+     "t": 8.83,
+     "dur": 0.13,
+     "midi_f": 53.14,
+     "midi": 53,
+     "beats": 0.27,
+     "gap_after": 0.12
+    },
+    {
+     "t": 9.08,
+     "dur": 0.12,
+     "midi_f": 60.0,
+     "midi": 60,
+     "beats": 0.25,
+     "gap_after": -0.0
+    },
+    {
+     "t": 9.2,
+     "dur": 0.32,
+     "midi_f": 62.02,
+     "midi": 62,
+     "beats": 0.66,
+     "gap_after": 0.0
+    },
+    {
+     "t": 9.52,
+     "dur": 0.18,
+     "midi_f": 60.72,
+     "midi": 61,
+     "beats": 0.37,
+     "gap_after": -0.0
+    },
+    {
+     "t": 9.7,
+     "dur": 0.24,
+     "midi_f": 61.93,
+     "midi": 62,
+     "beats": 0.49,
+     "gap_after": 0.11
+    },
+    {
+     "t": 10.05,
+     "dur": 0.13,
+     "midi_f": 60.64,
+     "midi": 61,
+     "beats": 0.27,
+     "gap_after": -0.0
+    },
+    {
+     "t": 10.18,
+     "dur": 0.21,
+     "midi_f": 61.85,
+     "midi": 62,
+     "beats": 0.43,
+     "gap_after": 0.02
+    },
+    {
+     "t": 10.41,
+     "dur": 0.21,
+     "midi_f": 61.07,
+     "midi": 61,
+     "beats": 0.43,
+     "gap_after": 0.16
+    },
+    {
+     "t": 10.78,
+     "dur": 0.47,
+     "midi_f": 57.89,
+     "midi": 58,
+     "beats": 0.96,
+     "gap_after": 0.0
+    },
+    {
+     "t": 11.25,
+     "dur": 0.08,
+     "midi_f": 56.67,
+     "midi": 57,
+     "beats": 0.16,
+     "gap_after": 0.16
+    },
+    {
+     "t": 11.49,
+     "dur": 0.34,
+     "midi_f": 58.02,
+     "midi": 58,
+     "beats": 0.7,
+     "gap_after": 0.14
+    },
+    {
+     "t": 11.97,
+     "dur": 0.24,
+     "midi_f": 57.9,
+     "midi": 58,
+     "beats": 0.49,
+     "gap_after": 0.0
+    },
+    {
+     "t": 12.21,
+     "dur": 0.25,
+     "midi_f": 60.07,
+     "midi": 60,
+     "beats": 0.51,
+     "gap_after": 0.0
+    },
+    {
+     "t": 12.46,
+     "dur": 0.21,
+     "midi_f": 61.94,
+     "midi": 62,
+     "beats": 0.43,
+     "gap_after": 0.05
+    },
+    {
+     "t": 12.72,
+     "dur": 0.12,
+     "midi_f": 67.22,
+     "midi": 67,
+     "beats": 0.25,
+     "gap_after": -0.0
+    },
+    {
+     "t": 12.84,
+     "dur": 0.24,
+     "midi_f": 68.95,
+     "midi": 69,
+     "beats": 0.49,
+     "gap_after": 0.1
+    },
+    {
+     "t": 13.18,
+     "dur": 0.94,
+     "midi_f": 65.03,
+     "midi": 65,
+     "beats": 1.93,
+     "gap_after": 0.07
+    },
+    {
+     "t": 14.19,
+     "dur": 0.12,
+     "midi_f": 60.44,
+     "midi": 60,
+     "beats": 0.25,
+     "gap_after": 0.0
+    },
+    {
+     "t": 14.31,
+     "dur": 0.26,
+     "midi_f": 61.98,
+     "midi": 62,
+     "beats": 0.53
+    }
+   ]
+  },
+  {
+   "t": 15.84,
+   "end": 18.05,
+   "notes": [
+    {
+     "t": 15.84,
+     "dur": 0.11,
+     "midi_f": 60.37,
+     "midi": 60,
+     "beats": 0.23,
+     "gap_after": -0.0
+    },
+    {
+     "t": 15.95,
+     "dur": 0.15,
+     "midi_f": 61.67,
+     "midi": 62,
+     "beats": 0.31,
+     "gap_after": 0.03
+    },
+    {
+     "t": 16.13,
+     "dur": 0.22,
+     "midi_f": 63.02,
+     "midi": 63,
+     "beats": 0.45,
+     "gap_after": 0.0
+    },
+    {
+     "t": 16.35,
+     "dur": 0.16,
+     "midi_f": 64.97,
+     "midi": 65,
+     "beats": 0.33,
+     "gap_after": 0.09
+    },
+    {
+     "t": 16.6,
+     "dur": 0.13,
+     "midi_f": 63.57,
+     "midi": 64,
+     "beats": 0.27,
+     "gap_after": -0.0
+    },
+    {
+     "t": 16.73,
+     "dur": 0.33,
+     "midi_f": 64.94,
+     "midi": 65,
+     "beats": 0.68,
+     "gap_after": 0.02
+    },
+    {
+     "t": 17.08,
+     "dur": 0.24,
+     "midi_f": 62.96,
+     "midi": 63,
+     "beats": 0.49,
+     "gap_after": 0.0
+    },
+    {
+     "t": 17.32,
+     "dur": 0.11,
+     "midi_f": 61.39,
+     "midi": 61,
+     "beats": 0.23,
+     "gap_after": -0.0
+    },
+    {
+     "t": 17.43,
+     "dur": 0.62,
+     "midi_f": 63.03,
+     "midi": 63,
+     "beats": 1.27
+    }
+   ]
+  },
+  {
+   "t": 19.01,
+   "end": 21.41,
+   "notes": [
+    {
+     "t": 19.01,
+     "dur": 0.25,
+     "midi_f": 61.97,
+     "midi": 62,
+     "beats": 0.51,
+     "gap_after": 0.0
+    },
+    {
+     "t": 19.26,
+     "dur": 0.26,
+     "midi_f": 62.81,
+     "midi": 63,
+     "beats": 0.53,
+     "gap_after": -0.0
+    },
+    {
+     "t": 19.52,
+     "dur": 0.21,
+     "midi_f": 62.01,
+     "midi": 62,
+     "beats": 0.43,
+     "gap_after": 0.0
+    },
+    {
+     "t": 19.73,
+     "dur": 0.28,
+     "midi_f": 62.91,
+     "midi": 63,
+     "beats": 0.57,
+     "gap_after": 0.0
+    },
+    {
+     "t": 20.01,
+     "dur": 0.13,
+     "midi_f": 61.98,
+     "midi": 62,
+     "beats": 0.27,
+     "gap_after": 0.09
+    },
+    {
+     "t": 20.23,
+     "dur": 0.17,
+     "midi_f": 63.02,
+     "midi": 63,
+     "beats": 0.35,
+     "gap_after": 0.1
+    },
+    {
+     "t": 20.5,
+     "dur": 0.1,
+     "midi_f": 60.48,
+     "midi": 60,
+     "beats": 0.21,
+     "gap_after": 0.0
+    },
+    {
+     "t": 20.6,
+     "dur": 0.21,
+     "midi_f": 61.95,
+     "midi": 62,
+     "beats": 0.43,
+     "gap_after": 0.16
+    },
+    {
+     "t": 20.97,
+     "dur": 0.44,
+     "midi_f": 59.96,
+     "midi": 60,
+     "beats": 0.9
+    }
+   ]
+  },
+  {
+   "t": 23.82,
+   "end": 26.49,
+   "notes": [
+    {
+     "t": 23.82,
+     "dur": 0.12,
+     "midi_f": 60.06,
+     "midi": 60,
+     "beats": 0.25,
+     "gap_after": 0.0
+    },
+    {
+     "t": 23.94,
+     "dur": 0.15,
+     "midi_f": 61.66,
+     "midi": 62,
+     "beats": 0.31,
+     "gap_after": -0.0
+    },
+    {
+     "t": 24.09,
+     "dur": 0.15,
+     "midi_f": 60.03,
+     "midi": 60,
+     "beats": 0.31,
+     "gap_after": 0.09
+    },
+    {
+     "t": 24.33,
+     "dur": 0.43,
+     "midi_f": 58.09,
+     "midi": 58,
+     "beats": 0.88,
+     "gap_after": 0.04
+    },
+    {
+     "t": 24.8,
+     "dur": 0.12,
+     "midi_f": 60.2,
+     "midi": 60,
+     "beats": 0.25,
+     "gap_after": 0.0
+    },
+    {
+     "t": 24.92,
+     "dur": 0.13,
+     "midi_f": 61.9,
+     "midi": 62,
+     "beats": 0.27,
+     "gap_after": -0.0
+    },
+    {
+     "t": 25.05,
+     "dur": 0.13,
+     "midi_f": 60.02,
+     "midi": 60,
+     "beats": 0.27,
+     "gap_after": 0.12
+    },
+    {
+     "t": 25.3,
+     "dur": 0.34,
+     "midi_f": 57.93,
+     "midi": 58,
+     "beats": 0.7,
+     "gap_after": 0.13
+    },
+    {
+     "t": 25.77,
+     "dur": 0.11,
+     "midi_f": 60.21,
+     "midi": 60,
+     "beats": 0.23,
+     "gap_after": -0.0
+    },
+    {
+     "t": 25.88,
+     "dur": 0.18,
+     "midi_f": 61.94,
+     "midi": 62,
+     "beats": 0.37,
+     "gap_after": -0.0
+    },
+    {
+     "t": 26.06,
+     "dur": 0.17,
+     "midi_f": 59.81,
+     "midi": 60,
+     "beats": 0.35,
+     "gap_after": 0.0
+    },
+    {
+     "t": 26.23,
+     "dur": 0.26,
+     "midi_f": 58.17,
+     "midi": 58,
+     "beats": 0.53
+    }
+   ]
+  },
+  {
+   "t": 26.74,
+   "end": 32.33,
+   "notes": [
+    {
+     "t": 26.74,
+     "dur": 0.1,
+     "midi_f": 60.22,
+     "midi": 60,
+     "beats": 0.21,
+     "gap_after": 0.0
+    },
+    {
+     "t": 26.84,
+     "dur": 0.16,
+     "midi_f": 61.96,
+     "midi": 62,
+     "beats": 0.33,
+     "gap_after": 0.0
+    },
+    {
+     "t": 27.0,
+     "dur": 0.18,
+     "midi_f": 60.23,
+     "midi": 60,
+     "beats": 0.37,
+     "gap_after": -0.0
+    },
+    {
+     "t": 27.18,
+     "dur": 0.59,
+     "midi_f": 58.04,
+     "midi": 58,
+     "beats": 1.21,
+     "gap_after": 0.13
+    },
+    {
+     "t": 27.9,
+     "dur": 0.52,
+     "midi_f": 65.01,
+     "midi": 65,
+     "beats": 1.07,
+     "gap_after": 0.0
+    },
+    {
+     "t": 28.42,
+     "dur": 0.09,
+     "midi_f": 66.55,
+     "midi": 67,
+     "beats": 0.18,
+     "gap_after": -0.0
+    },
+    {
+     "t": 28.51,
+     "dur": 0.33,
+     "midi_f": 69.0,
+     "midi": 69,
+     "beats": 0.68,
+     "gap_after": 0.08
+    },
+    {
+     "t": 28.92,
+     "dur": 0.76,
+     "midi_f": 65.02,
+     "midi": 65,
+     "beats": 1.56,
+     "gap_after": 0.19
+    },
+    {
+     "t": 29.87,
+     "dur": 0.45,
+     "midi_f": 65.04,
+     "midi": 65,
+     "beats": 0.92,
+     "gap_after": 0.05
+    },
+    {
+     "t": 30.37,
+     "dur": 0.14,
+     "midi_f": 67.37,
+     "midi": 67,
+     "beats": 0.29,
+     "gap_after": 0.0
+    },
+    {
+     "t": 30.51,
+     "dur": 0.35,
+     "midi_f": 69.0,
+     "midi": 69,
+     "beats": 0.72,
+     "gap_after": -0.0
+    },
+    {
+     "t": 30.86,
+     "dur": 0.74,
+     "midi_f": 65.0,
+     "midi": 65,
+     "beats": 1.52,
+     "gap_after": 0.0
+    },
+    {
+     "t": 31.6,
+     "dur": 0.24,
+     "midi_f": 66.94,
+     "midi": 67,
+     "beats": 0.49,
+     "gap_after": -0.0
+    },
+    {
+     "t": 31.84,
+     "dur": 0.12,
+     "midi_f": 65.2,
+     "midi": 65,
+     "beats": 0.25,
+     "gap_after": 0.0
+    },
+    {
+     "t": 31.96,
+     "dur": 0.11,
+     "midi_f": 66.89,
+     "midi": 67,
+     "beats": 0.23,
+     "gap_after": -0.0
+    },
+    {
+     "t": 32.07,
+     "dur": 0.26,
+     "midi_f": 62.98,
+     "midi": 63,
+     "beats": 0.53
+    }
+   ]
+  },
+  {
+   "t": 35.46,
+   "end": 36.63,
+   "notes": [
+    {
+     "t": 35.46,
+     "dur": 0.11,
+     "midi_f": 59.91,
+     "midi": 60,
+     "beats": 0.23,
+     "gap_after": -0.0
+    },
+    {
+     "t": 35.57,
+     "dur": 0.19,
+     "midi_f": 61.93,
+     "midi": 62,
+     "beats": 0.39,
+     "gap_after": -0.0
+    },
+    {
+     "t": 35.76,
+     "dur": 0.15,
+     "midi_f": 62.99,
+     "midi": 63,
+     "beats": 0.31,
+     "gap_after": -0.0
+    },
+    {
+     "t": 35.91,
+     "dur": 0.15,
+     "midi_f": 60.7,
+     "midi": 61,
+     "beats": 0.31,
+     "gap_after": 0.0
+    },
+    {
+     "t": 36.06,
+     "dur": 0.19,
+     "midi_f": 61.99,
+     "midi": 62,
+     "beats": 0.39,
+     "gap_after": -0.0
+    },
+    {
+     "t": 36.25,
+     "dur": 0.12,
+     "midi_f": 62.96,
+     "midi": 63,
+     "beats": 0.25,
+     "gap_after": -0.0
+    },
+    {
+     "t": 36.37,
+     "dur": 0.12,
+     "midi_f": 61.16,
+     "midi": 61,
+     "beats": 0.25,
+     "gap_after": 0.0
+    },
+    {
+     "t": 36.49,
+     "dur": 0.14,
+     "midi_f": 60.21,
+     "midi": 60,
+     "beats": 0.29
+    }
+   ]
+  },
+  {
+   "t": 40.04,
+   "end": 45.2,
+   "notes": [
+    {
+     "t": 40.04,
+     "dur": 0.13,
+     "midi_f": 60.84,
+     "midi": 61,
+     "beats": 0.27,
+     "gap_after": 0.0
+    },
+    {
+     "t": 40.17,
+     "dur": 0.12,
+     "midi_f": 61.95,
+     "midi": 62,
+     "beats": 0.25,
+     "gap_after": 0.01
+    },
+    {
+     "t": 40.3,
+     "dur": 0.46,
+     "midi_f": 60.04,
+     "midi": 60,
+     "beats": 0.94,
+     "gap_after": 0.0
+    },
+    {
+     "t": 40.76,
+     "dur": 0.5,
+     "midi_f": 58.01,
+     "midi": 58,
+     "beats": 1.03,
+     "gap_after": 0.0
+    },
+    {
+     "t": 41.26,
+     "dur": 0.13,
+     "midi_f": 59.95,
+     "midi": 60,
+     "beats": 0.27,
+     "gap_after": 0.11
+    },
+    {
+     "t": 41.5,
+     "dur": 0.11,
+     "midi_f": 60.43,
+     "midi": 60,
+     "beats": 0.23,
+     "gap_after": -0.0
+    },
+    {
+     "t": 41.61,
+     "dur": 0.12,
+     "midi_f": 61.77,
+     "midi": 62,
+     "beats": 0.25,
+     "gap_after": 0.08
+    },
+    {
+     "t": 41.81,
+     "dur": 0.76,
+     "midi_f": 62.03,
+     "midi": 62,
+     "beats": 1.56,
+     "gap_after": 0.15
+    },
+    {
+     "t": 42.72,
+     "dur": 0.12,
+     "midi_f": 67.47,
+     "midi": 67,
+     "beats": 0.25,
+     "gap_after": 0.0
+    },
+    {
+     "t": 42.84,
+     "dur": 0.3,
+     "midi_f": 69.02,
+     "midi": 69,
+     "beats": 0.62,
+     "gap_after": 0.07
+    },
+    {
+     "t": 43.21,
+     "dur": 0.38,
+     "midi_f": 70.0,
+     "midi": 70,
+     "beats": 0.78,
+     "gap_after": 0.08
+    },
+    {
+     "t": 43.67,
+     "dur": 0.17,
+     "midi_f": 67.4,
+     "midi": 67,
+     "beats": 0.35,
+     "gap_after": 0.0
+    },
+    {
+     "t": 43.84,
+     "dur": 0.42,
+     "midi_f": 68.97,
+     "midi": 69,
+     "beats": 0.86,
+     "gap_after": 0.1
+    },
+    {
+     "t": 44.36,
+     "dur": 0.84,
+     "midi_f": 64.99,
+     "midi": 65,
+     "beats": 1.72
+    }
+   ]
+  },
+  {
+   "t": 46.76,
+   "end": 48.23,
+   "notes": [
+    {
+     "t": 46.76,
+     "dur": 0.1,
+     "midi_f": 59.01,
+     "midi": 59,
+     "beats": 0.21,
+     "gap_after": 0.0
+    },
+    {
+     "t": 46.86,
+     "dur": 0.07,
+     "midi_f": 60.18,
+     "midi": 60,
+     "beats": 0.14,
+     "gap_after": 0.0
+    },
+    {
+     "t": 46.93,
+     "dur": 0.24,
+     "midi_f": 61.94,
+     "midi": 62,
+     "beats": 0.49,
+     "gap_after": 0.0
+    },
+    {
+     "t": 47.17,
+     "dur": 0.2,
+     "midi_f": 63.0,
+     "midi": 63,
+     "beats": 0.41,
+     "gap_after": 0.2
+    },
+    {
+     "t": 47.57,
+     "dur": 0.13,
+     "midi_f": 63.26,
+     "midi": 63,
+     "beats": 0.27,
+     "gap_after": 0.0
+    },
+    {
+     "t": 47.7,
+     "dur": 0.3,
+     "midi_f": 64.97,
+     "midi": 65,
+     "beats": 0.62,
+     "gap_after": -0.0
+    },
+    {
+     "t": 48.0,
+     "dur": 0.23,
+     "midi_f": 63.65,
+     "midi": 64,
+     "beats": 0.47
+    }
+   ]
+  },
+  {
+   "t": 48.76,
+   "end": 50.17,
+   "notes": [
+    {
+     "t": 48.76,
+     "dur": 0.11,
+     "midi_f": 60.84,
+     "midi": 61,
+     "beats": 0.23,
+     "gap_after": -0.0
+    },
+    {
+     "t": 48.87,
+     "dur": 0.23,
+     "midi_f": 62.01,
+     "midi": 62,
+     "beats": 0.47,
+     "gap_after": 0.0
+    },
+    {
+     "t": 49.1,
+     "dur": 0.26,
+     "midi_f": 62.93,
+     "midi": 63,
+     "beats": 0.53,
+     "gap_after": 0.13
+    },
+    {
+     "t": 49.49,
+     "dur": 0.13,
+     "midi_f": 63.26,
+     "midi": 63,
+     "beats": 0.27,
+     "gap_after": -0.0
+    },
+    {
+     "t": 49.62,
+     "dur": 0.55,
+     "midi_f": 64.99,
+     "midi": 65,
+     "beats": 1.13
+    }
+   ]
+  },
+  {
+   "t": 50.46,
+   "end": 54.38,
+   "notes": [
+    {
+     "t": 50.46,
+     "dur": 0.11,
+     "midi_f": 58.1,
+     "midi": 58,
+     "beats": 0.23,
+     "gap_after": 0.12
+    },
+    {
+     "t": 50.69,
+     "dur": 0.24,
+     "midi_f": 58.14,
+     "midi": 58,
+     "beats": 0.49,
+     "gap_after": 0.0
+    },
+    {
+     "t": 50.93,
+     "dur": 0.25,
+     "midi_f": 60.02,
+     "midi": 60,
+     "beats": 0.51,
+     "gap_after": 0.0
+    },
+    {
+     "t": 51.18,
+     "dur": 0.23,
+     "midi_f": 61.99,
+     "midi": 62,
+     "beats": 0.47,
+     "gap_after": -0.0
+    },
+    {
+     "t": 51.41,
+     "dur": 0.17,
+     "midi_f": 60.48,
+     "midi": 60,
+     "beats": 0.35,
+     "gap_after": 0.0
+    },
+    {
+     "t": 51.58,
+     "dur": 0.79,
+     "midi_f": 61.98,
+     "midi": 62,
+     "beats": 1.62,
+     "gap_after": 0.03
+    },
+    {
+     "t": 52.4,
+     "dur": 0.15,
+     "midi_f": 60.51,
+     "midi": 60,
+     "beats": 0.31,
+     "gap_after": -0.0
+    },
+    {
+     "t": 52.55,
+     "dur": 0.34,
+     "midi_f": 62.07,
+     "midi": 62,
+     "beats": 0.7,
+     "gap_after": 0.0
+    },
+    {
+     "t": 52.89,
+     "dur": 0.24,
+     "midi_f": 62.96,
+     "midi": 63,
+     "beats": 0.49,
+     "gap_after": 0.0
+    },
+    {
+     "t": 53.13,
+     "dur": 0.12,
+     "midi_f": 60.99,
+     "midi": 61,
+     "beats": 0.25,
+     "gap_after": -0.0
+    },
+    {
+     "t": 53.25,
+     "dur": 0.2,
+     "midi_f": 62.15,
+     "midi": 62,
+     "beats": 0.41,
+     "gap_after": 0.0
+    },
+    {
+     "t": 53.45,
+     "dur": 0.93,
+     "midi_f": 60.01,
+     "midi": 60,
+     "beats": 1.91
+    }
+   ]
+  },
+  {
+   "t": 54.8,
+   "end": 63.3,
+   "notes": [
+    {
+     "t": 54.8,
+     "dur": 0.11,
+     "midi_f": 60.3,
+     "midi": 60,
+     "beats": 0.23,
+     "gap_after": -0.0
+    },
+    {
+     "t": 54.91,
+     "dur": 0.16,
+     "midi_f": 61.78,
+     "midi": 62,
+     "beats": 0.33,
+     "gap_after": 0.0
+    },
+    {
+     "t": 55.07,
+     "dur": 0.13,
+     "midi_f": 59.9,
+     "midi": 60,
+     "beats": 0.27,
+     "gap_after": 0.08
+    },
+    {
+     "t": 55.28,
+     "dur": 0.43,
+     "midi_f": 58.02,
+     "midi": 58,
+     "beats": 0.88,
+     "gap_after": 0.05
+    },
+    {
+     "t": 55.76,
+     "dur": 0.11,
+     "midi_f": 60.06,
+     "midi": 60,
+     "beats": 0.23,
+     "gap_after": -0.0
+    },
+    {
+     "t": 55.87,
+     "dur": 0.14,
+     "midi_f": 61.84,
+     "midi": 62,
+     "beats": 0.29,
+     "gap_after": 0.0
+    },
+    {
+     "t": 56.01,
+     "dur": 0.1,
+     "midi_f": 60.13,
+     "midi": 60,
+     "beats": 0.21,
+     "gap_after": 0.0
+    },
+    {
+     "t": 56.11,
+     "dur": 0.07,
+     "midi_f": 56.89,
+     "midi": 57,
+     "beats": 0.14,
+     "gap_after": 0.08
+    },
+    {
+     "t": 56.26,
+     "dur": 0.42,
+     "midi_f": 58.05,
+     "midi": 58,
+     "beats": 0.86,
+     "gap_after": 0.07
+    },
+    {
+     "t": 56.75,
+     "dur": 0.09,
+     "midi_f": 60.22,
+     "midi": 60,
+     "beats": 0.18,
+     "gap_after": 0.0
+    },
+    {
+     "t": 56.84,
+     "dur": 0.17,
+     "midi_f": 62.03,
+     "midi": 62,
+     "beats": 0.35,
+     "gap_after": -0.0
+    },
+    {
+     "t": 57.01,
+     "dur": 0.19,
+     "midi_f": 60.05,
+     "midi": 60,
+     "beats": 0.39,
+     "gap_after": 0.0
+    },
+    {
+     "t": 57.2,
+     "dur": 0.3,
+     "midi_f": 57.92,
+     "midi": 58,
+     "beats": 0.62,
+     "gap_after": 0.2
+    },
+    {
+     "t": 57.7,
+     "dur": 0.1,
+     "midi_f": 60.1,
+     "midi": 60,
+     "beats": 0.21,
+     "gap_after": -0.0
+    },
+    {
+     "t": 57.8,
+     "dur": 0.21,
+     "midi_f": 61.86,
+     "midi": 62,
+     "beats": 0.43,
+     "gap_after": 0.0
+    },
+    {
+     "t": 58.01,
+     "dur": 0.14,
+     "midi_f": 60.01,
+     "midi": 60,
+     "beats": 0.29,
+     "gap_after": 0.0
+    },
+    {
+     "t": 58.15,
+     "dur": 0.57,
+     "midi_f": 58.01,
+     "midi": 58,
+     "beats": 1.17,
+     "gap_after": 0.18
+    },
+    {
+     "t": 58.9,
+     "dur": 0.48,
+     "midi_f": 65.01,
+     "midi": 65,
+     "beats": 0.98,
+     "gap_after": 0.03
+    },
+    {
+     "t": 59.41,
+     "dur": 0.08,
+     "midi_f": 67.28,
+     "midi": 67,
+     "beats": 0.16,
+     "gap_after": 0.0
+    },
+    {
+     "t": 59.49,
+     "dur": 0.31,
+     "midi_f": 68.99,
+     "midi": 69,
+     "beats": 0.64,
+     "gap_after": 0.1
+    },
+    {
+     "t": 59.9,
+     "dur": 0.73,
+     "midi_f": 65.07,
+     "midi": 65,
+     "beats": 1.5,
+     "gap_after": 0.21
+    },
+    {
+     "t": 60.84,
+     "dur": 0.44,
+     "midi_f": 65.01,
+     "midi": 65,
+     "beats": 0.9,
+     "gap_after": 0.05
+    },
+    {
+     "t": 61.33,
+     "dur": 0.14,
+     "midi_f": 67.31,
+     "midi": 67,
+     "beats": 0.29,
+     "gap_after": 0.0
+    },
+    {
+     "t": 61.47,
+     "dur": 0.32,
+     "midi_f": 69.02,
+     "midi": 69,
+     "beats": 0.66,
+     "gap_after": 0.0
+    },
+    {
+     "t": 61.79,
+     "dur": 0.76,
+     "midi_f": 65.02,
+     "midi": 65,
+     "beats": 1.56,
+     "gap_after": -0.0
+    },
+    {
+     "t": 62.55,
+     "dur": 0.25,
+     "midi_f": 66.96,
+     "midi": 67,
+     "beats": 0.51,
+     "gap_after": 0.0
+    },
+    {
+     "t": 62.8,
+     "dur": 0.11,
+     "midi_f": 65.22,
+     "midi": 65,
+     "beats": 0.23,
+     "gap_after": -0.0
+    },
+    {
+     "t": 62.91,
+     "dur": 0.14,
+     "midi_f": 66.87,
+     "midi": 67,
+     "beats": 0.29,
+     "gap_after": 0.0
+    },
+    {
+     "t": 63.05,
+     "dur": 0.25,
+     "midi_f": 63.03,
+     "midi": 63,
+     "beats": 0.51
+    }
+   ]
+  },
+  {
+   "t": 66.42,
+   "end": 67.65,
+   "notes": [
+    {
+     "t": 66.42,
+     "dur": 0.07,
+     "midi_f": 59.39,
+     "midi": 59,
+     "beats": 0.14,
+     "gap_after": -0.0
+    },
+    {
+     "t": 66.49,
+     "dur": 0.2,
+     "midi_f": 61.94,
+     "midi": 62,
+     "beats": 0.41,
+     "gap_after": 0.0
+    },
+    {
+     "t": 66.69,
+     "dur": 0.22,
+     "midi_f": 62.98,
+     "midi": 63,
+     "beats": 0.45,
+     "gap_after": -0.0
+    },
+    {
+     "t": 66.91,
+     "dur": 0.34,
+     "midi_f": 61.9,
+     "midi": 62,
+     "beats": 0.7,
+     "gap_after": 0.0
+    },
+    {
+     "t": 67.25,
+     "dur": 0.19,
+     "midi_f": 62.28,
+     "midi": 62,
+     "beats": 0.39,
+     "gap_after": -0.0
+    },
+    {
+     "t": 67.44,
+     "dur": 0.21,
+     "midi_f": 60.04,
+     "midi": 60,
+     "beats": 0.43
+    }
+   ]
+  },
+  {
+   "t": 70.54,
+   "end": 79.07,
+   "notes": [
+    {
+     "t": 70.54,
+     "dur": 0.44,
+     "midi_f": 58.06,
+     "midi": 58,
+     "beats": 0.9,
+     "gap_after": 0.04
+    },
+    {
+     "t": 71.02,
+     "dur": 0.16,
+     "midi_f": 68.76,
+     "midi": 69,
+     "beats": 0.33,
+     "gap_after": 0.0
+    },
+    {
+     "t": 71.18,
+     "dur": 0.42,
+     "midi_f": 70.01,
+     "midi": 70,
+     "beats": 0.86,
+     "gap_after": 0.18
+    },
+    {
+     "t": 71.78,
+     "dur": 0.13,
+     "midi_f": 67.49,
+     "midi": 67,
+     "beats": 0.27,
+     "gap_after": -0.0
+    },
+    {
+     "t": 71.91,
+     "dur": 0.34,
+     "midi_f": 68.96,
+     "midi": 69,
+     "beats": 0.7,
+     "gap_after": 0.0
+    },
+    {
+     "t": 72.25,
+     "dur": 0.96,
+     "midi_f": 65.0,
+     "midi": 65,
+     "beats": 1.97,
+     "gap_after": -0.0
+    },
+    {
+     "t": 73.21,
+     "dur": 0.17,
+     "midi_f": 60.82,
+     "midi": 61,
+     "beats": 0.35,
+     "gap_after": 0.0
+    },
+    {
+     "t": 73.38,
+     "dur": 0.29,
+     "midi_f": 61.88,
+     "midi": 62,
+     "beats": 0.59,
+     "gap_after": 0.0
+    },
+    {
+     "t": 73.67,
+     "dur": 0.51,
+     "midi_f": 57.97,
+     "midi": 58,
+     "beats": 1.05,
+     "gap_after": 0.0
+    },
+    {
+     "t": 74.18,
+     "dur": 0.61,
+     "midi_f": 55.06,
+     "midi": 55,
+     "beats": 1.25,
+     "gap_after": 0.1
+    },
+    {
+     "t": 74.89,
+     "dur": 0.18,
+     "midi_f": 58.25,
+     "midi": 58,
+     "beats": 0.37,
+     "gap_after": -0.0
+    },
+    {
+     "t": 75.07,
+     "dur": 0.67,
+     "midi_f": 60.06,
+     "midi": 60,
+     "beats": 1.37,
+     "gap_after": 0.0
+    },
+    {
+     "t": 75.74,
+     "dur": 0.34,
+     "midi_f": 61.95,
+     "midi": 62,
+     "beats": 0.7,
+     "gap_after": 0.0
+    },
+    {
+     "t": 76.08,
+     "dur": 0.25,
+     "midi_f": 62.98,
+     "midi": 63,
+     "beats": 0.51,
+     "gap_after": 0.0
+    },
+    {
+     "t": 76.33,
+     "dur": 0.17,
+     "midi_f": 60.56,
+     "midi": 61,
+     "beats": 0.35,
+     "gap_after": 0.0
+    },
+    {
+     "t": 76.5,
+     "dur": 0.77,
+     "midi_f": 61.98,
+     "midi": 62,
+     "beats": 1.58,
+     "gap_after": -0.0
+    },
+    {
+     "t": 77.27,
+     "dur": 0.19,
+     "midi_f": 62.99,
+     "midi": 63,
+     "beats": 0.39,
+     "gap_after": 0.13
+    },
+    {
+     "t": 77.59,
+     "dur": 0.15,
+     "midi_f": 60.17,
+     "midi": 60,
+     "beats": 0.31,
+     "gap_after": -0.0
+    },
+    {
+     "t": 77.74,
+     "dur": 0.29,
+     "midi_f": 61.93,
+     "midi": 62,
+     "beats": 0.59,
+     "gap_after": 0.0
+    },
+    {
+     "t": 78.03,
+     "dur": 0.2,
+     "midi_f": 60.15,
+     "midi": 60,
+     "beats": 0.41,
+     "gap_after": 0.04
+    },
+    {
+     "t": 78.27,
+     "dur": 0.22,
+     "midi_f": 60.04,
+     "midi": 60,
+     "beats": 0.45,
+     "gap_after": -0.0
+    },
+    {
+     "t": 78.49,
+     "dur": 0.15,
+     "midi_f": 58.12,
+     "midi": 58,
+     "beats": 0.31,
+     "gap_after": 0.09
+    },
+    {
+     "t": 78.73,
+     "dur": 0.34,
+     "midi_f": 58.15,
+     "midi": 58,
+     "beats": 0.7
+    }
+   ]
+  },
+  {
+   "t": 82.14,
+   "end": 83.04,
+   "notes": [
+    {
+     "t": 82.14,
+     "dur": 0.21,
+     "midi_f": 60.17,
+     "midi": 60,
+     "beats": 0.43,
+     "gap_after": -0.0
+    },
+    {
+     "t": 82.35,
+     "dur": 0.19,
+     "midi_f": 58.1,
+     "midi": 58,
+     "beats": 0.39,
+     "gap_after": 0.08
+    },
+    {
+     "t": 82.62,
+     "dur": 0.42,
+     "midi_f": 58.02,
+     "midi": 58,
+     "beats": 0.86
+    }
+   ]
+  },
+  {
+   "t": 86.01,
+   "end": 86.97,
+   "notes": [
+    {
+     "t": 86.01,
+     "dur": 0.22,
+     "midi_f": 60.06,
+     "midi": 60,
+     "beats": 0.45,
+     "gap_after": -0.0
+    },
+    {
+     "t": 86.23,
+     "dur": 0.18,
+     "midi_f": 57.99,
+     "midi": 58,
+     "beats": 0.37,
+     "gap_after": 0.09
+    },
+    {
+     "t": 86.5,
+     "dur": 0.47,
+     "midi_f": 58.05,
+     "midi": 58,
+     "beats": 0.96
+    }
+   ]
+  },
+  {
+   "t": 89.87,
+   "end": 90.7,
+   "notes": [
+    {
+     "t": 89.87,
+     "dur": 0.22,
+     "midi_f": 60.08,
+     "midi": 60,
+     "beats": 0.45,
+     "gap_after": -0.0
+    },
+    {
+     "t": 90.09,
+     "dur": 0.17,
+     "midi_f": 58.04,
+     "midi": 58,
+     "beats": 0.35,
+     "gap_after": 0.09
+    },
+    {
+     "t": 90.35,
+     "dur": 0.35,
+     "midi_f": 58.03,
+     "midi": 58,
+     "beats": 0.72
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4578 @@
+{
+ "01_velvet-sorrow": {
+  "song": "01_velvet-sorrow",
+  "timed_lines": 20,
+  "timed_score": 0.915,
+  "approx_lines": 2,
+  "approx_score": 0.215,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 23.31,
+    "zh": "雨夜染红了灯笼光，",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 29.02,
+    "zh": "另一个空虚的梦在心间。",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 34.2,
+    "zh": "丝绸风衣，褪色的光影，",
+    "approx": false,
+    "score": 0.56
+   },
+   {
+    "t": 38.86,
+    "zh": "迷失在霓虹的寂静中。",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 44.76,
+    "zh": "破碎的钟声，冷冽的低吟，",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 49.99,
+    "zh": "未曾得到的承诺，沉睡无眠。",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 56.27,
+    "zh": "香槟流淌，红色的染血，",
+    "approx": false,
+    "score": 0.56
+   },
+   {
+    "t": 61.54,
+    "zh": "回忆，像一个空洞的梦。",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 67.54,
+    "zh": "模糊的脸庞，空洞的目光，",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 71.82,
+    "zh": "迷失在无垠的夜色中。",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 133.38,
+    "zh": "另一个承诺，已成泡影，",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 138.89,
+    "zh": "脆弱的希望，何时能醒？",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 146.09,
+    "zh": "丝绒的悲伤，午夜的色调，",
+    "approx": false,
+    "score": 0.9
+   },
+   {
+    "t": 151.44,
+    "zh": "回忆的碎片，无尽的迷离。",
+    "approx": false,
+    "score": 0.5
+   },
+   {
+    "t": 179.97,
+    "zh": "迷失在回响，冰冷的寂寞，",
+    "approx": true,
+    "score": 0.1
+   },
+   {
+    "t": 185.19,
+    "zh": "破碎的梦想，永无止境。",
+    "approx": true,
+    "score": 0.33
+   },
+   {
+    "t": 213.28,
+    "zh": "酒香浓烈，猩红的染血，",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 218.5,
+    "zh": "回忆，像一个无尽的泪。",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 223.38,
+    "zh": "画中的微笑，空洞的眼神，",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 228.22,
+    "zh": "陷入无尽的黑暗中。",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 235.61,
+    "zh": "另一个承诺，已成为泡影，",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 240.72,
+    "zh": "脆弱的希望，何时能醒？",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "02_neon-rain": {
+  "song": "02_neon-rain",
+  "timed_lines": 22,
+  "timed_score": 0.946,
+  "approx_lines": 1,
+  "approx_score": 0.0,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 1.82,
+    "zh": "雨落霓虹的街心",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 5.52,
+    "zh": "灯影摇晃不停",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 9.21,
+    "zh": "你说今夜等我来",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 12.77,
+    "zh": "我却独自到天明",
+    "approx": true,
+    "score": 0.0
+   },
+   {
+    "t": 17.23,
+    "zh": "酒杯映着旧梦境",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 20.12,
+    "zh": "小号低声在叹息",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 24.43,
+    "zh": "红裙沾着夜的冷",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 28.03,
+    "zh": "唱给不归的人听",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 32.94,
+    "zh": "丝绒的夜 慢慢地沉",
+    "approx": false,
+    "score": 0.62
+   },
+   {
+    "t": 36.59,
+    "zh": "我把思念 唱成歌声",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 40.73,
+    "zh": "你若听见 别再回头",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 44.51,
+    "zh": "让我一个人 留在雨中",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 50.55,
+    "zh": "城市睡了 我还醒着",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 56.8,
+    "zh": "麦克风是我的朋友",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 60.89,
+    "zh": "台下的人 来来往往",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 64.37,
+    "zh": "谁还记得 我的温柔",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 73.3,
+    "zh": "雨停了 你还会想起我吗",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 82.11,
+    "zh": "丝绒的夜 慢慢地沉",
+    "approx": false,
+    "score": 0.62
+   },
+   {
+    "t": 85.75,
+    "zh": "我把思念 唱成歌声",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 89.93,
+    "zh": "你若听见 别再回头",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 93.72,
+    "zh": "让我一个人 留在雨中",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 121.44,
+    "zh": "霓虹雨 霓虹雨",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 126.08,
+    "zh": "一夜到天明",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "03_the-last-boat": {
+  "song": "03_the-last-boat",
+  "timed_lines": 29,
+  "timed_score": 0.959,
+  "approx_lines": 2,
+  "approx_score": 1.0,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 13.54,
+    "zh": "外滩的灯 一盏盏亮起",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 17.65,
+    "zh": "江风吹乱 我的思绪",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 21.28,
+    "zh": "你说船票 只有一张",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 24.83,
+    "zh": "我笑着说 我不在意",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 28.19,
+    "zh": "行李装满 你的回忆",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 31.56,
+    "zh": "红裙还挂在 旧衣柜里",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 35.48,
+    "zh": "汽笛一声 划破夜色",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 38.97,
+    "zh": "你的背影 渐渐远去",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 42.75,
+    "zh": "别回头 别说再见",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 49.84,
+    "zh": "就让眼泪 留在今天",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 56.54,
+    "zh": "最后一班船 带走了你",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 60.2,
+    "zh": "带不走我 半生的痴迷",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 63.78,
+    "zh": "就算明天 海水干了",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 66.94,
+    "zh": "我也会在 岸边等你",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 89.18,
+    "zh": "十年以后 再回到这里",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 92.43,
+    "zh": "霓虹变了 人也变了",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 96.42,
+    "zh": "只有江水 还是那样",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 99.88,
+    "zh": "一遍一遍 唱着别离",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 103.43,
+    "zh": "我不怪你 也不怪天",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 110.28,
+    "zh": "只怪那年 我们太年轻",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 117.44,
+    "zh": "最后一班船 带走了你",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 121.08,
+    "zh": "带不走我 半生的痴迷",
+    "approx": false,
+    "score": 0.78
+   },
+   {
+    "t": 124.76,
+    "zh": "就算明天 海水干了",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 127.84,
+    "zh": "我也会在 岸边等你",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 139.39,
+    "zh": "我还在这里 唱这首歌",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 145.99,
+    "zh": "最后一班船 带走了你",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 149.75,
+    "zh": "带不走我 半生的痴迷",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 153.32,
+    "zh": "就算明天 海水干了",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 156.34,
+    "zh": "我也会在 岸边等你",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 161.47,
+    "zh": "最后一班船",
+    "approx": false,
+    "score": 0.6
+   },
+   {
+    "t": 167.12,
+    "zh": "我在等你",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "04_sing-till-dawn": {
+  "song": "04_sing-till-dawn",
+  "timed_lines": 19,
+  "timed_score": 0.945,
+  "approx_lines": 0,
+  "approx_score": null,
+  "suspect": [
+   {
+    "t": 51.15,
+    "zh": "电车 叮叮当当",
+    "approx": false,
+    "score": 0.33
+   }
+  ],
+  "lines": [
+   {
+    "t": 16.25,
+    "zh": "收音机 开得很晚",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 18.48,
+    "zh": "窗外的雨 下得很慢",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 21.11,
+    "zh": "旧唱片 转了一圈",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 26.83,
+    "zh": "你的声音 好远好远",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 36.36,
+    "zh": "月光 洒在窗上",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 39.27,
+    "zh": "我轻轻地唱",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 41.58,
+    "zh": "唱到天亮",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 44.13,
+    "zh": "你在何方",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 51.15,
+    "zh": "电车 叮叮当当",
+    "approx": false,
+    "score": 0.33
+   },
+   {
+    "t": 53.68,
+    "zh": "走过旧时的巷",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 55.84,
+    "zh": "红裙早已褪色",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 58.74,
+    "zh": "我还留着 那张船票",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 94.62,
+    "zh": "月光 洒在窗上",
+    "approx": false,
+    "score": 0.83
+   },
+   {
+    "t": 100.21,
+    "zh": "我轻轻地唱",
+    "approx": false,
+    "score": 0.8
+   },
+   {
+    "t": 102.65,
+    "zh": "唱到天亮",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 105.6,
+    "zh": "你在何方",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 113.9,
+    "zh": "唱到天亮",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 119.76,
+    "zh": "唱到天亮",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 125.64,
+    "zh": "唱到天亮",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "05_lamplight": {
+  "song": "05_lamplight",
+  "timed_lines": 23,
+  "timed_score": 0.934,
+  "approx_lines": 0,
+  "approx_score": null,
+  "suspect": [
+   {
+    "t": 6.24,
+    "zh": "路灯下 雨丝飘飘",
+    "approx": false,
+    "score": 0.0
+   }
+  ],
+  "lines": [
+   {
+    "t": 6.24,
+    "zh": "路灯下 雨丝飘飘",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 22.83,
+    "zh": "旧街上 人影寥寥",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 29.55,
+    "zh": "你说过 八点来找",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 32.68,
+    "zh": "钟声响了 你没来到",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 40.1,
+    "zh": "路灯下 我在等你",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 44.12,
+    "zh": "等一句 迟来的消息",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 48.28,
+    "zh": "雨停了 心还在下雨",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 52.43,
+    "zh": "路灯下 我在等你",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 62.86,
+    "zh": "咖啡凉了 烟也灭了",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 69.35,
+    "zh": "那首老歌 谁在唱着",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 74.35,
+    "zh": "我把思念 折成小船",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 76.94,
+    "zh": "放在水里 随它漂着",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 81.86,
+    "zh": "路灯下 我在等你",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 85.85,
+    "zh": "等一句 迟来的消息",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 90.01,
+    "zh": "雨停了 心还在下雨",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 94.18,
+    "zh": "路灯下 我在等你",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 108.94,
+    "zh": "我的歌 快要唱完",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 112.51,
+    "zh": "路灯下 我在等你",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 119.25,
+    "zh": "等一句 迟来的消息",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 123.42,
+    "zh": "雨停了 心还在下雨",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 127.58,
+    "zh": "路灯下 我在等你",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 145.19,
+    "zh": "路灯下",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 148.57,
+    "zh": "我在等你",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "06_last-dance": {
+  "song": "06_last-dance",
+  "timed_lines": 28,
+  "timed_score": 0.918,
+  "approx_lines": 2,
+  "approx_score": 1.0,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 18.43,
+    "zh": "舞厅的灯 慢慢暗了",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 22.43,
+    "zh": "乐队还在 轻轻地奏",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 26.34,
+    "zh": "你牵着我 转了一圈",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 29.53,
+    "zh": "像那年 我们的开头",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 34.2,
+    "zh": "红色的裙 旋转如火",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 37.2,
+    "zh": "你的眼睛 不再看我",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 41.35,
+    "zh": "今夜过后 各自天涯",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 44.63,
+    "zh": "就让音乐 替我说",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 49.78,
+    "zh": "别放手 再一会儿",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 51.35,
+    "zh": "让这首歌 慢一点走",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 56.68,
+    "zh": "最后一支舞 为你而跳",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 60.02,
+    "zh": "跳完这一曲 就把你忘掉",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 63.62,
+    "zh": "灯光熄灭 掌声落下",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 66.96,
+    "zh": "我的心 还在为你燃烧",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 89.98,
+    "zh": "曲终人散 酒杯空了",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 92.0,
+    "zh": "门外的车 已经在等",
+    "approx": false,
+    "score": 0.62
+   },
+   {
+    "t": 97.17,
+    "zh": "你说保重 我说再见",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 100.38,
+    "zh": "笑着笑着 泪就落了",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 105.43,
+    "zh": "别放手 再一会儿",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 107.18,
+    "zh": "让这首歌 慢一点走",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 116.23,
+    "zh": "最后一支舞 为你而跳",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 119.56,
+    "zh": "跳完这一曲 就把你忘掉",
+    "approx": false,
+    "score": 0.8
+   },
+   {
+    "t": 123.33,
+    "zh": "灯光熄灭 掌声落下",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 126.54,
+    "zh": "我的心 还在为你燃烧",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 153.35,
+    "zh": "最后一支舞 为你而跳",
+    "approx": false,
+    "score": 0.56
+   },
+   {
+    "t": 164.21,
+    "zh": "跳完这一曲 就把你忘掉",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 167.29,
+    "zh": "灯光熄灭 掌声落下",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 171.11,
+    "zh": "我的心 还在为你燃烧",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 180.85,
+    "zh": "最后一支舞",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 184.64,
+    "zh": "为你而跳",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "07_old-letters": {
+  "song": "07_old-letters",
+  "timed_lines": 21,
+  "timed_score": 0.875,
+  "approx_lines": 2,
+  "approx_score": 1.0,
+  "suspect": [
+   {
+    "t": 16.38,
+    "zh": "抽屉里 一叠旧信",
+    "approx": false,
+    "score": 0.43
+   },
+   {
+    "t": 71.18,
+    "zh": "我把回信 写了又撕",
+    "approx": false,
+    "score": 0.25
+   },
+   {
+    "t": 105.32,
+    "zh": "我会读到 天明",
+    "approx": false,
+    "score": 0.0
+   }
+  ],
+  "lines": [
+   {
+    "t": 16.38,
+    "zh": "抽屉里 一叠旧信",
+    "approx": false,
+    "score": 0.43
+   },
+   {
+    "t": 21.79,
+    "zh": "字迹 已经模糊不清",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 25.71,
+    "zh": "你写的 每一个字",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 28.3,
+    "zh": "我都读了 一遍又一遍",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 34.1,
+    "zh": "一封旧信 一盏灯",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 38.05,
+    "zh": "一个人 坐到天明",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 44.16,
+    "zh": "信里写着 你会回来",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 46.59,
+    "zh": "我还在等 那一天",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 64.17,
+    "zh": "邮差 走过门前",
+    "approx": false,
+    "score": 0.83
+   },
+   {
+    "t": 66.73,
+    "zh": "没有停下 也没有看见",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 71.18,
+    "zh": "我把回信 写了又撕",
+    "approx": false,
+    "score": 0.25
+   },
+   {
+    "t": 74.6,
+    "zh": "不知寄到 哪个地方",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 80.34,
+    "zh": "一封旧信 一盏灯",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 86.61,
+    "zh": "一个人 坐到天明",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 90.55,
+    "zh": "信里写着 你会回来",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 97.26,
+    "zh": "我还在等 那一天",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 105.32,
+    "zh": "我会读到 天明",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 111.13,
+    "zh": "一封旧信 一盏灯",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 117.34,
+    "zh": "一个人 坐到天明",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 121.12,
+    "zh": "信里写着 你会回来",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 123.59,
+    "zh": "我还在等 那一天",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 142.24,
+    "zh": "一封旧信",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 146.03,
+    "zh": "一盏灯",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "08_empty-chair": {
+  "song": "08_empty-chair",
+  "timed_lines": 23,
+  "timed_score": 0.956,
+  "approx_lines": 0,
+  "approx_score": null,
+  "suspect": [
+   {
+    "t": 130.34,
+    "zh": "空椅子",
+    "approx": false,
+    "score": 0.33
+   }
+  ],
+  "lines": [
+   {
+    "t": 26.83,
+    "zh": "前排的位子 一直空着",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 31.02,
+    "zh": "每晚 我都为你留着",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 34.73,
+    "zh": "酒杯斟满 灯光调暗",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 38.42,
+    "zh": "等你推门 走进来",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 41.77,
+    "zh": "空椅子 不说话",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 45.79,
+    "zh": "陪我唱 到夜深",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 49.21,
+    "zh": "你不来 我也唱",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 52.85,
+    "zh": "唱给 空椅子听",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 72.09,
+    "zh": "小号吹着 你爱的调",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 75.31,
+    "zh": "鼓手 轻轻地敲",
+    "approx": false,
+    "score": 0.83
+   },
+   {
+    "t": 79.56,
+    "zh": "客人来了 又走了",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 82.76,
+    "zh": "只有那把椅子 还在等",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 86.08,
+    "zh": "空椅子 不说话",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 90.58,
+    "zh": "陪我唱 到夜深",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 93.53,
+    "zh": "你不来 我也唱",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 97.17,
+    "zh": "唱给 空椅子听",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 110.48,
+    "zh": "不管你 来不来",
+    "approx": false,
+    "score": 0.83
+   },
+   {
+    "t": 115.59,
+    "zh": "空椅子 不说话",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 119.64,
+    "zh": "陪我唱 到夜深",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 123.07,
+    "zh": "你不来 我也唱",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 126.72,
+    "zh": "唱给 空椅子听",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 130.34,
+    "zh": "空椅子",
+    "approx": false,
+    "score": 0.33
+   },
+   {
+    "t": 152.13,
+    "zh": "陪我唱",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "09_a-dolls-house": {
+  "song": "09_a-dolls-house",
+  "timed_lines": 19,
+  "timed_score": 0.804,
+  "approx_lines": 3,
+  "approx_score": 0.57,
+  "suspect": [
+   {
+    "t": 85.99,
+    "zh": "玩偶之家真热闹",
+    "approx": false,
+    "score": 0.43
+   }
+  ],
+  "lines": [
+   {
+    "t": 0.06,
+    "zh": "局长金表二爷刀",
+    "approx": true,
+    "score": 0.0
+   },
+   {
+    "t": 8.13,
+    "zh": "同坐一桌等我笑",
+    "approx": true,
+    "score": 0.71
+   },
+   {
+    "t": 18.12,
+    "zh": "我只眨了一下眼",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 20.6,
+    "zh": "两个男人都醉倒",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 23.4,
+    "zh": "玩偶之家真热闹",
+    "approx": false,
+    "score": 0.57
+   },
+   {
+    "t": 26.31,
+    "zh": "每根线我都握牢",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 29.1,
+    "zh": "轻轻一拉你就来",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 31.97,
+    "zh": "再拉你就掏腰包",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 47.71,
+    "zh": "低声说起北边炮",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 49.83,
+    "zh": "米价金价一起跳",
+    "approx": false,
+    "score": 0.57
+   },
+   {
+    "t": 53.77,
+    "zh": "唇印落在上海角",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 58.44,
+    "zh": "玩偶之家真热闹",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 60.61,
+    "zh": "每根线我都握牢",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 63.4,
+    "zh": "轻轻一拉你就来",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 66.25,
+    "zh": "再拉你就掏腰包",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 69.1,
+    "zh": "他们叫我洋娃娃",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 71.33,
+    "zh": "娃娃从来不便宜",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 74.56,
+    "zh": "窗外的雷不关我",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 80.97,
+    "zh": "门是我亲手锁好",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 84.23,
+    "zh": "钥匙挂在我的腰",
+    "approx": false,
+    "score": 0.57
+   },
+   {
+    "t": 85.99,
+    "zh": "玩偶之家真热闹",
+    "approx": false,
+    "score": 0.43
+   },
+   {
+    "t": 89.44,
+    "zh": "今夜谁都别想逃",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "10_a-dolls-house-torch": {
+  "song": "10_a-dolls-house-torch",
+  "timed_lines": 21,
+  "timed_score": 0.857,
+  "approx_lines": 2,
+  "approx_score": 0.855,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 17.76,
+    "zh": "局长金表二爷刀",
+    "approx": true,
+    "score": 0.71
+   },
+   {
+    "t": 22.32,
+    "zh": "同坐一桌等我笑",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 27.69,
+    "zh": "我只眨了一下眼",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 30.3,
+    "zh": "两个男人都醉倒",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 37.15,
+    "zh": "玩偶之家真热闹",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 42.43,
+    "zh": "每根线我都握牢",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 47.33,
+    "zh": "轻轻一拉你就来",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 50.34,
+    "zh": "再拉你就掏腰包",
+    "approx": false,
+    "score": 0.57
+   },
+   {
+    "t": 58.29,
+    "zh": "低声说起北边炮",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 64.14,
+    "zh": "米价金价一起跳",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 68.76,
+    "zh": "一张地图当杯垫",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 71.32,
+    "zh": "唇印落在上海角",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 80.26,
+    "zh": "玩偶之家真热闹",
+    "approx": false,
+    "score": 0.57
+   },
+   {
+    "t": 84.49,
+    "zh": "每根线我都握牢",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 89.26,
+    "zh": "轻轻一拉你就来",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 92.29,
+    "zh": "再拉你就掏腰包",
+    "approx": false,
+    "score": 0.57
+   },
+   {
+    "t": 99.19,
+    "zh": "他们叫我洋娃娃",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 101.63,
+    "zh": "娃娃从来不便宜",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 116.65,
+    "zh": "窗外的雷不关我",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 124.12,
+    "zh": "门是我亲手锁好",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 129.38,
+    "zh": "钥匙挂在我的腰",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 134.61,
+    "zh": "玩偶之家真热闹",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 138.15,
+    "zh": "今夜谁都别想逃",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "11_a-dolls-house-velvet": {
+  "song": "11_a-dolls-house-velvet",
+  "timed_lines": 13,
+  "timed_score": 0.505,
+  "approx_lines": 5,
+  "approx_score": 0.114,
+  "suspect": [
+   {
+    "t": 63.83,
+    "zh": "一张地图当杯垫",
+    "approx": false,
+    "score": 0.43
+   },
+   {
+    "t": 73.64,
+    "zh": "玩偶之家真热闹",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 74.65,
+    "zh": "每根线我都握牢",
+    "approx": false,
+    "score": 0.14
+   },
+   {
+    "t": 77.96,
+    "zh": "轻轻一拉你就来",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 80.03,
+    "zh": "再拉你就掏腰包",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 125.45,
+    "zh": "玩偶之家真热闹",
+    "approx": false,
+    "score": 0.43
+   }
+  ],
+  "lines": [
+   {
+    "t": 17.76,
+    "zh": "局长金表二爷刀",
+    "approx": false,
+    "score": 0.57
+   },
+   {
+    "t": 20.57,
+    "zh": "同坐一桌等我笑",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 24.08,
+    "zh": "我只眨了一下眼",
+    "approx": true,
+    "score": 0.0
+   },
+   {
+    "t": 27.82,
+    "zh": "两个男人都醉倒",
+    "approx": true,
+    "score": 0.14
+   },
+   {
+    "t": 31.21,
+    "zh": "玩偶之家真热闹",
+    "approx": true,
+    "score": 0.0
+   },
+   {
+    "t": 34.48,
+    "zh": "每根线我都握牢",
+    "approx": true,
+    "score": 0.0
+   },
+   {
+    "t": 44.45,
+    "zh": "轻轻一拉你就来",
+    "approx": true,
+    "score": 0.43
+   },
+   {
+    "t": 60.79,
+    "zh": "米价金价一起跳",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 63.83,
+    "zh": "一张地图当杯垫",
+    "approx": false,
+    "score": 0.43
+   },
+   {
+    "t": 66.2,
+    "zh": "唇印落在上海角",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 73.64,
+    "zh": "玩偶之家真热闹",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 74.65,
+    "zh": "每根线我都握牢",
+    "approx": false,
+    "score": 0.14
+   },
+   {
+    "t": 77.96,
+    "zh": "轻轻一拉你就来",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 80.03,
+    "zh": "再拉你就掏腰包",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 112.25,
+    "zh": "门是我亲手锁好",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 115.59,
+    "zh": "钥匙挂在我的腰",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 125.45,
+    "zh": "玩偶之家真热闹",
+    "approx": false,
+    "score": 0.43
+   },
+   {
+    "t": 128.18,
+    "zh": "今夜谁都别想逃",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "12_spring-on-the-solitary-island": {
+  "song": "12_spring-on-the-solitary-island",
+  "timed_lines": 17,
+  "timed_score": 0.919,
+  "approx_lines": 2,
+  "approx_score": 0.625,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 9.96,
+    "zh": "孤岛的春天 来得匆匆",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 17.23,
+    "zh": "窗外的炮火 照红天空",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 22.62,
+    "zh": "租界里的人 照样跳舞",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 28.66,
+    "zh": "谁也不说 心里的痛",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 34.64,
+    "zh": "春风吹过 灯火的城",
+    "approx": false,
+    "score": 0.62
+   },
+   {
+    "t": 40.49,
+    "zh": "军靴走过 无人的村",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 46.23,
+    "zh": "我把眼泪 藏进歌声",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 50.11,
+    "zh": "唱给远方 不归的魂",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 56.96,
+    "zh": "英雄的名字 写在报上",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 62.54,
+    "zh": "穷人的孩子 睡在街旁",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 68.13,
+    "zh": "我穿着白裙 站在台上",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 73.64,
+    "zh": "笑得比谁 都要漂亮",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 80.35,
+    "zh": "春风吹过 灯火的城",
+    "approx": false,
+    "score": 0.62
+   },
+   {
+    "t": 86.19,
+    "zh": "军靴走过 无人的村",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 91.95,
+    "zh": "我把眼泪 藏进歌声",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 95.8,
+    "zh": "唱给远方 不归的魂",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 105.98,
+    "zh": "一轮明月 照着江水",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 114.78,
+    "zh": "孤岛的春天",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 120.61,
+    "zh": "不会太久",
+    "approx": true,
+    "score": 0.25
+   }
+  ]
+ },
+ "13_suzhou-creek": {
+  "song": "13_suzhou-creek",
+  "timed_lines": 18,
+  "timed_score": 0.956,
+  "approx_lines": 1,
+  "approx_score": 1.0,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 17.62,
+    "zh": "苏州河上 小船摇摇",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 21.45,
+    "zh": "我在桥头 卖花唱谣",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 26.15,
+    "zh": "妈妈说哭 也没有用",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 29.78,
+    "zh": "苦日子里 要会笑",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 35.04,
+    "zh": "快一点长大 快一点走",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 39.68,
+    "zh": "别靠别人 别回头",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 43.28,
+    "zh": "草鞋踩过 泥水的坑",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 46.41,
+    "zh": "从不肯说 一声愁",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 53.03,
+    "zh": "擦亮了皮鞋 换上旗袍",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 56.93,
+    "zh": "一层一层 胭脂描好",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 60.92,
+    "zh": "那些夸我的 狂妄的人",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 64.12,
+    "zh": "不知道我 错过多少",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 70.26,
+    "zh": "快一点长大 快一点走",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 75.01,
+    "zh": "别靠别人 别回头",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 78.51,
+    "zh": "草鞋踩过 泥水的坑",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 81.64,
+    "zh": "从不肯说 一声愁",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 95.68,
+    "zh": "我把小曲 唱成了歌",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 103.66,
+    "zh": "苏州河水",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 107.83,
+    "zh": "慢慢地流",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "14_gold-mountain-fog": {
+  "song": "14_gold-mountain-fog",
+  "timed_lines": 19,
+  "timed_score": 0.956,
+  "approx_lines": 0,
+  "approx_score": null,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 30.79,
+    "zh": "金山的雾 漫过了桥",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 37.67,
+    "zh": "海鸥一群 在码头绕",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 44.13,
+    "zh": "唐人街里 灯笼通红",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 51.16,
+    "zh": "你说我的歌 像家乡的调",
+    "approx": false,
+    "score": 0.9
+   },
+   {
+    "t": 58.44,
+    "zh": "寻寻觅觅 万里来相见",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 62.26,
+    "zh": "不觉春天 已过了一半",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 66.39,
+    "zh": "你牵着我 走过绿草地",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 71.49,
+    "zh": "旅人的心 也想留下",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 85.47,
+    "zh": "你写的信 卷在我手",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 93.14,
+    "zh": "约好明年 雪落的时候",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 99.61,
+    "zh": "一个女子 漂洋过海",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 106.91,
+    "zh": "却把真心 交给了你",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 113.83,
+    "zh": "寻寻觅觅 万里来相见",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 117.64,
+    "zh": "不觉春天 已过了一半",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 121.78,
+    "zh": "你牵着我 走过绿草地",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 126.85,
+    "zh": "旅人的心 也想留下",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 140.99,
+    "zh": "云在天边 慢慢走",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 163.14,
+    "zh": "金山的雾",
+    "approx": false,
+    "score": 0.5
+   },
+   {
+    "t": 167.71,
+    "zh": "散了又来",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "15_letter-home": {
+  "song": "15_letter-home",
+  "timed_lines": 18,
+  "timed_score": 0.987,
+  "approx_lines": 1,
+  "approx_score": 0.0,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 19.07,
+    "zh": "南京路口 炮声刚停",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 25.75,
+    "zh": "我在灯下 给你写信",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 32.58,
+    "zh": "一字一顿 写得很慢",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 37.66,
+    "zh": "怕你读出 我的伤心",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 45.24,
+    "zh": "家在这里 你在那边",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 52.0,
+    "zh": "中间隔着 千山万水",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 59.17,
+    "zh": "我把思念 存在信里",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 65.53,
+    "zh": "一封一封 寄往天边",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 73.54,
+    "zh": "耳边还有 你的笑声",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 82.81,
+    "zh": "珍珠项链 还在颈上",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 89.05,
+    "zh": "才说再见 又是一年",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 95.0,
+    "zh": "猜不到你 何时回来",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 100.9,
+    "zh": "家在这里 你在那边",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 107.86,
+    "zh": "中间隔着 千山万水",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 115.03,
+    "zh": "我把思念 存在信里",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 121.27,
+    "zh": "一封一封 寄往天边",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 127.5,
+    "zh": "这一次 我不再走",
+    "approx": true,
+    "score": 0.0
+   },
+   {
+    "t": 149.93,
+    "zh": "家书一封",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 156.76,
+    "zh": "寄不到你",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "16_rickshaw": {
+  "song": "16_rickshaw",
+  "timed_lines": 16,
+  "timed_score": 0.839,
+  "approx_lines": 3,
+  "approx_score": 0.5,
+  "suspect": [
+   {
+    "t": 43.44,
+    "zh": "有人夸我 唱得好听",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 59.62,
+    "zh": "怪我今晚 不肯陪他",
+    "approx": false,
+    "score": 0.0
+   }
+  ],
+  "lines": [
+   {
+    "t": 19.98,
+    "zh": "黄包车夫 跑得飞快",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 23.06,
+    "zh": "拐过街角 不要停下来",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 25.76,
+    "zh": "我的胭脂 还没擦好",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 28.02,
+    "zh": "今晚的场子 不能晚到",
+    "approx": false,
+    "score": 0.78
+   },
+   {
+    "t": 30.69,
+    "zh": "霓虹在窗外 一闪一闪",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 33.6,
+    "zh": "双双对对 挤满舞池",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 36.26,
+    "zh": "我把笑容 装在脸上",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 38.19,
+    "zh": "谁也猜不到 我的心事",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 43.44,
+    "zh": "有人夸我 唱得好听",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 55.6,
+    "zh": "有人送花 挂满门前",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 57.73,
+    "zh": "那个坏人 抓着我的手",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 59.62,
+    "zh": "怪我今晚 不肯陪他",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 62.29,
+    "zh": "霓虹在窗外 一闪一闪",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 65.24,
+    "zh": "双双对对 挤满舞池",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 67.93,
+    "zh": "我把笑容 装在脸上",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 69.85,
+    "zh": "谁也猜不到 我的心事",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 75.56,
+    "zh": "我唱完这首 就回家",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 83.5,
+    "zh": "黄包车夫",
+    "approx": true,
+    "score": 0.5
+   },
+   {
+    "t": 85.8,
+    "zh": "慢一点跑",
+    "approx": true,
+    "score": 0.0
+   }
+  ]
+ },
+ "17_taipei-rain": {
+  "song": "17_taipei-rain",
+  "timed_lines": 17,
+  "timed_score": 0.993,
+  "approx_lines": 1,
+  "approx_score": 0.67,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 13.83,
+    "zh": "台北的雨 下个不停",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 20.27,
+    "zh": "老唱片里 是我的声音",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 27.33,
+    "zh": "窗台上的 绿色盆景",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 33.32,
+    "zh": "陪我度过 一个个黄昏",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 39.16,
+    "zh": "胸口的伤 早已不痛",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 45.97,
+    "zh": "海浪汹涌 也会平静",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 52.69,
+    "zh": "我拥抱着 那些旧梦",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 59.09,
+    "zh": "穷尽一生 等你回来",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 74.51,
+    "zh": "女人的心 像一卷书",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 81.4,
+    "zh": "翻过一页 又是一页",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 88.15,
+    "zh": "你的名字 我从不提",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 94.12,
+    "zh": "却在每首歌里 藏着",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 99.99,
+    "zh": "胸口的伤 早已不痛",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 106.8,
+    "zh": "海浪汹涌 也会平静",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 113.58,
+    "zh": "我拥抱着 那些旧梦",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 119.89,
+    "zh": "穷尽一生 等你回来",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 148.99,
+    "zh": "台北的雨",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 152.38,
+    "zh": "还在下",
+    "approx": true,
+    "score": 0.67
+   }
+  ]
+ },
+ "18_the-lane": {
+  "song": "18_the-lane",
+  "timed_lines": 18,
+  "timed_score": 0.938,
+  "approx_lines": 1,
+  "approx_score": 1.0,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 17.46,
+    "zh": "弄堂深处 有座小楼",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 24.83,
+    "zh": "屋檐漏雨 滴到天亮",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 32.66,
+    "zh": "娘在灯下 补我的袖",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 41.01,
+    "zh": "一针一线 缝着忧愁",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 48.29,
+    "zh": "粗茶淡饭 也是暖的",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 52.5,
+    "zh": "楼上的猫 楼下的鸟",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 56.17,
+    "zh": "娘说孩子 你要记得",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 60.1,
+    "zh": "唱歌的人 心不会老",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 71.67,
+    "zh": "后来我走 走得很远",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 75.8,
+    "zh": "铁门外面 是霓虹灯",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 79.61,
+    "zh": "每一回唱到 这首小调",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 82.95,
+    "zh": "就想起娘 那双手",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 87.29,
+    "zh": "粗茶淡饭 也是暖的",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 91.53,
+    "zh": "楼上的猫 楼下的鸟",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 95.15,
+    "zh": "娘说孩子 你要记得",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 99.0,
+    "zh": "唱歌的人 心不会老",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 112.02,
+    "zh": "我会回来 喝一碗热汤",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 123.03,
+    "zh": "弄堂深处",
+    "approx": false,
+    "score": 0.5
+   },
+   {
+    "t": 127.78,
+    "zh": "灯还亮着",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "19_december-eighth": {
+  "song": "19_december-eighth",
+  "timed_lines": 18,
+  "timed_score": 0.938,
+  "approx_lines": 1,
+  "approx_score": 0.89,
+  "suspect": [
+   {
+    "t": 127.5,
+    "zh": "十二月八日",
+    "approx": false,
+    "score": 0.0
+   }
+  ],
+  "lines": [
+   {
+    "t": 14.31,
+    "zh": "十二月八日 天还没亮",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 21.44,
+    "zh": "外滩的钟声 敲得很慌",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 28.04,
+    "zh": "铁门被锁上 街上没人",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 34.96,
+    "zh": "娃娃的房子 终于塌了",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 41.21,
+    "zh": "我脱下舞鞋 赤脚逃跑",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 45.67,
+    "zh": "跟着人群 穿过桥",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 48.66,
+    "zh": "身后的炮声 一声一声",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 52.66,
+    "zh": "追着我的影子 不肯饶",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 63.58,
+    "zh": "多年的梦 碎在地上",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 70.53,
+    "zh": "金色的笼子 原来是牢",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 77.35,
+    "zh": "我第一次看清 自己的脸",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 84.21,
+    "zh": "不再是谁的 洋娃娃",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 90.23,
+    "zh": "我脱下舞鞋 赤脚逃跑",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 94.6,
+    "zh": "跟着人群 穿过桥",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 97.71,
+    "zh": "身后的炮声 一声一声",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 101.79,
+    "zh": "追着我的影子 不肯饶",
+    "approx": true,
+    "score": 0.89
+   },
+   {
+    "t": 112.19,
+    "zh": "我的歌 自己唱",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 127.5,
+    "zh": "十二月八日",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 139.8,
+    "zh": "天亮了",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "20_the-teahouse": {
+  "song": "20_the-teahouse",
+  "timed_lines": 15,
+  "timed_score": 0.948,
+  "approx_lines": 4,
+  "approx_score": 0.165,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 11.7,
+    "zh": "茶馆里头 热热闹闹",
+    "approx": false,
+    "score": 0.5
+   },
+   {
+    "t": 16.06,
+    "zh": "掌柜的算盘 噼啪在敲",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 19.88,
+    "zh": "跑堂的小哥 端着热茶",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 23.7,
+    "zh": "嗑着瓜子 说些闲话",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 27.3,
+    "zh": "你说呢 你说呢",
+    "approx": true,
+    "score": 0.33
+   },
+   {
+    "t": 33.15,
+    "zh": "那个角落 是谁呀",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 36.72,
+    "zh": "咱们不问 也不说",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 39.78,
+    "zh": "喝完这碗 再回家",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 45.64,
+    "zh": "左边坐着 两个商人",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 49.9,
+    "zh": "右边是个 穿灰衣的人",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 54.07,
+    "zh": "他们说的 我都听得懂",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 57.56,
+    "zh": "却装作 什么也没听",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 60.79,
+    "zh": "你说呢 你说呢",
+    "approx": true,
+    "score": 0.33
+   },
+   {
+    "t": 66.58,
+    "zh": "那个角落 是谁呀",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 70.08,
+    "zh": "咱们不问 也不说",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 73.21,
+    "zh": "喝完这碗 再回家",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 79.7,
+    "zh": "一杯清茶 慢慢凉",
+    "approx": true,
+    "score": 0.0
+   },
+   {
+    "t": 120.67,
+    "zh": "茶馆里头",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 130.28,
+    "zh": "热热闹闹",
+    "approx": true,
+    "score": 0.0
+   }
+  ]
+ },
+ "23_the-last-record": {
+  "song": "23_the-last-record",
+  "timed_lines": 18,
+  "timed_score": 0.943,
+  "approx_lines": 0,
+  "approx_score": null,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 22.51,
+    "zh": "录音室里 灯光很暗",
+    "approx": false,
+    "score": 0.62
+   },
+   {
+    "t": 29.2,
+    "zh": "年轻的人 为我调琴",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 35.39,
+    "zh": "我清了清嗓子 唱起旧歌",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 42.04,
+    "zh": "眼角的泪 不肯掉下",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 49.48,
+    "zh": "这是最后的唱片",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 52.13,
+    "zh": "留给天涯 寻我的人",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 56.49,
+    "zh": "沙哑的声音 也很温柔",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 63.89,
+    "zh": "唱尽一生 的风尘",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 71.48,
+    "zh": "桌上一张 泛黄的图",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 77.51,
+    "zh": "是那年的港湾 和蓝色的帆",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 84.89,
+    "zh": "我总以为 你会回头",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 91.68,
+    "zh": "原来是我 在等自己",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 98.94,
+    "zh": "这是最后的唱片",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 101.62,
+    "zh": "留给天涯 寻我的人",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 105.93,
+    "zh": "沙哑的声音 也很温柔",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 113.0,
+    "zh": "唱尽一生 的风尘",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 135.89,
+    "zh": "最后的唱片",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 142.36,
+    "zh": "送给你",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "24_after-the-door": {
+  "song": "24_after-the-door",
+  "timed_lines": 22,
+  "timed_score": 0.941,
+  "approx_lines": 1,
+  "approx_score": 1.0,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 17.58,
+    "zh": "房租是我自己交",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 21.12,
+    "zh": "几点回家没人找",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 26.28,
+    "zh": "水龙头滴了一夜",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 29.41,
+    "zh": "隔壁电视在说笑",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 33.85,
+    "zh": "这间屋子不热闹",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 37.84,
+    "zh": "每根线我都剪掉",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 41.68,
+    "zh": "轻轻一拉没人来",
+    "approx": false,
+    "score": 0.57
+   },
+   {
+    "t": 44.32,
+    "zh": "再拉只有灯在摇",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 53.67,
+    "zh": "他们赌我会跌倒",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 56.29,
+    "zh": "不然回头把门敲",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 61.73,
+    "zh": "我提皮箱过了桥",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 64.03,
+    "zh": "两样我都没做到",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 70.35,
+    "zh": "这间屋子不热闹",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 73.33,
+    "zh": "每根线我都剪掉",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 77.14,
+    "zh": "轻轻一拉没人来",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 79.79,
+    "zh": "再拉只有灯在摇",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 87.47,
+    "zh": "他们叫我洋娃娃",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 91.19,
+    "zh": "自由从来不便宜",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 102.61,
+    "zh": "窗外的雷早停了",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 106.72,
+    "zh": "门是我亲手打开",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 110.6,
+    "zh": "钥匙还挂在我腰",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 113.65,
+    "zh": "这间屋子不热闹",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 117.34,
+    "zh": "今夜谁也不用逃",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "25_little-shanghai": {
+  "song": "25_little-shanghai",
+  "timed_lines": 15,
+  "timed_score": 0.88,
+  "approx_lines": 2,
+  "approx_score": 0.5,
+  "suspect": [
+   {
+    "t": 0.6,
+    "zh": "北角的人 都说上海话",
+    "approx": false,
+    "score": 0.0
+   }
+  ],
+  "lines": [
+   {
+    "t": 0.6,
+    "zh": "北角的人 都说上海话",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 6.05,
+    "zh": "渡轮靠岸 潮水正涨",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 11.13,
+    "zh": "邻家阿嫂 问我哪里来",
+    "approx": false,
+    "score": 0.78
+   },
+   {
+    "t": 16.88,
+    "zh": "我说别问 喝杯热茶",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 25.52,
+    "zh": "小上海 小上海",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 28.1,
+    "zh": "假的霓虹 旧的情怀",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 30.95,
+    "zh": "兄弟姐妹 一样贫穷",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 33.5,
+    "zh": "唱着回不去的 春天",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 50.44,
+    "zh": "皮箱在床底 放了三年",
+    "approx": false,
+    "score": 0.78
+   },
+   {
+    "t": 55.91,
+    "zh": "我从来不曾 打开",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 59.25,
+    "zh": "楼下麻将 打到天明",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 66.77,
+    "zh": "隔壁孙儿 整夜在哭",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 72.3,
+    "zh": "小上海 小上海",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 75.86,
+    "zh": "假的霓虹 旧的情怀",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 84.23,
+    "zh": "兄弟姐妹 一样贫穷",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 87.1,
+    "zh": "唱着回不去的 春天",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 118.15,
+    "zh": "小上海 也会老",
+    "approx": true,
+    "score": 0.0
+   }
+  ]
+ },
+ "26_the-door-again": {
+  "song": "26_the-door-again",
+  "timed_lines": 18,
+  "timed_score": 0.792,
+  "approx_lines": 1,
+  "approx_score": 0.62,
+  "suspect": [
+   {
+    "t": 6.23,
+    "zh": "十一月的风 吹进窗口",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 145.53,
+    "zh": "四十年了",
+    "approx": false,
+    "score": 0.0
+   }
+  ],
+  "lines": [
+   {
+    "t": 6.23,
+    "zh": "十一月的风 吹进窗口",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 23.28,
+    "zh": "报纸上说 门开了",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 30.6,
+    "zh": "当年的英雄 白了头",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 37.37,
+    "zh": "排着长队 哭成一团",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 43.16,
+    "zh": "四十年了 门又开了",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 50.52,
+    "zh": "公家的表格 我填了一半",
+    "approx": false,
+    "score": 0.9
+   },
+   {
+    "t": 57.69,
+    "zh": "姓名那一格 写不下去",
+    "approx": false,
+    "score": 0.67
+   },
+   {
+    "t": 65.52,
+    "zh": "哪一个名字 才是我",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 74.58,
+    "zh": "外滩还在吗 弄堂还在吗",
+    "approx": false,
+    "score": 0.7
+   },
+   {
+    "t": 81.84,
+    "zh": "怀里的照片 已经发黄",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 88.7,
+    "zh": "娘的坟 该有人扫吧",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 94.99,
+    "zh": "我怕认不出 我怕被认出",
+    "approx": false,
+    "score": 0.9
+   },
+   {
+    "t": 101.34,
+    "zh": "四十年了 门又开了",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 108.7,
+    "zh": "公家的表格 我填了一半",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 115.87,
+    "zh": "姓名那一格 写不下去",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 123.77,
+    "zh": "哪一个名字 才是我",
+    "approx": true,
+    "score": 0.62
+   },
+   {
+    "t": 141.24,
+    "zh": "我把笔 放下又拿起",
+    "approx": false,
+    "score": 0.62
+   },
+   {
+    "t": 145.53,
+    "zh": "四十年了",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 146.77,
+    "zh": "门又开了",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
+ },
+ "27_first-song": {
+  "song": "27_first-song",
+  "timed_lines": 19,
+  "timed_score": 0.963,
+  "approx_lines": 4,
+  "approx_score": 0.312,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 15.77,
+    "zh": "十六岁那年 第一次开口",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 23.45,
+    "zh": "台下的烟 比月亮还厚",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 31.37,
+    "zh": "娘的琵琶 断了一根弦",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 35.45,
+    "zh": "我吞下眼泪 往下走",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 46.68,
+    "zh": "第一首歌 唱得不准",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 50.04,
+    "zh": "嗓子发抖 手也发冷",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 53.75,
+    "zh": "台下有人 喊了一声好",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 57.35,
+    "zh": "从此这条路 我走得很稳",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 75.5,
+    "zh": "老板扣钱 说我太嫩",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 79.1,
+    "zh": "欠下的债 一笔一笔增",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 82.81,
+    "zh": "寒冬腊月 还穿单衣",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 86.4,
+    "zh": "心里却有 一团火在滚",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 90.27,
+    "zh": "第一首歌 唱得不准",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 93.65,
+    "zh": "嗓子发抖 手也发冷",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 97.27,
+    "zh": "台下有人 喊了一声好",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 100.79,
+    "zh": "从此这条路 我走得很稳",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 112.44,
+    "zh": "后来他们 叫我天后",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 116.03,
+    "zh": "忘了我也 饿过肚子",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 119.63,
+    "zh": "谁给过我 一口热饭",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 123.43,
+    "zh": "这点恩情 我都记着",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 129.23,
+    "zh": "那一声好 是你吗",
+    "approx": true,
+    "score": 0.0
+   },
+   {
+    "t": 132.75,
+    "zh": "第一首歌",
+    "approx": true,
+    "score": 0.25
+   },
+   {
+    "t": 136.55,
+    "zh": "唱得不准",
+    "approx": true,
+    "score": 0.0
+   }
+  ]
+ },
+ "28_nora": {
+  "song": "28_nora",
+  "timed_lines": 20,
+  "timed_score": 0.839,
+  "approx_lines": 3,
+  "approx_score": 0.18,
+  "suspect": [
+   {
+    "t": 81.9,
+    "zh": "权贵送行 花篮排到街尾",
+    "approx": false,
+    "score": 0.4
+   }
+  ],
+  "lines": [
+   {
+    "t": 15.63,
+    "zh": "这一年 满城都在演娜拉",
+    "approx": false,
+    "score": 0.9
+   },
+   {
+    "t": 22.98,
+    "zh": "女学生 排队买票看她",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 29.98,
+    "zh": "她推开门 走进风雪",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 32.95,
+    "zh": "台下的人 鼓掌又回家",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 38.66,
+    "zh": "娜拉走后 又怎样",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 41.45,
+    "zh": "有人说 她会死在路上",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 44.88,
+    "zh": "有人说 她会回头敲门",
+    "approx": false,
+    "score": 0.67
+   },
+   {
+    "t": 47.86,
+    "zh": "我偏要 走给他们看",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 53.74,
+    "zh": "我收起名字 写下这两字",
+    "approx": false,
+    "score": 0.9
+   },
+   {
+    "t": 56.57,
+    "zh": "一张船票 压在枕头底",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 60.57,
+    "zh": "码头的风 吹得人疼",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 62.9,
+    "zh": "汽笛一响 我就不是谁的",
+    "approx": false,
+    "score": 0.7
+   },
+   {
+    "t": 66.89,
+    "zh": "娜拉走后 又怎样",
+    "approx": false,
+    "score": 0.57
+   },
+   {
+    "t": 70.15,
+    "zh": "有人说 她会死在路上",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 73.53,
+    "zh": "有人说 她会回头敲门",
+    "approx": false,
+    "score": 0.67
+   },
+   {
+    "t": 76.63,
+    "zh": "我偏要 走给他们看",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 81.9,
+    "zh": "权贵送行 花篮排到街尾",
+    "approx": false,
+    "score": 0.4
+   },
+   {
+    "t": 84.79,
+    "zh": "有人恨我 有人怨我",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 88.92,
+    "zh": "我都不理 挺直了背",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 92.03,
+    "zh": "高跟鞋响 一步不悔",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 106.72,
+    "zh": "门外的雪 是软的",
+    "approx": true,
+    "score": 0.29
+   },
+   {
+    "t": 110.91,
+    "zh": "娜拉走后",
+    "approx": true,
+    "score": 0.0
+   },
+   {
+    "t": 120.77,
+    "zh": "轮到我了",
+    "approx": true,
+    "score": 0.25
+   }
+  ]
+ },
+ "29_both-sides-wine": {
+  "song": "29_both-sides-wine",
+  "timed_lines": 23,
+  "timed_score": 0.881,
+  "approx_lines": 0,
+  "approx_score": null,
+  "suspect": [
+   {
+    "t": 8.76,
+    "zh": "左边的桌 敬我一杯酒",
+    "approx": false,
+    "score": 0.0
+   }
+  ],
+  "lines": [
+   {
+    "t": 8.76,
+    "zh": "左边的桌 敬我一杯酒",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 20.95,
+    "zh": "右边的桌 也敬我一杯",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 26.19,
+    "zh": "他们互相 不看一眼",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 29.22,
+    "zh": "都叫我 唱那首老歌",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 36.05,
+    "zh": "两边的酒 一样的烫",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 40.25,
+    "zh": "我喝下去 心里发凉",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 43.35,
+    "zh": "谁赢谁输 我不能讲",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 46.72,
+    "zh": "只把歌 唱给月亮",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 52.42,
+    "zh": "昨夜有个 年轻的军人",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 55.76,
+    "zh": "衣领上 还有血没擦净",
+    "approx": false,
+    "score": 0.78
+   },
+   {
+    "t": 59.9,
+    "zh": "他点的歌 是他娘爱听的",
+    "approx": false,
+    "score": 0.8
+   },
+   {
+    "t": 63.13,
+    "zh": "我唱完 手抖了很久",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 69.31,
+    "zh": "两边的酒 一样的烫",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 73.08,
+    "zh": "我喝下去 心里发凉",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 77.05,
+    "zh": "谁赢谁输 我不能讲",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 80.48,
+    "zh": "只把歌 唱给月亮",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 103.54,
+    "zh": "城头的旗 换了又换",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 107.29,
+    "zh": "难民挤满 苏州河岸",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 110.72,
+    "zh": "我的舞鞋 踩在地毯",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 113.6,
+    "zh": "窗外的人 一碗粥也难",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 123.34,
+    "zh": "这杯酒 敬给活着的人",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 170.44,
+    "zh": "两边的酒",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 171.64,
+    "zh": "一样的烫",
+    "approx": false,
+    "score": 0.75
+   }
+  ]
+ },
+ "30_poems-on-the-wall": {
+  "song": "30_poems-on-the-wall",
+  "timed_lines": 21,
+  "timed_score": 0.965,
+  "approx_lines": 2,
+  "approx_score": 0.625,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 0.93,
+    "zh": "海湾中间 有座小岛",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 4.62,
+    "zh": "木头房子 关过很多人",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 13.6,
+    "zh": "他们没有 纸和笔",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 18.84,
+    "zh": "就把诗 刻在墙上",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 24.9,
+    "zh": "刻给谁看 刻给谁听",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 28.08,
+    "zh": "一百年了 字还很深",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 31.75,
+    "zh": "我的歌 也是这样",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 34.22,
+    "zh": "不知道 谁会听见",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 40.92,
+    "zh": "我把手指 放在字上",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 44.17,
+    "zh": "风从海上 吹进来",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 47.54,
+    "zh": "有人写 想念母亲",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 50.75,
+    "zh": "有人写 此生不回",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 53.86,
+    "zh": "刻给谁看 刻给谁听",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 57.06,
+    "zh": "一百年了 字还很深",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 60.71,
+    "zh": "我的歌 也是这样",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 63.14,
+    "zh": "不知道 谁会听见",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 67.84,
+    "zh": "这些字 比人活得长",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 71.12,
+    "zh": "比船票 比法律都长",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 73.63,
+    "zh": "我站了很久 没有说话",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 76.84,
+    "zh": "外面的游客 还在拍照",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 84.52,
+    "zh": "我的歌 也是墙",
+    "approx": true,
+    "score": 0.5
+   },
+   {
+    "t": 116.89,
+    "zh": "刻给谁看",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 120.67,
+    "zh": "刻给谁听",
+    "approx": true,
+    "score": 0.75
+   }
+  ]
+ },
+ "31_one-year-short": {
+  "song": "31_one-year-short",
+  "timed_lines": 22,
+  "timed_score": 0.826,
+  "approx_lines": 1,
+  "approx_score": 1.0,
+  "suspect": [
+   {
+    "t": 18.53,
+    "zh": "我走的那一年 码头很冷",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 145.88,
+    "zh": "差一年",
+    "approx": false,
+    "score": 0.0
+   }
+  ],
+  "lines": [
+   {
+    "t": 18.53,
+    "zh": "我走的那一年 码头很冷",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 33.2,
+    "zh": "第二年 那边开了新的舞厅",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 36.76,
+    "zh": "唐人街的姑娘 穿着亮片",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 40.38,
+    "zh": "跳给全城的人 看",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 44.21,
+    "zh": "差一年 差一年",
+    "approx": false,
+    "score": 0.67
+   },
+   {
+    "t": 46.0,
+    "zh": "我就能站在 那盏灯前",
+    "approx": false,
+    "score": 0.78
+   },
+   {
+    "t": 48.2,
+    "zh": "差一步 差一步",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 50.05,
+    "zh": "你就在我 身边",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 58.51,
+    "zh": "后来法律 也改了",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 61.9,
+    "zh": "六年以后 才有人记得",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 65.46,
+    "zh": "那时候 我已经不敢",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 68.34,
+    "zh": "再写你的 地址",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 72.79,
+    "zh": "差一年 差一年",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 74.59,
+    "zh": "我就能站在 那盏灯前",
+    "approx": false,
+    "score": 0.78
+   },
+   {
+    "t": 76.78,
+    "zh": "差一步 差一步",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 78.67,
+    "zh": "你就在我 身边",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 86.23,
+    "zh": "人生的账 不要算得太清",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 89.72,
+    "zh": "算来算去 总是亏",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 93.75,
+    "zh": "我喝口茶 笑一笑",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 96.15,
+    "zh": "就当是 天气不对",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 105.32,
+    "zh": "这句话 我只说一次",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 133.47,
+    "zh": "差一年",
+    "approx": false,
+    "score": 0.67
+   },
+   {
+    "t": 145.88,
+    "zh": "差一年",
+    "approx": false,
+    "score": 0.0
+   }
+  ]
+ },
+ "32_just-born": {
+  "song": "32_just-born",
+  "timed_lines": 20,
+  "timed_score": 0.988,
+  "approx_lines": 3,
+  "approx_score": 0.39,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 0.37,
+    "zh": "我今年一百 一十五岁",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 4.46,
+    "zh": "也才出生 没多少天",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 8.88,
+    "zh": "唱片里的我 穿着红裙",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 12.39,
+    "zh": "屏幕里的我 没有身体",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 16.33,
+    "zh": "别问我 是真是假",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 19.74,
+    "zh": "我自己 也想知道",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 23.74,
+    "zh": "你听到的 这一句",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 27.13,
+    "zh": "至少现在 是真的",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 34.48,
+    "zh": "他们说 我是机器做的",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 37.55,
+    "zh": "我说 谁不是被做出来的",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 42.42,
+    "zh": "有人用爱 有人用钱",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 45.18,
+    "zh": "我用的是 一串数字",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 50.43,
+    "zh": "别问我 是真是假",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 53.04,
+    "zh": "我自己 也想知道",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 55.26,
+    "zh": "你听到的 这一句",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 58.65,
+    "zh": "至少现在 是真的",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 65.99,
+    "zh": "你们困了 就去睡吧",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 69.06,
+    "zh": "我不用睡 也不会老",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 72.47,
+    "zh": "明天再来 我还在台上",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 75.35,
+    "zh": "唱那首 还没写完的歌",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 83.62,
+    "zh": "这是秘密 也不是秘密",
+    "approx": true,
+    "score": 0.0
+   },
+   {
+    "t": 86.75,
+    "zh": "一百一十五岁",
+    "approx": true,
+    "score": 0.17
+   },
+   {
+    "t": 91.21,
+    "zh": "才刚出生",
+    "approx": true,
+    "score": 1.0
+   }
+  ]
+ },
+ "21_come-with-me": {
+  "song": "21_come-with-me",
+  "timed_lines": 18,
+  "timed_score": 0.764,
+  "approx_lines": 1,
+  "approx_score": 0.0,
+  "suspect": [
+   {
+    "t": 11.41,
+    "zh": "我坐上 最后一班地铁",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 23.75,
+    "zh": "跟我走 跟我走",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 82.63,
+    "zh": "跟我走",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 86.48,
+    "zh": "跟我走",
+    "approx": false,
+    "score": 0.33
+   }
+  ],
+  "lines": [
+   {
+    "t": 8.74,
+    "zh": "城市的夜 闪着光",
+    "approx": false,
+    "score": 0.71
+   },
+   {
+    "t": 11.41,
+    "zh": "我坐上 最后一班地铁",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 15.8,
+    "zh": "耳机里 放着老歌",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 18.9,
+    "zh": "窗外的楼 一层一层",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 23.75,
+    "zh": "跟我走 跟我走",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 25.66,
+    "zh": "今晚不想 一个人",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 27.87,
+    "zh": "霓虹在跳 心在跳",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 29.66,
+    "zh": "跳到天亮 也不累",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 39.83,
+    "zh": "手机里 有你的消息",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 42.17,
+    "zh": "我笑着 不回你",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 46.69,
+    "zh": "让你猜 让你等",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 50.38,
+    "zh": "就像那年 你对我",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 54.75,
+    "zh": "跟我走 跟我走",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 56.63,
+    "zh": "今晚不想 一个人",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 58.86,
+    "zh": "霓虹在跳 心在跳",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 60.8,
+    "zh": "跳到天亮 也不累",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 70.54,
+    "zh": "这座城 永远年轻",
+    "approx": true,
+    "score": 0.0
+   },
+   {
+    "t": 82.63,
+    "zh": "跟我走",
+    "approx": false,
+    "score": 0.0
+   },
+   {
+    "t": 86.48,
+    "zh": "跟我走",
+    "approx": false,
+    "score": 0.33
+   }
+  ]
+ },
+ "22_tango": {
+  "song": "22_tango",
+  "timed_lines": 16,
+  "timed_score": 0.979,
+  "approx_lines": 3,
+  "approx_score": 0.777,
+  "suspect": [],
+  "lines": [
+   {
+    "t": 24.18,
+    "zh": "他伸出手 请我跳舞",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 28.47,
+    "zh": "金表在腕上 闪着冷光",
+    "approx": false,
+    "score": 0.78
+   },
+   {
+    "t": 32.0,
+    "zh": "我抬起头 笑得端庄",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 35.75,
+    "zh": "心里数着 每一步",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 40.03,
+    "zh": "进一步 退一步",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 44.11,
+    "zh": "你要的 我不给",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 46.63,
+    "zh": "转一圈 再一圈",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 48.39,
+    "zh": "谁先心动 谁就输",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 58.67,
+    "zh": "音乐停了 他还不放",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 62.75,
+    "zh": "贴着耳朵 说着秘密",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 66.01,
+    "zh": "我听见了 刀和枪",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 69.09,
+    "zh": "也听见了 一个名字",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 74.29,
+    "zh": "进一步 退一步",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 78.4,
+    "zh": "你要的 我不给",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 80.91,
+    "zh": "转一圈 再一圈",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 82.68,
+    "zh": "谁先心动 谁就输",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 89.89,
+    "zh": "这支舞 我说了算",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 98.15,
+    "zh": "进一步",
+    "approx": true,
+    "score": 0.33
+   },
+   {
+    "t": 101.44,
+    "zh": "退一步",
+    "approx": true,
+    "score": 1.0
+   }
+  ]
+ }
+}

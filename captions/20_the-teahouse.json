@@ -1,0 +1,345 @@
+{
+ "song": "20_the-teahouse",
+ "title": "The Teahouse (茶馆)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 163.52,
+ "key": "A# major",
+ "key_match": 0.81,
+ "key_runner_up": "G minor",
+ "tempo_bpm": 57.5,
+ "tempo_by_stretch": [
+  57.41,
+  57.68
+ ],
+ "vocal_range": "G3 to D5",
+ "withheld_notes_needing_ear": [
+  3.0,
+  3.2,
+  3.48,
+  3.82,
+  4.1,
+  6.54,
+  6.72,
+  7.59,
+  8.31,
+  8.66,
+  29.03,
+  29.44,
+  29.8,
+  30.09,
+  30.81,
+  31.2,
+  31.86,
+  32.04,
+  32.22,
+  32.35,
+  32.64,
+  44.04,
+  44.37,
+  62.45,
+  62.58,
+  62.89,
+  63.23,
+  63.55,
+  64.25,
+  64.63,
+  65.32,
+  65.47,
+  65.65,
+  65.81,
+  82.06,
+  83.27,
+  96.0,
+  96.23,
+  96.51,
+  96.96,
+  97.17,
+  97.57,
+  97.8,
+  98.71,
+  99.08,
+  99.49,
+  100.8,
+  101.23,
+  101.58,
+  103.92,
+  104.06,
+  104.28,
+  104.66,
+  104.99,
+  105.6,
+  105.78,
+  106.31,
+  107.0,
+  107.19,
+  107.73,
+  107.89,
+  108.18,
+  108.41,
+  108.54,
+  108.74,
+  108.87,
+  109.21,
+  109.43,
+  111.87,
+  112.21,
+  112.6,
+  112.94,
+  113.3,
+  113.65,
+  113.85,
+  116.71,
+  116.9,
+  117.11,
+  117.25,
+  117.46,
+  117.6,
+  117.84,
+  119.52,
+  119.89,
+  120.27,
+  137.62,
+  137.93,
+  138.19,
+  138.58,
+  139.02,
+  139.97,
+  140.3,
+  141.58,
+  142.61
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, lo-fi hip hop, slow tempo, dusty boom bap drums, vinyl crackle, warm Rhodes piano, upright bass, muted trumpet, long sustained notes, legato, mellow, nostalgic",
+ "events": [
+  {
+   "t": 11.65,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 11.7,
+   "lane": "lyric",
+   "zh": "茶馆里头 热热闹闹",
+   "en": "The teahouse is buzzing",
+   "heard": "茶馆里头人人闹闹"
+  },
+  {
+   "t": 12.85,
+   "lane": "music",
+   "text": "drums and bass enter"
+  },
+  {
+   "t": 16.06,
+   "lane": "lyric",
+   "zh": "掌柜的算盘 噼啪在敲",
+   "en": "the owner's abacus clacks away"
+  },
+  {
+   "t": 19.88,
+   "lane": "lyric",
+   "zh": "跑堂的小哥 端着热茶",
+   "en": "The young waiter brings the hot tea",
+   "heard": "泡茶的小哥端着热茶"
+  },
+  {
+   "t": 23.7,
+   "lane": "lyric",
+   "zh": "嗑着瓜子 说些闲话",
+   "en": "people crack melon seeds and gossip"
+  },
+  {
+   "t": 27.25,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 27.3,
+   "lane": "lyric",
+   "zh": "你说呢 你说呢",
+   "en": "What do you think, what do you think",
+   "approx": true
+  },
+  {
+   "t": 33.15,
+   "lane": "lyric",
+   "zh": "那个角落 是谁呀",
+   "en": "who's that in the corner?"
+  },
+  {
+   "t": 36.72,
+   "lane": "lyric",
+   "zh": "咱们不问 也不说",
+   "en": "We don't ask, and we don't tell",
+   "heard": "他们不问也不说"
+  },
+  {
+   "t": 39.78,
+   "lane": "lyric",
+   "zh": "喝完这碗 再回家",
+   "en": "finish this bowl, then go on home"
+  },
+  {
+   "t": 45.59,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 45.64,
+   "lane": "lyric",
+   "zh": "左边坐着 两个商人",
+   "en": "Two businessmen on my left"
+  },
+  {
+   "t": 48.0,
+   "lane": "music",
+   "text": "bass stops"
+  },
+  {
+   "t": 49.9,
+   "lane": "lyric",
+   "zh": "右边是个 穿灰衣的人",
+   "en": "on my right, a man dressed in gray"
+  },
+  {
+   "t": 51.0,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 52.25,
+   "lane": "music",
+   "text": "bass stops"
+  },
+  {
+   "t": 54.07,
+   "lane": "lyric",
+   "zh": "他们说的 我都听得懂",
+   "en": "I understand every word they say"
+  },
+  {
+   "t": 54.5,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 57.56,
+   "lane": "lyric",
+   "zh": "却装作 什么也没听",
+   "en": "and act like I didn't hear a thing"
+  },
+  {
+   "t": 60.74,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 60.79,
+   "lane": "lyric",
+   "zh": "你说呢 你说呢",
+   "en": "What do you think, what do you think",
+   "approx": true
+  },
+  {
+   "t": 66.58,
+   "lane": "lyric",
+   "zh": "那个角落 是谁呀",
+   "en": "who's that in the corner?",
+   "heard": "哪个叫我是谁呀"
+  },
+  {
+   "t": 70.08,
+   "lane": "lyric",
+   "zh": "咱们不问 也不说",
+   "en": "We don't ask, and we don't tell",
+   "heard": "三问不问也不说"
+  },
+  {
+   "t": 73.21,
+   "lane": "lyric",
+   "zh": "喝完这碗 再回家",
+   "en": "finish this bowl, then go on home"
+  },
+  {
+   "t": 77.45,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 77.5,
+   "lane": "lyric",
+   "zh": "Nobody sees the girl who knows",
+   "en": "Nobody sees the girl who knows",
+   "approx": true
+  },
+  {
+   "t": 79.7,
+   "lane": "lyric",
+   "zh": "一杯清茶 慢慢凉",
+   "en": "a cup of plain tea going slowly cold",
+   "heard": "一杯清茶慢慢饮",
+   "approx": true
+  },
+  {
+   "t": 83.5,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 96.05,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 111.2,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 113.05,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 120.62,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 120.67,
+   "lane": "lyric",
+   "zh": "茶馆里头",
+   "en": "The teahouse"
+  },
+  {
+   "t": 123.25,
+   "lane": "vocal",
+   "text": "holds G4 for 1.9 s"
+  },
+  {
+   "t": 130.28,
+   "lane": "lyric",
+   "zh": "热热闹闹",
+   "en": "is buzzing",
+   "approx": true
+  },
+  {
+   "t": 130.53,
+   "lane": "vocal",
+   "text": "D5, her highest note of the song"
+  },
+  {
+   "t": 158.6,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 162.1,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 163.47,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

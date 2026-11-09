@@ -1,0 +1,297 @@
+{
+ "song": "02_neon-rain",
+ "title": "Neon Rain (霓虹雨)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 152.08,
+ "key": "A# major",
+ "key_match": 0.832,
+ "key_runner_up": "A# minor",
+ "tempo_bpm": 58.5,
+ "tempo_by_stretch": [
+  73.58,
+  58.52,
+  58.53,
+  58.51
+ ],
+ "vocal_range": "F3 to C5",
+ "withheld_notes_needing_ear": [
+  1.46,
+  70.31,
+  70.6,
+  71.08,
+  71.53,
+  71.66,
+  72.31,
+  72.47,
+  72.7
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, slow tempo, piano, upright bass, brushed drums, muted trumpet, noir, melancholic, vintage 1920s",
+ "events": [
+  {
+   "t": 1.77,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 1.82,
+   "lane": "lyric",
+   "zh": "雨落霓虹的街心",
+   "en": "Rain comes down in the middle of the neon street"
+  },
+  {
+   "t": 5.52,
+   "lane": "lyric",
+   "zh": "灯影摇晃不停",
+   "en": "and the lamplight won't stop shaking"
+  },
+  {
+   "t": 9.21,
+   "lane": "lyric",
+   "zh": "你说今夜等我来",
+   "en": "You said tonight, wait for me"
+  },
+  {
+   "t": 12.77,
+   "lane": "lyric",
+   "zh": "我却独自到天明",
+   "en": "and I was alone until morning",
+   "approx": true
+  },
+  {
+   "t": 17.18,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 17.23,
+   "lane": "lyric",
+   "zh": "酒杯映着旧梦境",
+   "en": "An old dream shines back from my glass"
+  },
+  {
+   "t": 17.5,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 20.12,
+   "lane": "lyric",
+   "zh": "小号低声在叹息",
+   "en": "the trumpet is sighing, low"
+  },
+  {
+   "t": 20.65,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 24.43,
+   "lane": "lyric",
+   "zh": "红裙沾着夜的冷",
+   "en": "The night's cold clings to my red dress"
+  },
+  {
+   "t": 28.03,
+   "lane": "lyric",
+   "zh": "唱给不归的人听",
+   "en": "I sing for the one who isn't coming home"
+  },
+  {
+   "t": 31.4,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 32.89,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 32.9,
+   "lane": "music",
+   "text": "drums enter"
+  },
+  {
+   "t": 32.94,
+   "lane": "lyric",
+   "zh": "丝绒的夜 慢慢地沉",
+   "en": "The velvet night sinks slowly",
+   "heard": "四月的夜慢慢的沉"
+  },
+  {
+   "t": 36.59,
+   "lane": "lyric",
+   "zh": "我把思念 唱成歌声",
+   "en": "I turn missing you into singing"
+  },
+  {
+   "t": 40.73,
+   "lane": "lyric",
+   "zh": "你若听见 别再回头",
+   "en": "If you hear it, don't look back"
+  },
+  {
+   "t": 44.51,
+   "lane": "lyric",
+   "zh": "让我一个人 留在雨中",
+   "en": "Leave me on my own in the rain"
+  },
+  {
+   "t": 47.49,
+   "lane": "vocal",
+   "text": "holds C4 for 2.1 s"
+  },
+  {
+   "t": 49.95,
+   "lane": "music",
+   "text": "drums and bass stop"
+  },
+  {
+   "t": 50.5,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 50.55,
+   "lane": "lyric",
+   "zh": "城市睡了 我还醒着",
+   "en": "The city's asleep and I'm still up"
+  },
+  {
+   "t": 53.85,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 56.8,
+   "lane": "lyric",
+   "zh": "麦克风是我的朋友",
+   "en": "the microphone is my friend"
+  },
+  {
+   "t": 60.89,
+   "lane": "lyric",
+   "zh": "台下的人 来来往往",
+   "en": "The crowd below me comes and goes"
+  },
+  {
+   "t": 64.37,
+   "lane": "lyric",
+   "zh": "谁还记得 我的温柔",
+   "en": "who still remembers how gentle I was"
+  },
+  {
+   "t": 73.25,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 73.3,
+   "lane": "lyric",
+   "zh": "雨停了 你还会想起我吗",
+   "en": "When the rain stops, will you still think of me?"
+  },
+  {
+   "t": 82.06,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 82.11,
+   "lane": "lyric",
+   "zh": "丝绒的夜 慢慢地沉",
+   "en": "The velvet night sinks slowly",
+   "heard": "四月的夜慢慢的沉"
+  },
+  {
+   "t": 85.75,
+   "lane": "lyric",
+   "zh": "我把思念 唱成歌声",
+   "en": "I turn missing you into singing"
+  },
+  {
+   "t": 89.93,
+   "lane": "lyric",
+   "zh": "你若听见 别再回头",
+   "en": "If you hear it, don't look back"
+  },
+  {
+   "t": 93.72,
+   "lane": "lyric",
+   "zh": "让我一个人 留在雨中",
+   "en": "Leave me on my own in the rain"
+  },
+  {
+   "t": 96.65,
+   "lane": "vocal",
+   "text": "holds C4 for 3.7 s"
+  },
+  {
+   "t": 102.15,
+   "lane": "music",
+   "text": "drums and bass stop"
+  },
+  {
+   "t": 104.25,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 105.15,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 121.39,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 121.44,
+   "lane": "lyric",
+   "zh": "霓虹雨 霓虹雨",
+   "en": "Neon rain, neon rain"
+  },
+  {
+   "t": 122.2,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 123.7,
+   "lane": "vocal",
+   "text": "C5, her highest note of the song"
+  },
+  {
+   "t": 123.75,
+   "lane": "music",
+   "text": "bass stops"
+  },
+  {
+   "t": 126.08,
+   "lane": "lyric",
+   "zh": "一夜到天明",
+   "en": "all night until morning"
+  },
+  {
+   "t": 126.25,
+   "lane": "music",
+   "text": "the other instruments stop"
+  },
+  {
+   "t": 127.45,
+   "lane": "vocal",
+   "text": "holds F4 for 4.2 s"
+  },
+  {
+   "t": 129.75,
+   "lane": "music",
+   "text": "the whole band comes back"
+  },
+  {
+   "t": 152.03,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

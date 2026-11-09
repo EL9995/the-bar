@@ -1,0 +1,360 @@
+{
+ "song": "29_both-sides-wine",
+ "title": "Both Sides' Wine (两边的酒)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 177.48,
+ "key": "A# major",
+ "key_match": 0.834,
+ "key_runner_up": "A# minor",
+ "tempo_bpm": 57.0,
+ "tempo_could_be_felt_at": 114.0,
+ "tempo_by_stretch": [
+  56.99,
+  56.98,
+  57.05
+ ],
+ "vocal_range": "F3 to D#5",
+ "withheld_notes_needing_ear": [
+  24.37,
+  103.21,
+  120.86,
+  121.1,
+  121.39,
+  121.58,
+  121.79,
+  122.14,
+  136.11,
+  136.35,
+  136.62,
+  136.89,
+  138.48,
+  140.55,
+  140.83,
+  141.15,
+  142.12,
+  142.49,
+  142.65,
+  142.99,
+  143.19,
+  144.52,
+  144.82,
+  145.03,
+  145.3,
+  145.62,
+  146.36,
+  146.68,
+  146.89,
+  147.19,
+  147.48,
+  147.66,
+  148.78,
+  149.0,
+  149.24,
+  149.52,
+  150.55,
+  150.88,
+  151.06,
+  151.44,
+  163.81,
+  164.13,
+  164.83,
+  165.28,
+  165.84,
+  166.57
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, slow tempo, piano, upright bass, brushed drums, muted trumpet, noir, melancholic, vintage 1920s",
+ "events": [
+  {
+   "t": 8.71,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 8.76,
+   "lane": "lyric",
+   "zh": "左边的桌 敬我一杯酒"
+  },
+  {
+   "t": 9.25,
+   "lane": "music",
+   "text": "the other instruments stop"
+  },
+  {
+   "t": 14.86,
+   "lane": "vocal",
+   "text": "holds F4 for 2.0 s"
+  },
+  {
+   "t": 16.55,
+   "lane": "music",
+   "text": "the other instruments come back"
+  },
+  {
+   "t": 16.8,
+   "lane": "music",
+   "text": "drums and bass enter"
+  },
+  {
+   "t": 17.0,
+   "lane": "music",
+   "text": "the whole band stops"
+  },
+  {
+   "t": 20.95,
+   "lane": "lyric",
+   "zh": "右边的桌 也敬我一杯"
+  },
+  {
+   "t": 23.15,
+   "lane": "music",
+   "text": "the whole band comes back"
+  },
+  {
+   "t": 26.19,
+   "lane": "lyric",
+   "zh": "他们互相 不看一眼"
+  },
+  {
+   "t": 29.22,
+   "lane": "lyric",
+   "zh": "都叫我 唱那首老歌"
+  },
+  {
+   "t": 36.0,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 36.0,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 36.05,
+   "lane": "lyric",
+   "zh": "两边的酒 一样的烫",
+   "heard": "两杯烈酒一样的汤"
+  },
+  {
+   "t": 38.3,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 40.05,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 40.25,
+   "lane": "lyric",
+   "zh": "我喝下去 心里发凉"
+  },
+  {
+   "t": 43.35,
+   "lane": "lyric",
+   "zh": "谁赢谁输 我不能讲",
+   "heard": "谁赢谁输我不能想"
+  },
+  {
+   "t": 46.72,
+   "lane": "lyric",
+   "zh": "只把歌 唱给月亮"
+  },
+  {
+   "t": 52.37,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 52.42,
+   "lane": "lyric",
+   "zh": "昨夜有个 年轻的军人"
+  },
+  {
+   "t": 55.76,
+   "lane": "lyric",
+   "zh": "衣领上 还有血没擦净"
+  },
+  {
+   "t": 59.9,
+   "lane": "lyric",
+   "zh": "他点的歌 是他娘爱听的"
+  },
+  {
+   "t": 63.13,
+   "lane": "lyric",
+   "zh": "我唱完 手抖了很久",
+   "heard": "我唱完收到了很久"
+  },
+  {
+   "t": 69.26,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 69.31,
+   "lane": "lyric",
+   "zh": "两边的酒 一样的烫",
+   "heard": "两杯的酒一样的烫"
+  },
+  {
+   "t": 69.8,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 72.88,
+   "lane": "vocal",
+   "text": "D#5, her highest note of the song"
+  },
+  {
+   "t": 73.08,
+   "lane": "lyric",
+   "zh": "我喝下去 心里发凉"
+  },
+  {
+   "t": 73.7,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 77.05,
+   "lane": "lyric",
+   "zh": "谁赢谁输 我不能讲",
+   "heard": "谁赢谁输我不能想"
+  },
+  {
+   "t": 80.48,
+   "lane": "lyric",
+   "zh": "只把歌 唱给月亮"
+  },
+  {
+   "t": 84.75,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 93.65,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 103.49,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 103.54,
+   "lane": "lyric",
+   "zh": "城头的旗 换了又换"
+  },
+  {
+   "t": 103.65,
+   "lane": "music",
+   "text": "drums and bass stop"
+  },
+  {
+   "t": 106.9,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 107.29,
+   "lane": "lyric",
+   "zh": "难民挤满 苏州河岸"
+  },
+  {
+   "t": 107.5,
+   "lane": "music",
+   "text": "drums and the other instruments stop"
+  },
+  {
+   "t": 109.9,
+   "lane": "music",
+   "text": "the other instruments come back"
+  },
+  {
+   "t": 110.72,
+   "lane": "lyric",
+   "zh": "我的舞鞋 踩在地毯"
+  },
+  {
+   "t": 111.65,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 111.8,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 113.6,
+   "lane": "lyric",
+   "zh": "窗外的人 一碗粥也难",
+   "heard": "城外的人一晚昼夜难"
+  },
+  {
+   "t": 113.75,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 116.82,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 116.87,
+   "lane": "lyric",
+   "zh": "I sing for anyone who stays",
+   "approx": true
+  },
+  {
+   "t": 123.34,
+   "lane": "lyric",
+   "zh": "这杯酒 敬给活着的人"
+  },
+  {
+   "t": 129.8,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 152.25,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 154.35,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 157.95,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 170.39,
+   "lane": "music",
+   "text": "[outro] 4 dB softer than the last section"
+  },
+  {
+   "t": 170.44,
+   "lane": "lyric",
+   "zh": "两边的酒"
+  },
+  {
+   "t": 171.64,
+   "lane": "lyric",
+   "zh": "一样的烫"
+  },
+  {
+   "t": 177.43,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "song": "24_after-the-door",
+ "title": "After the Door (门开以后)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 139.88,
+ "key": "F minor",
+ "key_match": 0.934,
+ "key_runner_up": "G# major",
+ "tempo_bpm": 57.5,
+ "tempo_by_stretch": [
+  57.52,
+  57.52
+ ],
+ "vocal_range": "F3 to C5",
+ "withheld_notes_needing_ear": [
+  6.38,
+  6.6,
+  6.95,
+  7.36,
+  7.91,
+  8.29,
+  8.62,
+  8.99,
+  9.63,
+  9.86,
+  10.38,
+  10.92,
+  51.75,
+  52.26,
+  52.76,
+  53.07,
+  122.16,
+  123.19,
+  123.33,
+  124.18,
+  124.98,
+  125.15,
+  127.35,
+  127.53,
+  127.74,
+  128.0,
+  128.35,
+  131.57,
+  131.76,
+  132.14,
+  132.48,
+  132.61,
+  132.98,
+  134.57,
+  134.78
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, slow tempo, piano, upright bass, brushed drums, muted trumpet, noir, melancholic, vintage 1920s",
+ "events": [
+  {
+   "t": 8.85,
+   "lane": "music",
+   "text": "the other instruments stop"
+  },
+  {
+   "t": 11.3,
+   "lane": "music",
+   "text": "the other instruments come back"
+  },
+  {
+   "t": 17.53,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 17.58,
+   "lane": "lyric",
+   "zh": "房租是我自己交",
+   "en": "I pay the rent myself"
+  },
+  {
+   "t": 21.12,
+   "lane": "lyric",
+   "zh": "几点回家没人找",
+   "en": "nobody looks for me, whatever time I get home"
+  },
+  {
+   "t": 26.28,
+   "lane": "lyric",
+   "zh": "水龙头滴了一夜",
+   "en": "The tap dripped all night"
+  },
+  {
+   "t": 29.41,
+   "lane": "lyric",
+   "zh": "隔壁电视在说笑",
+   "en": "the TV next door is laughing"
+  },
+  {
+   "t": 33.8,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 33.85,
+   "lane": "lyric",
+   "zh": "这间屋子不热闹",
+   "en": "This room isn't jumping"
+  },
+  {
+   "t": 36.55,
+   "lane": "music",
+   "text": "drums and bass enter"
+  },
+  {
+   "t": 37.84,
+   "lane": "lyric",
+   "zh": "每根线我都剪掉",
+   "en": "I've cut every string"
+  },
+  {
+   "t": 41.68,
+   "lane": "lyric",
+   "zh": "轻轻一拉没人来",
+   "en": "One light pull and no one comes",
+   "heard": "星星已拉没人来"
+  },
+  {
+   "t": 44.32,
+   "lane": "lyric",
+   "zh": "再拉只有灯在摇",
+   "en": "pull again, and only the lamp sways"
+  },
+  {
+   "t": 49.45,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 51.3,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 53.25,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 53.62,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 53.67,
+   "lane": "lyric",
+   "zh": "他们赌我会跌倒",
+   "en": "They bet I'd fall"
+  },
+  {
+   "t": 56.29,
+   "lane": "lyric",
+   "zh": "不然回头把门敲",
+   "en": "or come back knocking on the door"
+  },
+  {
+   "t": 61.73,
+   "lane": "lyric",
+   "zh": "我提皮箱过了桥",
+   "en": "I carried my suitcase over the bridge",
+   "heard": "我提笔想过了桥"
+  },
+  {
+   "t": 64.03,
+   "lane": "lyric",
+   "zh": "两样我都没做到",
+   "en": "and I didn't manage either one"
+  },
+  {
+   "t": 66.15,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 68.4,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 70.3,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 70.35,
+   "lane": "lyric",
+   "zh": "这间屋子不热闹",
+   "en": "This room isn't jumping"
+  },
+  {
+   "t": 71.71,
+   "lane": "vocal",
+   "text": "C5, her highest note of the song"
+  },
+  {
+   "t": 72.1,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 73.33,
+   "lane": "lyric",
+   "zh": "每根线我都剪掉",
+   "en": "I've cut every string"
+  },
+  {
+   "t": 77.14,
+   "lane": "lyric",
+   "zh": "轻轻一拉没人来",
+   "en": "One light pull and no one comes"
+  },
+  {
+   "t": 79.79,
+   "lane": "lyric",
+   "zh": "再拉只有灯在摇",
+   "en": "pull again, and only the lamp sways"
+  },
+  {
+   "t": 87.35,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 87.42,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 87.47,
+   "lane": "lyric",
+   "zh": "他们叫我洋娃娃",
+   "en": "They call me their little doll"
+  },
+  {
+   "t": 91.19,
+   "lane": "lyric",
+   "zh": "自由从来不便宜",
+   "en": "Freedom never came cheap"
+  },
+  {
+   "t": 96.58,
+   "lane": "lyric",
+   "zh": "Darling, I'm the only one in the room",
+   "en": "Darling, I'm the only one in the room",
+   "approx": true
+  },
+  {
+   "t": 102.61,
+   "lane": "lyric",
+   "zh": "窗外的雷早停了",
+   "en": "The thunder outside stopped long ago",
+   "approx": true
+  },
+  {
+   "t": 104.95,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 106.67,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 106.72,
+   "lane": "lyric",
+   "zh": "门是我亲手打开",
+   "en": "I opened that door with my own hands",
+   "heard": "那是我亲手打开"
+  },
+  {
+   "t": 110.6,
+   "lane": "lyric",
+   "zh": "钥匙还挂在我腰",
+   "en": "the key still hangs at my waist",
+   "heard": "还是还挂在我腰"
+  },
+  {
+   "t": 113.65,
+   "lane": "lyric",
+   "zh": "这间屋子不热闹",
+   "en": "This room isn't jumping"
+  },
+  {
+   "t": 117.34,
+   "lane": "lyric",
+   "zh": "今夜谁也不用逃",
+   "en": "Nobody has to run tonight"
+  },
+  {
+   "t": 139.83,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

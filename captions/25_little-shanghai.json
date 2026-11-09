@@ -1,0 +1,255 @@
+{
+ "song": "25_little-shanghai",
+ "title": "Little Shanghai (小上海)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 119.72,
+ "key": "C major",
+ "key_match": 0.879,
+ "key_runner_up": "C minor",
+ "tempo_bpm": 83.1,
+ "tempo_by_stretch": [
+  82.99,
+  83.13
+ ],
+ "vocal_range": "G3 to D#5",
+ "withheld_notes_needing_ear": [
+  8.86,
+  9.18,
+  10.5,
+  10.69,
+  22.09,
+  22.25,
+  23.52,
+  43.02,
+  43.19,
+  43.7,
+  43.87,
+  44.0,
+  44.24,
+  44.49,
+  47.45,
+  50.08,
+  53.87,
+  55.29,
+  65.44,
+  65.58,
+  71.19,
+  71.35,
+  71.68,
+  71.94
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, lo-fi hip hop, slow tempo, dusty boom bap drums, vinyl crackle, warm Rhodes piano, upright bass, muted trumpet, long sustained notes, legato, mellow, nostalgic",
+ "events": [
+  {
+   "t": 0.15,
+   "lane": "music",
+   "text": "drums stop"
+  },
+  {
+   "t": 0.55,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 0.6,
+   "lane": "lyric",
+   "zh": "北角的人 都说上海话",
+   "en": "Everyone in North Point talks Shanghainese",
+   "heard": "北郊的人都说上海话"
+  },
+  {
+   "t": 2.1,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 3.5,
+   "lane": "music",
+   "text": "bass and the other instruments enter"
+  },
+  {
+   "t": 6.05,
+   "lane": "lyric",
+   "zh": "渡轮靠岸 潮水正涨",
+   "en": "the ferry docks as the tide comes in"
+  },
+  {
+   "t": 11.13,
+   "lane": "lyric",
+   "zh": "邻家阿嫂 问我哪里来",
+   "en": "The woman next door asks where I'm from"
+  },
+  {
+   "t": 16.88,
+   "lane": "lyric",
+   "zh": "我说别问 喝杯热茶",
+   "en": "I say don't ask, have some hot tea"
+  },
+  {
+   "t": 24.35,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 25.47,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 25.52,
+   "lane": "lyric",
+   "zh": "小上海 小上海",
+   "en": "Little Shanghai, little Shanghai"
+  },
+  {
+   "t": 26.75,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 28.1,
+   "lane": "lyric",
+   "zh": "假的霓虹 旧的情怀",
+   "en": "fake neon and old feelings",
+   "heard": "家的霓虹旧的情怀"
+  },
+  {
+   "t": 30.95,
+   "lane": "lyric",
+   "zh": "兄弟姐妹 一样贫穷",
+   "en": "All of us equally broke"
+  },
+  {
+   "t": 33.5,
+   "lane": "lyric",
+   "zh": "唱着回不去的 春天",
+   "en": "singing about a spring we can't go back to"
+  },
+  {
+   "t": 38.37,
+   "lane": "vocal",
+   "text": "holds E4 for 2.1 s"
+  },
+  {
+   "t": 50.39,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 50.44,
+   "lane": "lyric",
+   "zh": "皮箱在床底 放了三年",
+   "en": "The suitcase has been under the bed three years",
+   "heard": "你像在抽屉放了三年"
+  },
+  {
+   "t": 55.91,
+   "lane": "lyric",
+   "zh": "我从来不曾 打开",
+   "en": "and I've never opened it"
+  },
+  {
+   "t": 59.25,
+   "lane": "lyric",
+   "zh": "楼下麻将 打到天明",
+   "en": "Mahjong downstairs until morning"
+  },
+  {
+   "t": 66.77,
+   "lane": "lyric",
+   "zh": "隔壁孙儿 整夜在哭",
+   "en": "the grandson next door crying all night",
+   "heard": "隔壁婶儿整夜在哭"
+  },
+  {
+   "t": 72.25,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 72.3,
+   "lane": "lyric",
+   "zh": "小上海 小上海",
+   "en": "Little Shanghai, little Shanghai"
+  },
+  {
+   "t": 73.25,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 75.86,
+   "lane": "lyric",
+   "zh": "假的霓虹 旧的情怀",
+   "en": "fake neon and old feelings",
+   "heard": "夹着霓虹中的情怀"
+  },
+  {
+   "t": 76.6,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 84.23,
+   "lane": "lyric",
+   "zh": "兄弟姐妹 一样贫穷",
+   "en": "All of us equally broke"
+  },
+  {
+   "t": 87.1,
+   "lane": "lyric",
+   "zh": "唱着回不去的 春天",
+   "en": "singing about a spring we can't go back to",
+   "approx": true
+  },
+  {
+   "t": 88.56,
+   "lane": "vocal",
+   "text": "holds G4 for 1.8 s"
+  },
+  {
+   "t": 93.42,
+   "lane": "vocal",
+   "text": "holds C4 for 1.9 s"
+  },
+  {
+   "t": 95.9,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 99.16,
+   "lane": "vocal",
+   "text": "D#5, her highest note of the song"
+  },
+  {
+   "t": 101.9,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 105.81,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 105.86,
+   "lane": "lyric",
+   "zh": "Nobody here is going home",
+   "en": "Nobody here is going home",
+   "approx": true
+  },
+  {
+   "t": 118.15,
+   "lane": "lyric",
+   "zh": "小上海 也会老",
+   "en": "even Little Shanghai gets old",
+   "approx": true
+  },
+  {
+   "t": 119.67,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "song": "19_december-eighth",
+ "title": "December Eighth (十二月八日)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 152.24,
+ "key": "D minor",
+ "key_match": 0.914,
+ "key_runner_up": "F major",
+ "tempo_bpm": 68.5,
+ "tempo_by_stretch": [
+  68.52,
+  68.5,
+  68.5
+ ],
+ "vocal_range": "F3 to D5",
+ "withheld_notes_needing_ear": [
+  56.55,
+  121.37,
+  123.25,
+  123.46,
+  124.52,
+  125.19,
+  145.84
+ ],
+ "style_tags_given_to_the_music_model": "1980s Mandopop ballad, power ballad, lush string orchestra, grand piano, soft electric bass, gentle drums, saxophone solo, dramatic, emotional, nostalgic, big chorus",
+ "events": [
+  {
+   "t": 7.6,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 14.26,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 14.31,
+   "lane": "lyric",
+   "zh": "十二月八日 天还没亮",
+   "en": "December eighth, before it was light"
+  },
+  {
+   "t": 14.8,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 21.44,
+   "lane": "lyric",
+   "zh": "外滩的钟声 敲得很慌",
+   "en": "the bell on the Bund rang in a panic"
+  },
+  {
+   "t": 28.04,
+   "lane": "lyric",
+   "zh": "铁门被锁上 街上没人",
+   "en": "The iron gates were locked, the streets were empty"
+  },
+  {
+   "t": 34.96,
+   "lane": "lyric",
+   "zh": "娃娃的房子 终于塌了",
+   "en": "and the doll's house finally fell in"
+  },
+  {
+   "t": 41.16,
+   "lane": "music",
+   "text": "[chorus] 4 dB louder than the last section"
+  },
+  {
+   "t": 41.21,
+   "lane": "lyric",
+   "zh": "我脱下舞鞋 赤脚逃跑",
+   "en": "I took off my dancing shoes and ran barefoot"
+  },
+  {
+   "t": 42.65,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 45.67,
+   "lane": "lyric",
+   "zh": "跟着人群 穿过桥",
+   "en": "with the crowd, across the bridge"
+  },
+  {
+   "t": 48.66,
+   "lane": "lyric",
+   "zh": "身后的炮声 一声一声",
+   "en": "The guns behind me, one after another"
+  },
+  {
+   "t": 52.66,
+   "lane": "lyric",
+   "zh": "追着我的影子 不肯饶",
+   "en": "chasing my shadow, showing no mercy",
+   "heard": "追着我的影子不肯让"
+  },
+  {
+   "t": 62.6,
+   "lane": "music",
+   "text": "drums enter"
+  },
+  {
+   "t": 63.53,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 63.58,
+   "lane": "lyric",
+   "zh": "多年的梦 碎在地上",
+   "en": "A dream I'd had for years, smashed on the ground"
+  },
+  {
+   "t": 70.53,
+   "lane": "lyric",
+   "zh": "金色的笼子 原来是牢",
+   "en": "the golden cage had been a prison all along"
+  },
+  {
+   "t": 77.35,
+   "lane": "lyric",
+   "zh": "我第一次看清 自己的脸",
+   "en": "For the first time I saw my own face"
+  },
+  {
+   "t": 78.05,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 80.3,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 84.21,
+   "lane": "lyric",
+   "zh": "不再是谁的 洋娃娃",
+   "en": "nobody's doll anymore"
+  },
+  {
+   "t": 90.18,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 90.23,
+   "lane": "lyric",
+   "zh": "我脱下舞鞋 赤脚逃跑",
+   "en": "I took off my dancing shoes and ran barefoot"
+  },
+  {
+   "t": 94.6,
+   "lane": "lyric",
+   "zh": "跟着人群 穿过桥",
+   "en": "with the crowd, across the bridge"
+  },
+  {
+   "t": 97.71,
+   "lane": "lyric",
+   "zh": "身后的炮声 一声一声",
+   "en": "The guns behind me, one after another"
+  },
+  {
+   "t": 101.79,
+   "lane": "lyric",
+   "zh": "追着我的影子 不肯饶",
+   "en": "chasing my shadow, showing no mercy",
+   "approx": true
+  },
+  {
+   "t": 105.53,
+   "lane": "vocal",
+   "text": "holds D4 for 2.0 s"
+  },
+  {
+   "t": 107.79,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 107.84,
+   "lane": "lyric",
+   "zh": "Now I know the door was open",
+   "en": "Now I know the door was open",
+   "approx": true
+  },
+  {
+   "t": 110.3,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 112.19,
+   "lane": "lyric",
+   "zh": "我的歌 自己唱",
+   "en": "my songs are mine to sing"
+  },
+  {
+   "t": 113.2,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 114.9,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 116.71,
+   "lane": "vocal",
+   "text": "holds D4 for 2.6 s"
+  },
+  {
+   "t": 117.8,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 119.8,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 127.45,
+   "lane": "music",
+   "text": "[outro] 5 dB softer than the last section"
+  },
+  {
+   "t": 127.5,
+   "lane": "lyric",
+   "zh": "十二月八日",
+   "en": "December eighth"
+  },
+  {
+   "t": 129.78,
+   "lane": "vocal",
+   "text": "D5, her highest note of the song"
+  },
+  {
+   "t": 133.6,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 139.8,
+   "lane": "lyric",
+   "zh": "天亮了",
+   "en": "and now it's light"
+  },
+  {
+   "t": 143.55,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 152.19,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

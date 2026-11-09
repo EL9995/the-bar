@@ -1,0 +1,265 @@
+{
+ "song": "23_the-last-record",
+ "title": "The Last Record (最后的唱片)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 172.36,
+ "key": "D major",
+ "key_match": 0.826,
+ "key_runner_up": "D minor",
+ "tempo_bpm": 68.0,
+ "tempo_by_stretch": [
+  68.01,
+  68.0
+ ],
+ "vocal_range": "G3 to C5",
+ "withheld_notes_needing_ear": [
+  11.8,
+  19.62,
+  20.26,
+  20.41,
+  21.33,
+  21.85,
+  22.02,
+  32.0,
+  32.48
+ ],
+ "style_tags_given_to_the_music_model": "1980s Mandopop ballad, power ballad, lush string orchestra, grand piano, soft electric bass, gentle drums, saxophone solo, dramatic, emotional, nostalgic, big chorus",
+ "events": [
+  {
+   "t": 12.25,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 22.46,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 22.51,
+   "lane": "lyric",
+   "zh": "录音室里 灯光很暗",
+   "en": "The lights are low in the studio"
+  },
+  {
+   "t": 29.2,
+   "lane": "lyric",
+   "zh": "年轻的人 为我调琴",
+   "en": "a young man tunes up for me"
+  },
+  {
+   "t": 35.39,
+   "lane": "lyric",
+   "zh": "我清了清嗓子 唱起旧歌",
+   "en": "I clear my throat and sing the old song"
+  },
+  {
+   "t": 40.95,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 42.04,
+   "lane": "lyric",
+   "zh": "眼角的泪 不肯掉下",
+   "en": "and the tear in my eye refuses to fall"
+  },
+  {
+   "t": 44.85,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 49.43,
+   "lane": "music",
+   "text": "[chorus] 5 dB louder than the last section"
+  },
+  {
+   "t": 49.48,
+   "lane": "lyric",
+   "zh": "这是最后的唱片",
+   "en": "This is the last record"
+  },
+  {
+   "t": 50.05,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 52.13,
+   "lane": "lyric",
+   "zh": "留给天涯 寻我的人",
+   "en": "for whoever's out there, looking for me"
+  },
+  {
+   "t": 56.49,
+   "lane": "lyric",
+   "zh": "沙哑的声音 也很温柔",
+   "en": "A cracked voice can be gentle too"
+  },
+  {
+   "t": 63.89,
+   "lane": "lyric",
+   "zh": "唱尽一生 的风尘",
+   "en": "singing out a whole life on the road and in the clubs",
+   "heard": "尝尽一生的风尘"
+  },
+  {
+   "t": 64.2,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 71.2,
+   "lane": "music",
+   "text": "drums enter"
+  },
+  {
+   "t": 71.43,
+   "lane": "music",
+   "text": "[verse] 3 dB louder than the last section"
+  },
+  {
+   "t": 71.48,
+   "lane": "lyric",
+   "zh": "桌上一张 泛黄的图",
+   "en": "A yellowed picture on the table"
+  },
+  {
+   "t": 71.65,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 73.65,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 74.8,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 77.51,
+   "lane": "lyric",
+   "zh": "是那年的港湾 和蓝色的帆",
+   "en": "that year's harbor and a blue sail"
+  },
+  {
+   "t": 84.89,
+   "lane": "lyric",
+   "zh": "我总以为 你会回头",
+   "en": "I always thought you'd turn around"
+  },
+  {
+   "t": 91.68,
+   "lane": "lyric",
+   "zh": "原来是我 在等自己",
+   "en": "turns out I was waiting for myself"
+  },
+  {
+   "t": 96.4,
+   "lane": "vocal",
+   "text": "holds D4 for 3.0 s"
+  },
+  {
+   "t": 98.89,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 98.94,
+   "lane": "lyric",
+   "zh": "这是最后的唱片",
+   "en": "This is the last record"
+  },
+  {
+   "t": 101.62,
+   "lane": "lyric",
+   "zh": "留给天涯 寻我的人",
+   "en": "for whoever's out there, looking for me"
+  },
+  {
+   "t": 105.93,
+   "lane": "lyric",
+   "zh": "沙哑的声音 也很温柔",
+   "en": "A cracked voice can be gentle too"
+  },
+  {
+   "t": 113.0,
+   "lane": "lyric",
+   "zh": "唱尽一生 的风尘",
+   "en": "singing out a whole life on the road and in the clubs"
+  },
+  {
+   "t": 116.91,
+   "lane": "vocal",
+   "text": "holds D4 for 3.3 s"
+  },
+  {
+   "t": 120.54,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 120.59,
+   "lane": "lyric",
+   "zh": "Play it loud so he can hear",
+   "en": "Play it loud so he can hear",
+   "approx": true
+  },
+  {
+   "t": 124.17,
+   "lane": "vocal",
+   "text": "C5, her highest note of the song"
+  },
+  {
+   "t": 131.5,
+   "lane": "vocal",
+   "text": "holds A4 for 3.8 s"
+  },
+  {
+   "t": 132.65,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 135.84,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 135.89,
+   "lane": "lyric",
+   "zh": "最后的唱片",
+   "en": "The last record"
+  },
+  {
+   "t": 136.65,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 142.36,
+   "lane": "lyric",
+   "zh": "送给你",
+   "en": "is for you"
+  },
+  {
+   "t": 143.6,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 149.4,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 172.31,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

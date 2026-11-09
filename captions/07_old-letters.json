@@ -1,0 +1,301 @@
+{
+ "song": "07_old-letters",
+ "title": "Old Letters (旧信)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 149.12,
+ "key": "unclear",
+ "key_match": 0.695,
+ "key_runner_up": "F# major",
+ "tempo_bpm": 62.4,
+ "tempo_by_stretch": [
+  62.24,
+  62.35,
+  62.5
+ ],
+ "vocal_range": "F#3 to C#5",
+ "withheld_notes_needing_ear": [
+  32.77,
+  59.75,
+  60.03,
+  60.24,
+  60.49,
+  60.79,
+  61.13,
+  128.98,
+  129.27,
+  129.84,
+  129.98,
+  130.44,
+  130.71,
+  130.98,
+  131.2,
+  131.39,
+  131.64,
+  132.15,
+  132.35,
+  132.6,
+  133.3,
+  133.59,
+  135.78,
+  136.02,
+  136.66,
+  136.96,
+  137.14,
+  137.42,
+  137.62
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, lo-fi hip hop, slow tempo, dusty boom bap drums, vinyl crackle, warm Rhodes piano, upright bass, muted trumpet, long sustained notes, legato, mellow, nostalgic",
+ "events": [
+  {
+   "t": 0.05,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 16.33,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 16.38,
+   "lane": "lyric",
+   "zh": "抽屉里 一叠旧信",
+   "en": "A stack of old letters in the drawer"
+  },
+  {
+   "t": 18.25,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 18.25,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 21.79,
+   "lane": "lyric",
+   "zh": "字迹 已经模糊不清",
+   "en": "the handwriting has gone blurry"
+  },
+  {
+   "t": 25.71,
+   "lane": "lyric",
+   "zh": "你写的 每一个字",
+   "en": "Every word you wrote"
+  },
+  {
+   "t": 28.3,
+   "lane": "lyric",
+   "zh": "我都读了 一遍又一遍",
+   "en": "I've read again and again"
+  },
+  {
+   "t": 30.95,
+   "lane": "music",
+   "text": "the whole band stops"
+  },
+  {
+   "t": 33.65,
+   "lane": "music",
+   "text": "the whole band comes back"
+  },
+  {
+   "t": 34.05,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 34.1,
+   "lane": "lyric",
+   "zh": "一封旧信 一盏灯",
+   "en": "One old letter, one lamp"
+  },
+  {
+   "t": 34.35,
+   "lane": "vocal",
+   "text": "C#5, her highest note of the song"
+  },
+  {
+   "t": 38.05,
+   "lane": "lyric",
+   "zh": "一个人 坐到天明",
+   "en": "sitting alone until morning"
+  },
+  {
+   "t": 44.16,
+   "lane": "lyric",
+   "zh": "信里写着 你会回来",
+   "en": "The letter says you'll come back"
+  },
+  {
+   "t": 46.59,
+   "lane": "lyric",
+   "zh": "我还在等 那一天",
+   "en": "I'm still waiting for that day",
+   "heard": "我还在等待一天"
+  },
+  {
+   "t": 63.3,
+   "lane": "music",
+   "text": "drums and bass stop"
+  },
+  {
+   "t": 64.12,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 64.17,
+   "lane": "lyric",
+   "zh": "邮差 走过门前",
+   "en": "The postman walks past my door",
+   "heard": "悠着走过门前"
+  },
+  {
+   "t": 64.35,
+   "lane": "music",
+   "text": "the other instruments stop"
+  },
+  {
+   "t": 66.73,
+   "lane": "lyric",
+   "zh": "没有停下 也没有看见",
+   "en": "doesn't stop, doesn't even see it"
+  },
+  {
+   "t": 67.4,
+   "lane": "music",
+   "text": "drums and the other instruments come back"
+  },
+  {
+   "t": 68.4,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 71.18,
+   "lane": "lyric",
+   "zh": "我把回信 写了又撕",
+   "en": "I write my answer and tear it up"
+  },
+  {
+   "t": 74.6,
+   "lane": "lyric",
+   "zh": "不知寄到 哪个地方",
+   "en": "I wouldn't know where to send it"
+  },
+  {
+   "t": 80.29,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 80.34,
+   "lane": "lyric",
+   "zh": "一封旧信 一盏灯",
+   "en": "One old letter, one lamp"
+  },
+  {
+   "t": 86.61,
+   "lane": "lyric",
+   "zh": "一个人 坐到天明",
+   "en": "sitting alone until morning"
+  },
+  {
+   "t": 90.55,
+   "lane": "lyric",
+   "zh": "信里写着 你会回来",
+   "en": "The letter says you'll come back",
+   "heard": "心里写着你会回来",
+   "approx": true
+  },
+  {
+   "t": 97.26,
+   "lane": "lyric",
+   "zh": "我还在等 那一天",
+   "en": "I'm still waiting for that day",
+   "approx": true
+  },
+  {
+   "t": 102.03,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 102.08,
+   "lane": "lyric",
+   "zh": "Write to me when the rain is gone",
+   "en": "Write to me when the rain is gone",
+   "approx": true
+  },
+  {
+   "t": 105.32,
+   "lane": "lyric",
+   "zh": "我会读到 天明",
+   "en": "I'll read until morning",
+   "heard": "我会等到天明"
+  },
+  {
+   "t": 110.25,
+   "lane": "music",
+   "text": "drums and bass stop"
+  },
+  {
+   "t": 111.08,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 111.13,
+   "lane": "lyric",
+   "zh": "一封旧信 一盏灯",
+   "en": "One old letter, one lamp"
+  },
+  {
+   "t": 113.6,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 117.34,
+   "lane": "lyric",
+   "zh": "一个人 坐到天明",
+   "en": "sitting alone until morning"
+  },
+  {
+   "t": 121.12,
+   "lane": "lyric",
+   "zh": "信里写着 你会回来",
+   "en": "The letter says you'll come back"
+  },
+  {
+   "t": 123.59,
+   "lane": "lyric",
+   "zh": "我还在等 那一天",
+   "en": "I'm still waiting for that day"
+  },
+  {
+   "t": 142.19,
+   "lane": "music",
+   "text": "[outro] 10 dB softer than the last section"
+  },
+  {
+   "t": 142.24,
+   "lane": "lyric",
+   "zh": "一封旧信",
+   "en": "One old letter"
+  },
+  {
+   "t": 146.03,
+   "lane": "lyric",
+   "zh": "一盏灯",
+   "en": "one lamp"
+  },
+  {
+   "t": 149.07,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

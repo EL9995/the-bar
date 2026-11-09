@@ -1,0 +1,238 @@
+{
+ "song": "14_gold-mountain-fog",
+ "title": "Gold Mountain Fog (金山的雾)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 179.96,
+ "key": "unclear",
+ "key_match": 0.756,
+ "key_runner_up": "F major",
+ "tempo_bpm": 65.0,
+ "tempo_by_stretch": [
+  65.0
+ ],
+ "vocal_range": "G3 to D5",
+ "withheld_notes_needing_ear": [
+  27.28,
+  27.55,
+  27.79,
+  28.25,
+  28.98,
+  147.24,
+  147.48,
+  173.63,
+  174.55,
+  175.89
+ ],
+ "style_tags_given_to_the_music_model": "1980s Mandopop ballad, power ballad, lush string orchestra, grand piano, soft electric bass, gentle drums, saxophone solo, dramatic, emotional, nostalgic, big chorus",
+ "events": [
+  {
+   "t": 10.8,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 14.15,
+   "lane": "music",
+   "text": "drums and bass enter"
+  },
+  {
+   "t": 16.4,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 30.55,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 30.74,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 30.79,
+   "lane": "lyric",
+   "zh": "金山的雾 漫过了桥",
+   "en": "The fog of Gold Mountain rolls over the bridge",
+   "heard": "青山的雾漫过了桥"
+  },
+  {
+   "t": 37.67,
+   "lane": "lyric",
+   "zh": "海鸥一群 在码头绕",
+   "en": "a flock of gulls circles the docks",
+   "heard": "还有一群在马头绕"
+  },
+  {
+   "t": 44.13,
+   "lane": "lyric",
+   "zh": "唐人街里 灯笼通红",
+   "en": "The lanterns in Chinatown are glowing red"
+  },
+  {
+   "t": 51.16,
+   "lane": "lyric",
+   "zh": "你说我的歌 像家乡的调",
+   "en": "you said my song sounded like home"
+  },
+  {
+   "t": 58.39,
+   "lane": "music",
+   "text": "[chorus] 7 dB louder than the last section"
+  },
+  {
+   "t": 58.44,
+   "lane": "lyric",
+   "zh": "寻寻觅觅 万里来相见",
+   "en": "All that searching, ten thousand miles to find you"
+  },
+  {
+   "t": 59.1,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 62.26,
+   "lane": "lyric",
+   "zh": "不觉春天 已过了一半",
+   "en": "and before I knew it, spring was half gone"
+  },
+  {
+   "t": 66.39,
+   "lane": "lyric",
+   "zh": "你牵着我 走过绿草地",
+   "en": "You took my hand across the green grass"
+  },
+  {
+   "t": 71.49,
+   "lane": "lyric",
+   "zh": "旅人的心 也想留下",
+   "en": "and even a traveler's heart wanted to stay"
+  },
+  {
+   "t": 75.05,
+   "lane": "vocal",
+   "text": "holds D4 for 2.0 s"
+  },
+  {
+   "t": 77.15,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 85.42,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 85.47,
+   "lane": "lyric",
+   "zh": "你写的信 卷在我手",
+   "en": "Your letter is rolled up in my hand"
+  },
+  {
+   "t": 93.14,
+   "lane": "lyric",
+   "zh": "约好明年 雪落的时候",
+   "en": "we said next year, when the snow falls"
+  },
+  {
+   "t": 99.61,
+   "lane": "lyric",
+   "zh": "一个女子 漂洋过海",
+   "en": "A woman who crossed a whole ocean"
+  },
+  {
+   "t": 106.91,
+   "lane": "lyric",
+   "zh": "却把真心 交给了你",
+   "en": "and handed her real heart over to you"
+  },
+  {
+   "t": 113.78,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 113.83,
+   "lane": "lyric",
+   "zh": "寻寻觅觅 万里来相见",
+   "en": "All that searching, ten thousand miles to find you"
+  },
+  {
+   "t": 117.64,
+   "lane": "lyric",
+   "zh": "不觉春天 已过了一半",
+   "en": "and before I knew it, spring was half gone"
+  },
+  {
+   "t": 121.78,
+   "lane": "lyric",
+   "zh": "你牵着我 走过绿草地",
+   "en": "You took my hand across the green grass"
+  },
+  {
+   "t": 126.85,
+   "lane": "lyric",
+   "zh": "旅人的心 也想留下",
+   "en": "and even a traveler's heart wanted to stay"
+  },
+  {
+   "t": 130.41,
+   "lane": "vocal",
+   "text": "holds D4 for 2.4 s"
+  },
+  {
+   "t": 133.81,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 133.86,
+   "lane": "lyric",
+   "zh": "I can hear the ocean call",
+   "en": "I can hear the ocean call",
+   "approx": true
+  },
+  {
+   "t": 140.99,
+   "lane": "lyric",
+   "zh": "云在天边 慢慢走",
+   "en": "clouds moving slowly at the edge of the sky"
+  },
+  {
+   "t": 142.71,
+   "lane": "vocal",
+   "text": "D5, her highest note of the song"
+  },
+  {
+   "t": 147.85,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 163.09,
+   "lane": "music",
+   "text": "[outro] 7 dB softer than the last section"
+  },
+  {
+   "t": 163.14,
+   "lane": "lyric",
+   "zh": "金山的雾",
+   "en": "The fog of Gold Mountain",
+   "heard": "青山的雾"
+  },
+  {
+   "t": 167.71,
+   "lane": "lyric",
+   "zh": "散了又来",
+   "en": "clears, and comes back"
+  },
+  {
+   "t": 179.91,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

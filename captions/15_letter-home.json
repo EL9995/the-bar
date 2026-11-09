@@ -1,0 +1,297 @@
+{
+ "song": "15_letter-home",
+ "title": "Letter Home (家书)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 165.8,
+ "key": "A# major",
+ "key_match": 0.942,
+ "key_runner_up": "F major",
+ "tempo_bpm": 71.0,
+ "tempo_by_stretch": [
+  71.01,
+  71.0
+ ],
+ "vocal_range": "G3 to D5",
+ "withheld_notes_needing_ear": [
+  70.19,
+  70.94,
+  71.35,
+  71.88,
+  133.3,
+  133.5,
+  133.73,
+  134.17,
+  134.48,
+  136.25,
+  136.68,
+  137.02,
+  137.23,
+  137.58,
+  140.95,
+  141.19,
+  144.51,
+  146.81,
+  147.0,
+  147.19,
+  147.4,
+  147.68,
+  147.95
+ ],
+ "style_tags_given_to_the_music_model": "1980s Mandopop ballad, power ballad, lush string orchestra, grand piano, soft electric bass, gentle drums, saxophone solo, dramatic, emotional, nostalgic, big chorus",
+ "events": [
+  {
+   "t": 6.8,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 7.4,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 7.55,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 19.02,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 19.07,
+   "lane": "lyric",
+   "zh": "南京路口 炮声刚停",
+   "en": "At the corner of Nanjing Road, the guns have just stopped",
+   "heard": "南京路口爬山岗顶"
+  },
+  {
+   "t": 25.75,
+   "lane": "lyric",
+   "zh": "我在灯下 给你写信",
+   "en": "I'm under the lamp, writing to you"
+  },
+  {
+   "t": 32.58,
+   "lane": "lyric",
+   "zh": "一字一顿 写得很慢",
+   "en": "One word at a time, very slowly"
+  },
+  {
+   "t": 37.66,
+   "lane": "lyric",
+   "zh": "怕你读出 我的伤心",
+   "en": "afraid you'll read how sad I am"
+  },
+  {
+   "t": 45.19,
+   "lane": "music",
+   "text": "[chorus] 4 dB louder than the last section"
+  },
+  {
+   "t": 45.24,
+   "lane": "lyric",
+   "zh": "家在这里 你在那边",
+   "en": "Home is here and you're over there",
+   "heard": "家在这里你在哪边"
+  },
+  {
+   "t": 47.4,
+   "lane": "music",
+   "text": "drums enter"
+  },
+  {
+   "t": 47.95,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 52.0,
+   "lane": "lyric",
+   "zh": "中间隔着 千山万水",
+   "en": "with a thousand mountains and rivers in between"
+  },
+  {
+   "t": 59.17,
+   "lane": "lyric",
+   "zh": "我把思念 存在信里",
+   "en": "I keep my missing you in these letters",
+   "heard": "我把思念存在心里"
+  },
+  {
+   "t": 65.1,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 65.53,
+   "lane": "lyric",
+   "zh": "一封一封 寄往天边",
+   "en": "and send them one by one to the end of the sky",
+   "heard": "一缝一缝寄往天边"
+  },
+  {
+   "t": 68.35,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 72.25,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 73.49,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 73.54,
+   "lane": "lyric",
+   "zh": "耳边还有 你的笑声",
+   "en": "I can still hear you laughing"
+  },
+  {
+   "t": 74.75,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 82.81,
+   "lane": "lyric",
+   "zh": "珍珠项链 还在颈上",
+   "en": "the pearl necklace is still around my neck",
+   "heard": "珍珠项链还在肩上"
+  },
+  {
+   "t": 89.05,
+   "lane": "lyric",
+   "zh": "才说再见 又是一年",
+   "en": "We'd only just said goodbye, and another year is gone"
+  },
+  {
+   "t": 95.0,
+   "lane": "lyric",
+   "zh": "猜不到你 何时回来",
+   "en": "and I can't guess when you'll be back"
+  },
+  {
+   "t": 100.85,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 100.9,
+   "lane": "lyric",
+   "zh": "家在这里 你在那边",
+   "en": "Home is here and you're over there",
+   "heard": "家在这里你在哪边"
+  },
+  {
+   "t": 103.76,
+   "lane": "vocal",
+   "text": "holds G4 for 2.9 s"
+  },
+  {
+   "t": 107.86,
+   "lane": "lyric",
+   "zh": "中间隔着 千山万水",
+   "en": "with a thousand mountains and rivers in between"
+  },
+  {
+   "t": 110.48,
+   "lane": "vocal",
+   "text": "holds D4 for 2.4 s"
+  },
+  {
+   "t": 115.03,
+   "lane": "lyric",
+   "zh": "我把思念 存在信里",
+   "en": "I keep my missing you in these letters",
+   "heard": "我把思念存在心里"
+  },
+  {
+   "t": 121.27,
+   "lane": "lyric",
+   "zh": "一封一封 寄往天边",
+   "en": "and send them one by one to the end of the sky"
+  },
+  {
+   "t": 124.05,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 126.91,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 126.96,
+   "lane": "lyric",
+   "zh": "Please come home to me, my love",
+   "en": "Please come home to me, my love",
+   "approx": true
+  },
+  {
+   "t": 127.5,
+   "lane": "lyric",
+   "zh": "这一次 我不再走",
+   "en": "this time I won't leave",
+   "approx": true
+  },
+  {
+   "t": 127.73,
+   "lane": "vocal",
+   "text": "D5, her highest note of the song"
+  },
+  {
+   "t": 138.15,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 144.75,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 149.85,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 149.88,
+   "lane": "music",
+   "text": "[outro] 4 dB softer than the last section"
+  },
+  {
+   "t": 149.93,
+   "lane": "lyric",
+   "zh": "家书一封",
+   "en": "A letter from home"
+  },
+  {
+   "t": 151.63,
+   "lane": "vocal",
+   "text": "holds G4 for 2.6 s"
+  },
+  {
+   "t": 156.76,
+   "lane": "lyric",
+   "zh": "寄不到你",
+   "en": "that can't reach you"
+  },
+  {
+   "t": 159.45,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 165.75,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

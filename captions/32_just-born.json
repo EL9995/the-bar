@@ -1,0 +1,306 @@
+{
+ "song": "32_just-born",
+ "title": "Just Born (才刚出生)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 127.4,
+ "key": "C major",
+ "key_match": 0.898,
+ "key_runner_up": "E minor",
+ "tempo_bpm": 61.1,
+ "tempo_by_stretch": [
+  60.92,
+  61.3
+ ],
+ "vocal_range": "G3 to B4",
+ "withheld_notes_needing_ear": [
+  49.44,
+  49.57,
+  94.14,
+  94.43,
+  94.88,
+  95.02,
+  95.36,
+  96.57,
+  96.7,
+  97.15,
+  98.81,
+  99.04,
+  99.31,
+  99.49,
+  99.8,
+  100.01,
+  100.25,
+  100.44,
+  100.79,
+  101.02,
+  102.07,
+  102.74,
+  102.97,
+  103.26,
+  103.46,
+  103.73,
+  104.2,
+  104.41,
+  104.76,
+  105.85,
+  106.05,
+  106.35,
+  106.65,
+  107.16,
+  107.6,
+  108.1,
+  108.45,
+  108.91,
+  113.71,
+  113.95,
+  114.18,
+  114.45,
+  114.69,
+  114.95,
+  115.21,
+  115.49,
+  115.64,
+  115.92,
+  116.14,
+  116.43,
+  117.62,
+  117.87,
+  118.12,
+  118.37,
+  118.59,
+  118.85,
+  119.07,
+  119.35,
+  119.56,
+  119.81,
+  120.07,
+  120.31,
+  120.58,
+  120.78,
+  121.07,
+  121.55,
+  121.79,
+  122.03,
+  122.26,
+  123.48,
+  123.8,
+  124.23
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, lo-fi hip hop, slow tempo, dusty boom bap drums, vinyl crackle, warm Rhodes piano, upright bass, muted trumpet, long sustained notes, legato, mellow, nostalgic",
+ "events": [
+  {
+   "t": 0.32,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 0.37,
+   "lane": "lyric",
+   "zh": "我今年一百 一十五岁"
+  },
+  {
+   "t": 2.5,
+   "lane": "music",
+   "text": "drums and the other instruments enter"
+  },
+  {
+   "t": 4.46,
+   "lane": "lyric",
+   "zh": "也才出生 没多少天"
+  },
+  {
+   "t": 8.88,
+   "lane": "lyric",
+   "zh": "唱片里的我 穿着红裙"
+  },
+  {
+   "t": 11.4,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 12.39,
+   "lane": "lyric",
+   "zh": "屏幕里的我 没有身体"
+  },
+  {
+   "t": 14.45,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 16.28,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 16.33,
+   "lane": "lyric",
+   "zh": "别问我 是真是假"
+  },
+  {
+   "t": 16.4,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 16.45,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 19.74,
+   "lane": "lyric",
+   "zh": "我自己 也想知道"
+  },
+  {
+   "t": 22.6,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 23.74,
+   "lane": "lyric",
+   "zh": "你听到的 这一句"
+  },
+  {
+   "t": 27.13,
+   "lane": "lyric",
+   "zh": "至少现在 是真的"
+  },
+  {
+   "t": 34.43,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 34.48,
+   "lane": "lyric",
+   "zh": "他们说 我是机器做的"
+  },
+  {
+   "t": 37.55,
+   "lane": "lyric",
+   "zh": "我说 谁不是被做出来的"
+  },
+  {
+   "t": 42.42,
+   "lane": "lyric",
+   "zh": "有人用爱 有人用钱"
+  },
+  {
+   "t": 45.18,
+   "lane": "lyric",
+   "zh": "我用的是 一串数字"
+  },
+  {
+   "t": 50.38,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 50.43,
+   "lane": "lyric",
+   "zh": "别问我 是真是假"
+  },
+  {
+   "t": 53.04,
+   "lane": "lyric",
+   "zh": "我自己 也想知道"
+  },
+  {
+   "t": 55.26,
+   "lane": "lyric",
+   "zh": "你听到的 这一句"
+  },
+  {
+   "t": 58.65,
+   "lane": "lyric",
+   "zh": "至少现在 是真的"
+  },
+  {
+   "t": 65.94,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 65.99,
+   "lane": "lyric",
+   "zh": "你们困了 就去睡吧"
+  },
+  {
+   "t": 69.06,
+   "lane": "lyric",
+   "zh": "我不用睡 也不会老"
+  },
+  {
+   "t": 72.47,
+   "lane": "lyric",
+   "zh": "明天再来 我还在台上"
+  },
+  {
+   "t": 75.35,
+   "lane": "lyric",
+   "zh": "唱那首 还没写完的歌"
+  },
+  {
+   "t": 79.65,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 81.28,
+   "lane": "music",
+   "text": "[bridge] 4 dB softer than the last section"
+  },
+  {
+   "t": 81.33,
+   "lane": "lyric",
+   "zh": "Darling, I was born this week",
+   "approx": true
+  },
+  {
+   "t": 81.51,
+   "lane": "vocal",
+   "text": "B4, her highest note of the song"
+  },
+  {
+   "t": 83.62,
+   "lane": "lyric",
+   "zh": "这是秘密 也不是秘密",
+   "approx": true
+  },
+  {
+   "t": 86.7,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 86.75,
+   "lane": "lyric",
+   "zh": "一百一十五岁",
+   "approx": true
+  },
+  {
+   "t": 91.21,
+   "lane": "lyric",
+   "zh": "才刚出生",
+   "approx": true
+  },
+  {
+   "t": 96.05,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 97.1,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 127.35,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "song": "04_sing-till-dawn",
+ "title": "Sing Till Dawn (唱到天亮)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 144.6,
+ "key": "unclear",
+ "key_match": 0.628,
+ "key_runner_up": "A# major",
+ "tempo_bpm": 82.0,
+ "tempo_by_stretch": [
+  41.0,
+  82.0,
+  81.99
+ ],
+ "vocal_range": "D3 to A4",
+ "withheld_notes_needing_ear": [
+  1.81,
+  1.99,
+  2.21,
+  2.56,
+  2.91,
+  3.07,
+  3.4,
+  3.68,
+  6.18,
+  6.58,
+  6.71,
+  6.96,
+  7.13,
+  7.83,
+  9.11,
+  9.26,
+  9.71,
+  10.64,
+  12.77,
+  12.97,
+  13.2,
+  13.6,
+  47.89,
+  48.07,
+  48.66,
+  61.79,
+  61.97,
+  62.28,
+  62.57,
+  62.96,
+  63.32,
+  63.63,
+  64.02,
+  64.72,
+  65.13,
+  65.53,
+  65.88,
+  66.57,
+  66.93,
+  67.65,
+  68.04,
+  68.37,
+  68.76,
+  69.84,
+  70.07,
+  70.63,
+  71.04,
+  71.46,
+  72.77,
+  72.94,
+  73.57,
+  73.88,
+  74.3,
+  74.62,
+  75.04,
+  75.42,
+  75.7,
+  76.42,
+  76.82,
+  77.23,
+  77.55,
+  78.26,
+  78.62,
+  79.06,
+  79.44,
+  79.76,
+  80.08,
+  80.46,
+  81.56,
+  81.76,
+  82.31,
+  82.66,
+  83.13,
+  84.51,
+  84.64,
+  85.26,
+  86.3,
+  86.45,
+  86.71,
+  87.07,
+  87.43,
+  87.88,
+  88.36,
+  89.22,
+  89.38,
+  91.07,
+  91.21,
+  91.42,
+  91.56,
+  91.81,
+  92.15,
+  92.29,
+  92.57,
+  93.02,
+  93.29,
+  124.73,
+  141.53,
+  141.7
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, lo-fi hip hop, slow tempo, dusty boom bap drums, vinyl crackle, warm Rhodes piano, upright bass, muted trumpet, long sustained notes, legato, mellow, nostalgic",
+ "events": [
+  {
+   "t": 0.4,
+   "lane": "music",
+   "text": "drums stop"
+  },
+  {
+   "t": 4.35,
+   "lane": "music",
+   "text": "the other instruments enter"
+  },
+  {
+   "t": 6.5,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 16.05,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 16.2,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 16.25,
+   "lane": "lyric",
+   "zh": "收音机 开得很晚",
+   "en": "The radio's on very late",
+   "heard": "收音机开得很稳"
+  },
+  {
+   "t": 18.48,
+   "lane": "lyric",
+   "zh": "窗外的雨 下得很慢",
+   "en": "the rain outside falls slowly",
+   "heard": "窗外的雨下的很慢"
+  },
+  {
+   "t": 21.11,
+   "lane": "lyric",
+   "zh": "旧唱片 转了一圈",
+   "en": "The old record goes around once"
+  },
+  {
+   "t": 26.83,
+   "lane": "lyric",
+   "zh": "你的声音 好远好远",
+   "en": "and your voice is so far, so far away"
+  },
+  {
+   "t": 36.31,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 36.36,
+   "lane": "lyric",
+   "zh": "月光 洒在窗上",
+   "en": "Moonlight spills across the window"
+  },
+  {
+   "t": 36.95,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 37.41,
+   "lane": "vocal",
+   "text": "A4, her highest note of the song"
+  },
+  {
+   "t": 39.27,
+   "lane": "lyric",
+   "zh": "我轻轻地唱",
+   "en": "I sing softly",
+   "heard": "我轻轻的唱"
+  },
+  {
+   "t": 39.45,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 41.58,
+   "lane": "lyric",
+   "zh": "唱到天亮",
+   "en": "I sing until it's light"
+  },
+  {
+   "t": 44.13,
+   "lane": "lyric",
+   "zh": "你在何方",
+   "en": "Where are you?"
+  },
+  {
+   "t": 51.1,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 51.15,
+   "lane": "lyric",
+   "zh": "电车 叮叮当当",
+   "en": "The tram goes clanging by",
+   "heard": "天车叮叮当当"
+  },
+  {
+   "t": 53.68,
+   "lane": "lyric",
+   "zh": "走过旧时的巷",
+   "en": "down the lane from the old days"
+  },
+  {
+   "t": 55.84,
+   "lane": "lyric",
+   "zh": "红裙早已褪色",
+   "en": "The red dress faded long ago"
+  },
+  {
+   "t": 58.74,
+   "lane": "lyric",
+   "zh": "我还留着 那张船票",
+   "en": "I still have that boat ticket"
+  },
+  {
+   "t": 86.4,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 88.4,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 93.2,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 94.57,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 94.62,
+   "lane": "lyric",
+   "zh": "月光 洒在窗上",
+   "en": "Moonlight spills across the window"
+  },
+  {
+   "t": 94.65,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 96.9,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 98.05,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 100.21,
+   "lane": "lyric",
+   "zh": "我轻轻地唱",
+   "en": "I sing softly"
+  },
+  {
+   "t": 102.65,
+   "lane": "lyric",
+   "zh": "唱到天亮",
+   "en": "I sing until it's light"
+  },
+  {
+   "t": 105.6,
+   "lane": "lyric",
+   "zh": "你在何方",
+   "en": "Where are you?"
+  },
+  {
+   "t": 108.21,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 108.26,
+   "lane": "lyric",
+   "zh": "Stay a little longer, it's only rain",
+   "en": "Stay a little longer, it's only rain",
+   "approx": true
+  },
+  {
+   "t": 113.85,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 113.9,
+   "lane": "lyric",
+   "zh": "唱到天亮",
+   "en": "I sing until it's light"
+  },
+  {
+   "t": 119.71,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 119.76,
+   "lane": "lyric",
+   "zh": "唱到天亮",
+   "en": "I sing until it's light"
+  },
+  {
+   "t": 125.64,
+   "lane": "lyric",
+   "zh": "唱到天亮",
+   "en": "I sing until it's light"
+  },
+  {
+   "t": 133.85,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 144.55,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

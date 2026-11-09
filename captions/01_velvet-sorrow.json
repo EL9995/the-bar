@@ -1,0 +1,414 @@
+{
+ "song": "01_velvet-sorrow",
+ "title": "Velvet Sorrow (丝绒悲伤)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 289.0,
+ "key": "D major",
+ "key_match": 0.818,
+ "key_runner_up": "D minor",
+ "tempo_bpm": 86.1,
+ "tempo_by_stretch": [
+  85.66,
+  85.97,
+  86.3,
+  86.66
+ ],
+ "vocal_range": "F3 to A4",
+ "withheld_notes_needing_ear": [
+  59.29,
+  59.45,
+  173.77,
+  174.01,
+  174.71,
+  175.06,
+  175.4,
+  175.77,
+  191.11,
+  191.24,
+  191.47,
+  191.99,
+  192.35,
+  192.98,
+  193.19,
+  193.56,
+  193.87,
+  194.29,
+  195.98,
+  196.11,
+  196.47,
+  196.7,
+  197.04,
+  197.2,
+  197.59,
+  198.41,
+  199.11,
+  200.48,
+  200.62,
+  201.06,
+  201.41,
+  201.79,
+  201.92,
+  205.74,
+  205.92,
+  206.52,
+  206.83,
+  207.22,
+  207.36,
+  207.69,
+  207.86,
+  246.8,
+  246.93,
+  247.15,
+  247.7,
+  248.07,
+  248.54,
+  248.98,
+  249.23,
+  249.6,
+  249.96,
+  252.01,
+  252.49,
+  252.9,
+  253.41,
+  253.83,
+  254.14,
+  254.88,
+  256.19,
+  256.55,
+  256.9,
+  257.6,
+  257.73,
+  258.98,
+  261.52,
+  261.75,
+  262.54,
+  263.11,
+  265.92,
+  266.25,
+  266.38,
+  266.58,
+  266.84,
+  267.15,
+  267.61,
+  268.0,
+  268.34,
+  269.16,
+  269.39,
+  269.59,
+  269.94,
+  270.25,
+  271.59,
+  272.12,
+  272.51,
+  272.9,
+  273.59,
+  273.88,
+  274.33,
+  274.93,
+  277.68,
+  277.86,
+  279.81,
+  280.12,
+  284.32,
+  284.56,
+  285.63,
+  286.01
+ ],
+ "style_tags_given_to_the_music_model": "",
+ "events": [
+  {
+   "t": 5.75,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 11.1,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 11.85,
+   "lane": "music",
+   "text": "drums enter"
+  },
+  {
+   "t": 23.26,
+   "lane": "music",
+   "text": "[verse 1]"
+  },
+  {
+   "t": 23.31,
+   "lane": "lyric",
+   "zh": "雨夜染红了灯笼光，",
+   "en": "The rainy night stains the lantern light red,"
+  },
+  {
+   "t": 29.02,
+   "lane": "lyric",
+   "zh": "另一个空虚的梦在心间。",
+   "en": "one more hollow dream inside me."
+  },
+  {
+   "t": 34.2,
+   "lane": "lyric",
+   "zh": "丝绸风衣，褪色的光影，",
+   "en": "A silk trench coat, the light gone faded,",
+   "heard": "撕扯风里褪色的光影"
+  },
+  {
+   "t": 35.2,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 35.53,
+   "lane": "vocal",
+   "text": "A4, her highest note of the song"
+  },
+  {
+   "t": 37.15,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 38.86,
+   "lane": "lyric",
+   "zh": "迷失在霓虹的寂静中。",
+   "en": "lost in the silence of the neon."
+  },
+  {
+   "t": 44.76,
+   "lane": "lyric",
+   "zh": "破碎的钟声，冷冽的低吟，",
+   "en": "Broken chimes, a cold low hum,"
+  },
+  {
+   "t": 49.99,
+   "lane": "lyric",
+   "zh": "未曾得到的承诺，沉睡无眠。",
+   "en": "promises I never got, asleep and still awake."
+  },
+  {
+   "t": 56.22,
+   "lane": "music",
+   "text": "[verse 2]"
+  },
+  {
+   "t": 56.27,
+   "lane": "lyric",
+   "zh": "香槟流淌，红色的染血，",
+   "en": "Champagne pours, red as a bloodstain,",
+   "heard": "墙壁流淌红色的染血"
+  },
+  {
+   "t": 61.54,
+   "lane": "lyric",
+   "zh": "回忆，像一个空洞的梦。",
+   "en": "and memory is a hollow dream."
+  },
+  {
+   "t": 67.54,
+   "lane": "lyric",
+   "zh": "模糊的脸庞，空洞的目光，",
+   "en": "A blurred face, an empty stare,"
+  },
+  {
+   "t": 71.82,
+   "lane": "lyric",
+   "zh": "迷失在无垠的夜色中。",
+   "en": "lost in a night with no edge."
+  },
+  {
+   "t": 87.65,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 110.5,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 112.85,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 133.38,
+   "lane": "lyric",
+   "zh": "另一个承诺，已成泡影，",
+   "en": "One more promise, gone like a soap bubble,"
+  },
+  {
+   "t": 138.89,
+   "lane": "lyric",
+   "zh": "脆弱的希望，何时能醒？",
+   "en": "fragile hope, when will you wake?"
+  },
+  {
+   "t": 146.04,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 146.09,
+   "lane": "lyric",
+   "zh": "丝绒的悲伤，午夜的色调，",
+   "en": "Velvet sorrow, the color of midnight,",
+   "heard": "刺眼的悲伤午夜的色调"
+  },
+  {
+   "t": 146.35,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 151.44,
+   "lane": "lyric",
+   "zh": "回忆的碎片，无尽的迷离。",
+   "en": "pieces of memory, hazy without end.",
+   "heard": "回忆的陷入无尽的午夜"
+  },
+  {
+   "t": 168.1,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 179.97,
+   "lane": "lyric",
+   "zh": "迷失在回响，冰冷的寂寞，",
+   "en": "Lost in the echoes, the ice-cold loneliness,",
+   "approx": true
+  },
+  {
+   "t": 185.19,
+   "lane": "lyric",
+   "zh": "破碎的梦想，永无止境。",
+   "en": "broken dreams that never stop.",
+   "approx": true
+  },
+  {
+   "t": 202.55,
+   "lane": "music",
+   "text": "drums stop"
+  },
+  {
+   "t": 205.05,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 207.9,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 211.15,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 213.23,
+   "lane": "music",
+   "text": "[verse 3]"
+  },
+  {
+   "t": 213.28,
+   "lane": "lyric",
+   "zh": "酒香浓烈，猩红的染血，",
+   "en": "The wine smells strong, scarlet as a bloodstain,",
+   "heard": "就像浓烈鲜红的染血"
+  },
+  {
+   "t": 213.45,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 213.65,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 218.5,
+   "lane": "lyric",
+   "zh": "回忆，像一个无尽的泪。",
+   "en": "and memory is one endless tear."
+  },
+  {
+   "t": 223.38,
+   "lane": "lyric",
+   "zh": "画中的微笑，空洞的眼神，",
+   "en": "A smile in a painting, hollow eyes,"
+  },
+  {
+   "t": 228.22,
+   "lane": "lyric",
+   "zh": "陷入无尽的黑暗中。",
+   "en": "sinking into endless dark."
+  },
+  {
+   "t": 230.2,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 233.5,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 235.61,
+   "lane": "lyric",
+   "zh": "另一个承诺，已成为泡影，",
+   "en": "One more promise, gone like a soap bubble,"
+  },
+  {
+   "t": 235.75,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 240.72,
+   "lane": "lyric",
+   "zh": "脆弱的希望，何时能醒？",
+   "en": "fragile hope, when will you wake?"
+  },
+  {
+   "t": 258.25,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 259.95,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 262.2,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 263.6,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 280.85,
+   "lane": "music",
+   "text": "the other instruments stop"
+  },
+  {
+   "t": 283.0,
+   "lane": "music",
+   "text": "the other instruments come back"
+  },
+  {
+   "t": 288.95,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

@@ -1,0 +1,373 @@
+{
+ "song": "03_the-last-boat",
+ "title": "The Last Boat (最后一班船)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 184.92,
+ "key": "A# major",
+ "key_match": 0.962,
+ "key_runner_up": "G minor",
+ "tempo_bpm": 67.0,
+ "tempo_by_stretch": [
+  67.01,
+  67.0,
+  66.99
+ ],
+ "vocal_range": "F3 to C5",
+ "withheld_notes_needing_ear": [
+  79.78,
+  80.43,
+  82.01
+ ],
+ "style_tags_given_to_the_music_model": "1980s Mandopop ballad, power ballad, lush string orchestra, grand piano, soft electric bass, gentle drums, saxophone solo, dramatic, emotional, nostalgic, big chorus",
+ "events": [
+  {
+   "t": 6.95,
+   "lane": "music",
+   "text": "drums and bass enter"
+  },
+  {
+   "t": 12.15,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 13.49,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 13.54,
+   "lane": "lyric",
+   "zh": "外滩的灯 一盏盏亮起",
+   "en": "The lights on the Bund come on one by one",
+   "heard": "海滩的灯一盏盏亮起"
+  },
+  {
+   "t": 14.45,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 17.65,
+   "lane": "lyric",
+   "zh": "江风吹乱 我的思绪",
+   "en": "the river wind scatters my thoughts"
+  },
+  {
+   "t": 21.28,
+   "lane": "lyric",
+   "zh": "你说船票 只有一张",
+   "en": "You said there's only one ticket"
+  },
+  {
+   "t": 24.83,
+   "lane": "lyric",
+   "zh": "我笑着说 我不在意",
+   "en": "I smiled and said I didn't mind"
+  },
+  {
+   "t": 28.14,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 28.19,
+   "lane": "lyric",
+   "zh": "行李装满 你的回忆",
+   "en": "My bags are full of memories of you",
+   "heard": "心里装满你的回忆"
+  },
+  {
+   "t": 28.95,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 31.56,
+   "lane": "lyric",
+   "zh": "红裙还挂在 旧衣柜里",
+   "en": "the red dress still hangs in the old wardrobe"
+  },
+  {
+   "t": 35.48,
+   "lane": "lyric",
+   "zh": "汽笛一声 划破夜色",
+   "en": "One blast of the whistle cuts the night open"
+  },
+  {
+   "t": 38.97,
+   "lane": "lyric",
+   "zh": "你的背影 渐渐远去",
+   "en": "and your back gets smaller and smaller"
+  },
+  {
+   "t": 40.0,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 42.15,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 42.7,
+   "lane": "music",
+   "text": "[prechorus]"
+  },
+  {
+   "t": 42.75,
+   "lane": "lyric",
+   "zh": "别回头 别说再见",
+   "en": "Don't look back, don't say goodbye"
+  },
+  {
+   "t": 49.84,
+   "lane": "lyric",
+   "zh": "就让眼泪 留在今天",
+   "en": "let the tears stay here in today"
+  },
+  {
+   "t": 56.49,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 56.54,
+   "lane": "lyric",
+   "zh": "最后一班船 带走了你",
+   "en": "The last boat took you away"
+  },
+  {
+   "t": 60.2,
+   "lane": "lyric",
+   "zh": "带不走我 半生的痴迷",
+   "en": "but it can't take half a lifetime of being crazy for you"
+  },
+  {
+   "t": 63.78,
+   "lane": "lyric",
+   "zh": "就算明天 海水干了",
+   "en": "Even if the sea runs dry tomorrow"
+  },
+  {
+   "t": 66.94,
+   "lane": "lyric",
+   "zh": "我也会在 岸边等你",
+   "en": "I'll be on the shore, waiting for you"
+  },
+  {
+   "t": 70.82,
+   "lane": "vocal",
+   "text": "holds A#3 for 2.5 s"
+  },
+  {
+   "t": 75.7,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 79.29,
+   "lane": "vocal",
+   "text": "C5, her highest note of the song, no written lyric here"
+  },
+  {
+   "t": 82.6,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 88.7,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 89.13,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 89.18,
+   "lane": "lyric",
+   "zh": "十年以后 再回到这里",
+   "en": "Ten years later I come back here"
+  },
+  {
+   "t": 89.85,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 92.43,
+   "lane": "lyric",
+   "zh": "霓虹变了 人也变了",
+   "en": "The neon has changed and so have the people"
+  },
+  {
+   "t": 96.42,
+   "lane": "lyric",
+   "zh": "只有江水 还是那样",
+   "en": "only the river is the same"
+  },
+  {
+   "t": 99.88,
+   "lane": "lyric",
+   "zh": "一遍一遍 唱着别离",
+   "en": "singing goodbye, over and over"
+  },
+  {
+   "t": 103.38,
+   "lane": "music",
+   "text": "[prechorus]"
+  },
+  {
+   "t": 103.43,
+   "lane": "lyric",
+   "zh": "我不怪你 也不怪天",
+   "en": "I don't blame you, I don't blame fate"
+  },
+  {
+   "t": 110.28,
+   "lane": "lyric",
+   "zh": "只怪那年 我们太年轻",
+   "en": "I only blame that year, when we were too young"
+  },
+  {
+   "t": 117.39,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 117.44,
+   "lane": "lyric",
+   "zh": "最后一班船 带走了你",
+   "en": "The last boat took you away"
+  },
+  {
+   "t": 121.08,
+   "lane": "lyric",
+   "zh": "带不走我 半生的痴迷",
+   "en": "but it can't take half a lifetime of being crazy for you",
+   "heard": "带不走我半生的执迷"
+  },
+  {
+   "t": 124.76,
+   "lane": "lyric",
+   "zh": "就算明天 海水干了",
+   "en": "Even if the sea runs dry tomorrow",
+   "approx": true
+  },
+  {
+   "t": 127.84,
+   "lane": "lyric",
+   "zh": "我也会在 岸边等你",
+   "en": "I'll be on the shore, waiting for you",
+   "approx": true
+  },
+  {
+   "t": 134.55,
+   "lane": "music",
+   "text": "[bridge] 4 dB softer than the last section"
+  },
+  {
+   "t": 134.6,
+   "lane": "lyric",
+   "zh": "Darling, if you ever sail back home",
+   "en": "Darling, if you ever sail back home",
+   "approx": true
+  },
+  {
+   "t": 134.75,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 139.39,
+   "lane": "lyric",
+   "zh": "我还在这里 唱这首歌",
+   "en": "I'm still here, singing this song"
+  },
+  {
+   "t": 144.05,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 145.94,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 145.99,
+   "lane": "lyric",
+   "zh": "最后一班船 带走了你",
+   "en": "The last boat took you away"
+  },
+  {
+   "t": 147.8,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 149.75,
+   "lane": "lyric",
+   "zh": "带不走我 半生的痴迷",
+   "en": "but it can't take half a lifetime of being crazy for you",
+   "heard": "带不走我半生的执迷"
+  },
+  {
+   "t": 150.0,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 153.32,
+   "lane": "lyric",
+   "zh": "就算明天 海水干了",
+   "en": "Even if the sea runs dry tomorrow"
+  },
+  {
+   "t": 156.34,
+   "lane": "lyric",
+   "zh": "我也会在 岸边等你",
+   "en": "I'll be on the shore, waiting for you"
+  },
+  {
+   "t": 158.4,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 161.42,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 161.47,
+   "lane": "lyric",
+   "zh": "最后一班船",
+   "en": "The last boat"
+  },
+  {
+   "t": 161.92,
+   "lane": "vocal",
+   "text": "holds D4 for 2.5 s"
+  },
+  {
+   "t": 167.12,
+   "lane": "lyric",
+   "zh": "我在等你",
+   "en": "I'm waiting for you"
+  },
+  {
+   "t": 174.69,
+   "lane": "vocal",
+   "text": "holds A#3 for 2.5 s"
+  },
+  {
+   "t": 184.87,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

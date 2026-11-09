@@ -1,0 +1,347 @@
+{
+ "song": "16_rickshaw",
+ "title": "Rickshaw (黄包车)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 127.68,
+ "key": "unclear",
+ "key_match": 0.766,
+ "key_runner_up": "D minor",
+ "tempo_bpm": 91.0,
+ "tempo_by_stretch": [
+  91.0,
+  91.01
+ ],
+ "vocal_range": "E3 to F4",
+ "withheld_notes_needing_ear": [
+  1.38,
+  1.59,
+  1.83,
+  2.15,
+  2.5,
+  2.84,
+  3.13,
+  4.69,
+  4.9,
+  5.15,
+  5.89,
+  7.96,
+  8.17,
+  8.42,
+  8.67,
+  9.09,
+  9.35,
+  9.54,
+  9.96,
+  10.18,
+  10.41,
+  11.88,
+  12.07,
+  12.37,
+  12.65,
+  12.95,
+  13.26,
+  13.62,
+  15.24,
+  15.44,
+  15.68,
+  16.05,
+  16.3,
+  16.54,
+  16.95,
+  17.2,
+  17.65,
+  17.85,
+  18.17,
+  89.1,
+  89.54,
+  91.22,
+  91.48,
+  91.78,
+  92.16,
+  92.41,
+  92.75,
+  93.41,
+  94.35,
+  94.69,
+  96.35,
+  96.49,
+  96.77,
+  97.04,
+  97.32,
+  97.67,
+  97.98,
+  99.65,
+  99.81,
+  100.04,
+  100.97,
+  101.33,
+  101.67,
+  102.03,
+  102.27,
+  102.6,
+  106.88,
+  107.06,
+  107.31,
+  107.58,
+  107.89,
+  108.23,
+  108.57,
+  110.21,
+  110.41,
+  110.63,
+  111.27,
+  111.52,
+  111.89,
+  112.2,
+  112.57,
+  112.81,
+  113.12,
+  114.12,
+  114.48,
+  114.8,
+  115.12,
+  115.51,
+  115.8,
+  117.41,
+  117.59,
+  117.84,
+  118.08,
+  118.43,
+  118.84,
+  119.06,
+  120.75,
+  121.11,
+  121.74,
+  122.07,
+  122.39,
+  122.7,
+  123.07,
+  123.34,
+  123.65,
+  124.68,
+  125.04,
+  125.36,
+  125.68,
+  126.06,
+  126.33,
+  126.68
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, lo-fi hip hop, slow tempo, dusty boom bap drums, vinyl crackle, warm Rhodes piano, upright bass, muted trumpet, long sustained notes, legato, mellow, nostalgic",
+ "events": [
+  {
+   "t": 0.05,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 14.55,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 19.93,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 19.98,
+   "lane": "lyric",
+   "zh": "黄包车夫 跑得飞快",
+   "en": "The rickshaw man is flying"
+  },
+  {
+   "t": 21.2,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 23.06,
+   "lane": "lyric",
+   "zh": "拐过街角 不要停下来",
+   "en": "round the corner, don't you stop"
+  },
+  {
+   "t": 25.76,
+   "lane": "lyric",
+   "zh": "我的胭脂 还没擦好",
+   "en": "My rouge isn't even on right"
+  },
+  {
+   "t": 28.02,
+   "lane": "lyric",
+   "zh": "今晚的场子 不能晚到",
+   "en": "and I can't be late for tonight's show"
+  },
+  {
+   "t": 30.64,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 30.69,
+   "lane": "lyric",
+   "zh": "霓虹在窗外 一闪一闪",
+   "en": "Neon flashing past the window"
+  },
+  {
+   "t": 31.87,
+   "lane": "vocal",
+   "text": "F4, her highest note of the song"
+  },
+  {
+   "t": 33.6,
+   "lane": "lyric",
+   "zh": "双双对对 挤满舞池",
+   "en": "couples packing the dance floor"
+  },
+  {
+   "t": 36.26,
+   "lane": "lyric",
+   "zh": "我把笑容 装在脸上",
+   "en": "I put my smile on my face"
+  },
+  {
+   "t": 38.19,
+   "lane": "lyric",
+   "zh": "谁也猜不到 我的心事",
+   "en": "and nobody can guess what's on my mind"
+  },
+  {
+   "t": 42.45,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 43.39,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 43.44,
+   "lane": "lyric",
+   "zh": "有人夸我 唱得好听",
+   "en": "Some tell me I sing beautifully"
+  },
+  {
+   "t": 52.8,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 55.6,
+   "lane": "lyric",
+   "zh": "有人送花 挂满门前",
+   "en": "some send flowers till the door is covered"
+  },
+  {
+   "t": 57.73,
+   "lane": "lyric",
+   "zh": "那个坏人 抓着我的手",
+   "en": "That bad man has me by the hand"
+  },
+  {
+   "t": 59.62,
+   "lane": "lyric",
+   "zh": "怪我今晚 不肯陪他",
+   "en": "and he's angry I won't keep him company tonight"
+  },
+  {
+   "t": 62.24,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 62.29,
+   "lane": "lyric",
+   "zh": "霓虹在窗外 一闪一闪",
+   "en": "Neon flashing past the window"
+  },
+  {
+   "t": 65.24,
+   "lane": "lyric",
+   "zh": "双双对对 挤满舞池",
+   "en": "couples packing the dance floor"
+  },
+  {
+   "t": 67.93,
+   "lane": "lyric",
+   "zh": "我把笑容 装在脸上",
+   "en": "I put my smile on my face"
+  },
+  {
+   "t": 69.85,
+   "lane": "lyric",
+   "zh": "谁也猜不到 我的心事",
+   "en": "and nobody can guess what's on my mind",
+   "heard": "谁也猜不透我的心事"
+  },
+  {
+   "t": 72.89,
+   "lane": "music",
+   "text": "[bridge] 7 dB softer than the last section"
+  },
+  {
+   "t": 72.94,
+   "lane": "lyric",
+   "zh": "The night is young, and so am I",
+   "en": "The night is young, and so am I",
+   "approx": true
+  },
+  {
+   "t": 73.75,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 75.56,
+   "lane": "lyric",
+   "zh": "我唱完这首 就回家",
+   "en": "I'll finish this one and go home",
+   "approx": true
+  },
+  {
+   "t": 83.15,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 83.45,
+   "lane": "music",
+   "text": "[outro] 5 dB louder than the last section"
+  },
+  {
+   "t": 83.5,
+   "lane": "lyric",
+   "zh": "黄包车夫",
+   "en": "Rickshaw man",
+   "approx": true
+  },
+  {
+   "t": 84.5,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 85.8,
+   "lane": "lyric",
+   "zh": "慢一点跑",
+   "en": "slow down a little",
+   "approx": true
+  },
+  {
+   "t": 117.55,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 120.15,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 127.63,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

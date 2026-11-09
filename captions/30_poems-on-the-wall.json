@@ -1,0 +1,340 @@
+{
+ "song": "30_poems-on-the-wall",
+ "title": "Poems on the Wall (墙上的诗)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 124.96,
+ "key": "G minor",
+ "key_match": 0.918,
+ "key_runner_up": "A# major",
+ "tempo_bpm": 74.7,
+ "tempo_by_stretch": [
+  74.66,
+  74.76
+ ],
+ "vocal_range": "G3 to A#4",
+ "withheld_notes_needing_ear": [
+  24.58,
+  94.53,
+  94.71,
+  94.95,
+  95.36,
+  95.52,
+  95.74,
+  95.93,
+  96.17,
+  96.31,
+  96.58,
+  96.76,
+  97.72,
+  97.93,
+  98.16,
+  98.57,
+  98.72,
+  98.95,
+  99.14,
+  99.37,
+  99.53,
+  99.76,
+  99.97,
+  100.93,
+  101.13,
+  101.38,
+  101.78,
+  101.93,
+  102.15,
+  102.34,
+  102.58,
+  102.74,
+  103.0,
+  103.17,
+  103.39,
+  104.15,
+  104.34,
+  104.58,
+  104.99,
+  105.17,
+  105.34,
+  105.56,
+  105.79,
+  105.96,
+  106.2,
+  106.39,
+  106.66,
+  106.79,
+  107.35,
+  107.56,
+  107.8,
+  108.19,
+  108.37,
+  108.58,
+  108.77,
+  109.0,
+  109.17,
+  109.42,
+  109.59,
+  110.59,
+  110.76,
+  111.01,
+  111.16,
+  111.41,
+  111.59,
+  111.74,
+  111.97,
+  112.22,
+  112.38,
+  112.64,
+  112.81,
+  113.8,
+  113.97,
+  114.22,
+  114.37,
+  114.61,
+  114.78,
+  115.0,
+  115.18,
+  115.43,
+  115.59,
+  115.86,
+  116.01,
+  118.63,
+  118.8,
+  119.02,
+  119.23
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, lo-fi hip hop, slow tempo, dusty boom bap drums, vinyl crackle, warm Rhodes piano, upright bass, muted trumpet, long sustained notes, legato, mellow, nostalgic",
+ "events": [
+  {
+   "t": 0.88,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 0.93,
+   "lane": "lyric",
+   "zh": "海湾中间 有座小岛"
+  },
+  {
+   "t": 4.62,
+   "lane": "lyric",
+   "zh": "木头房子 关过很多人"
+  },
+  {
+   "t": 8.5,
+   "lane": "music",
+   "text": "drums enter"
+  },
+  {
+   "t": 8.55,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 13.6,
+   "lane": "lyric",
+   "zh": "他们没有 纸和笔"
+  },
+  {
+   "t": 18.84,
+   "lane": "lyric",
+   "zh": "就把诗 刻在墙上"
+  },
+  {
+   "t": 24.5,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 24.85,
+   "lane": "music",
+   "text": "[chorus] 5 dB louder than the last section"
+  },
+  {
+   "t": 24.9,
+   "lane": "lyric",
+   "zh": "刻给谁看 刻给谁听"
+  },
+  {
+   "t": 25.8,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 28.08,
+   "lane": "lyric",
+   "zh": "一百年了 字还很深",
+   "heard": "一百年了字海很深"
+  },
+  {
+   "t": 31.75,
+   "lane": "lyric",
+   "zh": "我的歌 也是这样"
+  },
+  {
+   "t": 34.22,
+   "lane": "lyric",
+   "zh": "不知道 谁会听见"
+  },
+  {
+   "t": 35.7,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 38.05,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 40.87,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 40.92,
+   "lane": "lyric",
+   "zh": "我把手指 放在字上"
+  },
+  {
+   "t": 41.9,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 44.17,
+   "lane": "lyric",
+   "zh": "风从海上 吹进来"
+  },
+  {
+   "t": 47.54,
+   "lane": "lyric",
+   "zh": "有人写 想念母亲"
+  },
+  {
+   "t": 50.75,
+   "lane": "lyric",
+   "zh": "有人写 此生不回",
+   "heard": "有人写此生不会"
+  },
+  {
+   "t": 53.81,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 53.86,
+   "lane": "lyric",
+   "zh": "刻给谁看 刻给谁听"
+  },
+  {
+   "t": 57.06,
+   "lane": "lyric",
+   "zh": "一百年了 字还很深"
+  },
+  {
+   "t": 60.71,
+   "lane": "lyric",
+   "zh": "我的歌 也是这样"
+  },
+  {
+   "t": 63.14,
+   "lane": "lyric",
+   "zh": "不知道 谁会听见"
+  },
+  {
+   "t": 64.65,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 67.6,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 67.79,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 67.84,
+   "lane": "lyric",
+   "zh": "这些字 比人活得长"
+  },
+  {
+   "t": 68.24,
+   "lane": "vocal",
+   "text": "A#4, her highest note of the song"
+  },
+  {
+   "t": 71.12,
+   "lane": "lyric",
+   "zh": "比船票 比法律都长"
+  },
+  {
+   "t": 73.63,
+   "lane": "lyric",
+   "zh": "我站了很久 没有说话"
+  },
+  {
+   "t": 76.84,
+   "lane": "lyric",
+   "zh": "外面的游客 还在拍照"
+  },
+  {
+   "t": 80.46,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 80.51,
+   "lane": "lyric",
+   "zh": "Someone out there still can read",
+   "approx": true
+  },
+  {
+   "t": 80.85,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 83.45,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 84.52,
+   "lane": "lyric",
+   "zh": "我的歌 也是墙",
+   "heard": "我的歌也是看",
+   "approx": true
+  },
+  {
+   "t": 93.35,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 116.84,
+   "lane": "music",
+   "text": "[outro] 4 dB softer than the last section"
+  },
+  {
+   "t": 116.89,
+   "lane": "lyric",
+   "zh": "刻给谁看",
+   "heard": "可给谁看"
+  },
+  {
+   "t": 120.67,
+   "lane": "lyric",
+   "zh": "刻给谁听",
+   "heard": "看给谁看",
+   "approx": true
+  },
+  {
+   "t": 124.91,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

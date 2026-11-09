@@ -1,0 +1,334 @@
+{
+ "song": "27_first-song",
+ "title": "First Song (第一首歌)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 157.96,
+ "key": "A# minor",
+ "key_match": 0.869,
+ "key_runner_up": "F# major",
+ "tempo_bpm": 66.7,
+ "tempo_by_stretch": [
+  65.31,
+  66.73,
+  68.66
+ ],
+ "vocal_range": "G#3 to A#4",
+ "withheld_notes_needing_ear": [
+  0.38,
+  0.73,
+  1.13,
+  1.57,
+  1.91,
+  2.26,
+  3.47,
+  4.24,
+  4.56,
+  4.84,
+  5.28,
+  5.6,
+  5.98,
+  6.27,
+  9.21,
+  9.52,
+  9.73,
+  11.05,
+  11.38,
+  11.6,
+  11.86,
+  12.02,
+  12.26,
+  12.49,
+  12.79,
+  13.0,
+  13.24,
+  13.46,
+  28.67,
+  30.87,
+  42.68,
+  42.94,
+  43.34,
+  45.46,
+  64.83,
+  65.19,
+  65.55,
+  65.77,
+  66.42,
+  67.39,
+  72.36,
+  72.72,
+  72.98,
+  73.65,
+  108.09,
+  108.44,
+  108.84,
+  109.05,
+  109.39,
+  109.66,
+  143.89,
+  144.22,
+  144.58,
+  144.82,
+  145.41,
+  150.87,
+  151.18,
+  151.58,
+  151.79,
+  152.1,
+  152.35
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, slow tempo, piano, upright bass, brushed drums, muted trumpet, noir, melancholic, vintage 1920s",
+ "events": [
+  {
+   "t": 2.25,
+   "lane": "music",
+   "text": "the whole band enters"
+  },
+  {
+   "t": 15.72,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 15.77,
+   "lane": "lyric",
+   "zh": "十六岁那年 第一次开口"
+  },
+  {
+   "t": 15.8,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 17.9,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 23.45,
+   "lane": "lyric",
+   "zh": "台下的烟 比月亮还厚",
+   "heard": "台下的眼比月亮还红"
+  },
+  {
+   "t": 23.5,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 24.8,
+   "lane": "vocal",
+   "text": "A#4, her highest note of the song"
+  },
+  {
+   "t": 25.85,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 31.37,
+   "lane": "lyric",
+   "zh": "娘的琵琶 断了一根弦",
+   "heard": "免得琵琶断了一根弦"
+  },
+  {
+   "t": 35.45,
+   "lane": "lyric",
+   "zh": "我吞下眼泪 往下走"
+  },
+  {
+   "t": 46.63,
+   "lane": "music",
+   "text": "[chorus] 5 dB louder than the last section"
+  },
+  {
+   "t": 46.68,
+   "lane": "lyric",
+   "zh": "第一首歌 唱得不准"
+  },
+  {
+   "t": 50.04,
+   "lane": "lyric",
+   "zh": "嗓子发抖 手也发冷",
+   "heard": "唇子发抖手也发冷"
+  },
+  {
+   "t": 53.75,
+   "lane": "lyric",
+   "zh": "台下有人 喊了一声好"
+  },
+  {
+   "t": 57.35,
+   "lane": "lyric",
+   "zh": "从此这条路 我走得很稳"
+  },
+  {
+   "t": 75.45,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 75.5,
+   "lane": "lyric",
+   "zh": "老板扣钱 说我太嫩",
+   "heard": "老伴口欠说我太嫩"
+  },
+  {
+   "t": 79.1,
+   "lane": "lyric",
+   "zh": "欠下的债 一笔一笔增",
+   "heard": "欠下的债一笔一笔存"
+  },
+  {
+   "t": 82.81,
+   "lane": "lyric",
+   "zh": "寒冬腊月 还穿单衣",
+   "heard": "寒冬了月还穿灯影"
+  },
+  {
+   "t": 83.95,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 86.05,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 86.4,
+   "lane": "lyric",
+   "zh": "心里却有 一团火在滚"
+  },
+  {
+   "t": 90.22,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 90.27,
+   "lane": "lyric",
+   "zh": "第一首歌 唱得不准"
+  },
+  {
+   "t": 93.65,
+   "lane": "lyric",
+   "zh": "嗓子发抖 手也发冷",
+   "heard": "身子发抖手也发冷"
+  },
+  {
+   "t": 97.27,
+   "lane": "lyric",
+   "zh": "台下有人 喊了一声好"
+  },
+  {
+   "t": 100.79,
+   "lane": "lyric",
+   "zh": "从此这条路 我走得很稳"
+  },
+  {
+   "t": 112.39,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 112.44,
+   "lane": "lyric",
+   "zh": "后来他们 叫我天后"
+  },
+  {
+   "t": 113.2,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 115.45,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 116.03,
+   "lane": "lyric",
+   "zh": "忘了我也 饿过肚子"
+  },
+  {
+   "t": 116.9,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 119.63,
+   "lane": "lyric",
+   "zh": "谁给过我 一口热饭"
+  },
+  {
+   "t": 119.85,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 120.2,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 122.7,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 123.43,
+   "lane": "lyric",
+   "zh": "这点恩情 我都记着",
+   "approx": true
+  },
+  {
+   "t": 126.96,
+   "lane": "music",
+   "text": "[bridge] 6 dB softer than the last section"
+  },
+  {
+   "t": 127.01,
+   "lane": "lyric",
+   "zh": "Mama, did you hear me sing",
+   "approx": true
+  },
+  {
+   "t": 127.1,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 129.23,
+   "lane": "lyric",
+   "zh": "那一声好 是你吗",
+   "approx": true
+  },
+  {
+   "t": 132.7,
+   "lane": "music",
+   "text": "[outro] 6 dB louder than the last section"
+  },
+  {
+   "t": 132.75,
+   "lane": "lyric",
+   "zh": "第一首歌",
+   "approx": true
+  },
+  {
+   "t": 133.9,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 136.55,
+   "lane": "lyric",
+   "zh": "唱得不准",
+   "approx": true
+  },
+  {
+   "t": 157.91,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

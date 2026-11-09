@@ -1,0 +1,385 @@
+{
+ "song": "06_last-dance",
+ "title": "Last Dance (最后一支舞)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 193.08,
+ "key": "A# major",
+ "key_match": 0.883,
+ "key_runner_up": "F major",
+ "tempo_bpm": 64.5,
+ "tempo_by_stretch": [
+  64.51,
+  64.5,
+  64.5
+ ],
+ "vocal_range": "G3 to F5",
+ "withheld_notes_needing_ear": [
+  7.11,
+  75.91,
+  76.2,
+  76.43,
+  76.84,
+  77.1,
+  77.77,
+  78.02,
+  78.26,
+  78.47,
+  78.7,
+  78.92,
+  79.62,
+  79.9,
+  80.57,
+  80.81,
+  81.51,
+  81.74,
+  81.97,
+  82.21,
+  82.43,
+  82.65,
+  83.35,
+  83.59,
+  83.83,
+  84.26,
+  84.51,
+  85.2,
+  85.46,
+  85.69,
+  85.92,
+  86.13,
+  86.33,
+  87.76,
+  87.99,
+  88.23
+ ],
+ "style_tags_given_to_the_music_model": "1980s Mandopop ballad, power ballad, lush string orchestra, grand piano, soft electric bass, gentle drums, saxophone solo, dramatic, emotional, nostalgic, big chorus",
+ "events": [
+  {
+   "t": 7.25,
+   "lane": "music",
+   "text": "drums and bass enter"
+  },
+  {
+   "t": 7.3,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 14.6,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 16.05,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 18.38,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 18.43,
+   "lane": "lyric",
+   "zh": "舞厅的灯 慢慢暗了",
+   "en": "The dance hall lights slowly go down"
+  },
+  {
+   "t": 22.43,
+   "lane": "lyric",
+   "zh": "乐队还在 轻轻地奏",
+   "en": "the band is still playing softly",
+   "heard": "乐队还在轻轻的奏"
+  },
+  {
+   "t": 26.34,
+   "lane": "lyric",
+   "zh": "你牵着我 转了一圈",
+   "en": "You take my hand and turn me once"
+  },
+  {
+   "t": 29.53,
+   "lane": "lyric",
+   "zh": "像那年 我们的开头",
+   "en": "the way we started, that year"
+  },
+  {
+   "t": 34.15,
+   "lane": "music",
+   "text": "[verse] 4 dB louder than the last section"
+  },
+  {
+   "t": 34.2,
+   "lane": "lyric",
+   "zh": "红色的裙 旋转如火",
+   "en": "My red dress spins like fire",
+   "heard": "红色的旋旋转入火"
+  },
+  {
+   "t": 34.5,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 37.2,
+   "lane": "lyric",
+   "zh": "你的眼睛 不再看我",
+   "en": "your eyes don't look at me anymore"
+  },
+  {
+   "t": 41.35,
+   "lane": "lyric",
+   "zh": "今夜过后 各自天涯",
+   "en": "After tonight, we'll each be at the far end of the world"
+  },
+  {
+   "t": 44.63,
+   "lane": "lyric",
+   "zh": "就让音乐 替我说",
+   "en": "let the music say it for me"
+  },
+  {
+   "t": 49.73,
+   "lane": "music",
+   "text": "[prechorus]"
+  },
+  {
+   "t": 49.78,
+   "lane": "lyric",
+   "zh": "别放手 再一会儿",
+   "en": "Don't let go, just a little longer"
+  },
+  {
+   "t": 51.35,
+   "lane": "lyric",
+   "zh": "让这首歌 慢一点走",
+   "en": "let this song take its time"
+  },
+  {
+   "t": 56.63,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 56.68,
+   "lane": "lyric",
+   "zh": "最后一支舞 为你而跳",
+   "en": "The last dance, I dance for you"
+  },
+  {
+   "t": 60.02,
+   "lane": "lyric",
+   "zh": "跳完这一曲 就把你忘掉",
+   "en": "When this one's over, I'll forget you"
+  },
+  {
+   "t": 63.62,
+   "lane": "lyric",
+   "zh": "灯光熄灭 掌声落下",
+   "en": "The lights go out, the applause dies down"
+  },
+  {
+   "t": 66.96,
+   "lane": "lyric",
+   "zh": "我的心 还在为你燃烧",
+   "en": "and my heart's still burning for you"
+  },
+  {
+   "t": 70.04,
+   "lane": "vocal",
+   "text": "holds C5 for 4.0 s"
+  },
+  {
+   "t": 73.3,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 74.65,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 89.2,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 89.93,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 89.98,
+   "lane": "lyric",
+   "zh": "曲终人散 酒杯空了",
+   "en": "The song ends, everyone leaves, the glasses are empty",
+   "heard": "曲终人散就被空了"
+  },
+  {
+   "t": 90.35,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 92.0,
+   "lane": "lyric",
+   "zh": "门外的车 已经在等",
+   "en": "the car outside is already waiting"
+  },
+  {
+   "t": 97.17,
+   "lane": "lyric",
+   "zh": "你说保重 我说再见",
+   "en": "You say take care, I say goodbye"
+  },
+  {
+   "t": 100.38,
+   "lane": "lyric",
+   "zh": "笑着笑着 泪就落了",
+   "en": "I keep smiling, and the tears come anyway"
+  },
+  {
+   "t": 105.38,
+   "lane": "music",
+   "text": "[prechorus]"
+  },
+  {
+   "t": 105.43,
+   "lane": "lyric",
+   "zh": "别放手 再一会儿",
+   "en": "Don't let go, just a little longer"
+  },
+  {
+   "t": 107.18,
+   "lane": "lyric",
+   "zh": "让这首歌 慢一点走",
+   "en": "let this song take its time"
+  },
+  {
+   "t": 116.18,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 116.23,
+   "lane": "lyric",
+   "zh": "最后一支舞 为你而跳",
+   "en": "The last dance, I dance for you"
+  },
+  {
+   "t": 119.56,
+   "lane": "lyric",
+   "zh": "跳完这一曲 就把你忘掉",
+   "en": "When this one's over, I'll forget you",
+   "heard": "讲完这一曲就把你忘掉"
+  },
+  {
+   "t": 123.33,
+   "lane": "lyric",
+   "zh": "灯光熄灭 掌声落下",
+   "en": "The lights go out, the applause dies down",
+   "approx": true
+  },
+  {
+   "t": 126.54,
+   "lane": "lyric",
+   "zh": "我的心 还在为你燃烧",
+   "en": "and my heart's still burning for you",
+   "approx": true
+  },
+  {
+   "t": 131.8,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 132.7,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 135.0,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 135.88,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 135.93,
+   "lane": "lyric",
+   "zh": "One more dance before you go",
+   "en": "One more dance before you go",
+   "approx": true
+  },
+  {
+   "t": 138.46,
+   "lane": "vocal",
+   "text": "holds F4 for 3.3 s"
+  },
+  {
+   "t": 144.78,
+   "lane": "vocal",
+   "text": "F5, her highest note of the song"
+  },
+  {
+   "t": 146.37,
+   "lane": "vocal",
+   "text": "holds A#4 for 2.8 s"
+  },
+  {
+   "t": 153.3,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 153.35,
+   "lane": "lyric",
+   "zh": "最后一支舞 为你而跳",
+   "en": "The last dance, I dance for you"
+  },
+  {
+   "t": 164.21,
+   "lane": "lyric",
+   "zh": "跳完这一曲 就把你忘掉",
+   "en": "When this one's over, I'll forget you"
+  },
+  {
+   "t": 167.29,
+   "lane": "lyric",
+   "zh": "灯光熄灭 掌声落下",
+   "en": "The lights go out, the applause dies down"
+  },
+  {
+   "t": 171.11,
+   "lane": "lyric",
+   "zh": "我的心 还在为你燃烧",
+   "en": "and my heart's still burning for you"
+  },
+  {
+   "t": 180.8,
+   "lane": "music",
+   "text": "[outro] 10 dB softer than the last section"
+  },
+  {
+   "t": 180.85,
+   "lane": "lyric",
+   "zh": "最后一支舞",
+   "en": "The last dance"
+  },
+  {
+   "t": 184.64,
+   "lane": "lyric",
+   "zh": "为你而跳",
+   "en": "I dance for you"
+  },
+  {
+   "t": 193.03,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

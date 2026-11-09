@@ -1,0 +1,121 @@
+{
+  "size": [1672, 941],
+  "windows": [
+    [116, 26, 202, 186],
+    [1350, 26, 204, 186],
+    [20, 86, 44, 222],
+    [20, 348, 44, 256],
+    [20, 640, 44, 226],
+    [1610, 86, 44, 222],
+    [1610, 348, 44, 256],
+    [1610, 640, 44, 226]
+  ],
+  "lights": [
+    { "name": "sconce_back_left",   "x": 371,  "y": 135, "r": 250, "core": 50, "color": "warm", "power": 0.72, "amp": 0.07 },
+    { "name": "sconce_back_right",  "x": 1306, "y": 135, "r": 250, "core": 50, "color": "warm", "power": 0.72, "amp": 0.07 },
+    { "name": "sconce_side_left",   "x": 94,   "y": 191, "r": 170, "core": 38, "color": "warm", "power": 0.6,  "amp": 0.07 },
+    { "name": "sconce_side_right",  "x": 1579, "y": 192, "r": 170, "core": 38, "color": "warm", "power": 0.6,  "amp": 0.07, "faulty": true },
+
+    { "name": "table_1", "x": 586,  "y": 408, "r": 215, "core": 44, "color": "lamp", "power": 0.95, "amp": 0.11 },
+    { "name": "table_2", "x": 1097, "y": 408, "r": 215, "core": 44, "color": "lamp", "power": 0.95, "amp": 0.11 },
+    { "name": "table_3", "x": 586,  "y": 553, "r": 215, "core": 44, "color": "lamp", "power": 0.95, "amp": 0.11 },
+    { "name": "table_4", "x": 1098, "y": 553, "r": 215, "core": 44, "color": "lamp", "power": 0.95, "amp": 0.11 },
+    { "name": "table_5", "x": 586,  "y": 701, "r": 215, "core": 44, "color": "lamp", "power": 0.95, "amp": 0.11 },
+    { "name": "table_6", "x": 1098, "y": 701, "r": 215, "core": 44, "color": "lamp", "power": 0.95, "amp": 0.11 },
+
+    { "name": "booth_1", "x": 1449, "y": 309, "r": 185, "core": 40, "color": "lamp", "power": 0.95, "amp": 0.1 },
+    { "name": "booth_2", "x": 1449, "y": 474, "r": 185, "core": 40, "color": "lamp", "power": 0.95, "amp": 0.1 },
+    { "name": "booth_3", "x": 1449, "y": 642, "r": 185, "core": 40, "color": "lamp", "power": 0.95, "amp": 0.1 },
+
+    { "name": "bar_lamp",  "x": 179, "y": 562, "r": 280, "core": 62, "color": "lamp", "power": 1.0,  "amp": 0.08 },
+    { "name": "bar_shelf", "x": 216, "y": 405, "r": 150, "core": 0,  "color": "warm", "power": 0.55, "amp": 0.05 },
+
+    { "name": "stools", "x": 352, "y": 520, "r": 190, "core": 0, "color": "warm", "power": 0.62, "amp": 0.04 },
+    { "name": "door_light",   "x": 838, "y": 815, "r": 210, "core": 0, "color": "warm", "power": 0.5,  "amp": 0.05 },
+    { "name": "floor_centre", "x": 838, "y": 590, "r": 300, "core": 0, "color": "warm", "power": 0.34, "amp": 0.02 },
+
+    { "name": "neon_back_left",  "x": 216,  "y": 130, "r": 230, "core": 0, "color": "pink", "power": 0.34, "neon": "pink" },
+    { "name": "neon_back_right", "x": 1450, "y": 130, "r": 230, "core": 0, "color": "teal", "power": 0.3,  "neon": "teal" },
+    { "name": "neon_side_l1",    "x": 62,   "y": 200, "r": 190, "core": 0, "color": "pink", "power": 0.3,  "neon": "pink" },
+    { "name": "neon_side_l2",    "x": 62,   "y": 475, "r": 190, "core": 0, "color": "pink", "power": 0.3,  "neon": "pink" },
+    { "name": "neon_side_l3",    "x": 62,   "y": 750, "r": 190, "core": 0, "color": "teal", "power": 0.3,  "neon": "teal" },
+    { "name": "neon_side_r1",    "x": 1612, "y": 200, "r": 190, "core": 0, "color": "pink", "power": 0.3,  "neon": "pink" },
+    { "name": "neon_side_r2",    "x": 1612, "y": 475, "r": 190, "core": 0, "color": "pink", "power": 0.3,  "neon": "pink" },
+    { "name": "neon_side_r3",    "x": 1612, "y": 750, "r": 190, "core": 0, "color": "teal", "power": 0.3,  "neon": "teal" },
+
+    { "name": "stage_wash", "x": 826, "y": 205, "r": 400, "core": 0, "color": "stage", "power": 0.72, "amp": 0.03, "stage": true },
+    { "name": "stage_spot", "x": 836, "y": 305, "r": 175, "core": 0, "color": "spot",  "power": 1.0,  "amp": 0.02, "stage": true }
+  ],
+  "colors": {
+    "warm":  [1.0, 0.8, 0.52],
+    "lamp":  [1.0, 0.84, 0.58],
+    "stage": [1.0, 0.62, 0.5],
+    "spot":  [1.0, 0.93, 0.78],
+    "pink":  [1.0, 0.25, 0.6],
+    "teal":  [0.18, 0.78, 0.8]
+  },
+  "ambient": [0.2, 0.15, 0.24],
+  "beam": { "x": 836, "top": 48, "bottom": 318, "topWidth": 22, "bottomWidth": 120 },
+  "nora": { "micX": 821, "micOffset": 16, "y": 332, "plate": [804, 186, 42, 149, -46] },
+  "drummer": { "x": 676, "y": 303, "front": [[[704,274],[703,281],[700,288],[695,293],[690,298],[683,301],[676,302],[669,301],[662,298],[657,293],[652,288],[649,281],[648,274],[649,267],[652,260],[657,255],[662,250],[669,247],[676,246],[683,247],[690,250],[695,255],[700,260],[703,267]],[[682,222],[690,216],[710,216],[716,226],[718,244],[707,249],[690,247],[682,240]],[[649,236],[670,236],[670,246],[650,246]],[[612,237],[640,237],[640,282],[612,282]],[[618,205],[640,201],[668,209],[671,214],[640,216],[622,212]],[[641,214],[646,214],[646,298],[641,298]],[[702,197],[722,190],[748,193],[748,199],[722,205]]] },
+  "pianist": { "x": 1017, "y": 330, "bench": [969, 276, 96] },
+  "doorman": { "route": [
+    [730, 846, [["read", 9], ["stand", 2], ["ledger", 5], ["stand", 1.5], ["tip", 1.6], ["stand", 2]]],
+    [440, 846],
+    [440, 535, [["read", 3]]],
+    [1240, 535, [["ledger", 3]]],
+    [1240, 846]
+  ] },
+  "bartender": {
+    "x": 197, "y": 634,
+    "front": [
+      [[100, 632], [215, 632], [222, 612], [231, 580], [243, 548], [255, 513], [266, 480], [300, 480], [300, 700], [100, 700]],
+      [[143, 587], [144, 566], [150, 553], [162, 541], [172, 535], [177, 527], [181, 527], [186, 535], [196, 541], [208, 553], [214, 566], [215, 587]],
+      [[172, 586], [187, 586], [187, 640], [172, 640]]
+    ]
+  },
+  "tabletops": {
+    "table_1": [586, 447, 50, 24], "table_2": [1097, 447, 50, 24], "table_3": [586, 592, 50, 24],
+    "table_4": [1098, 592, 50, 24], "table_5": [586, 740, 50, 24], "table_6": [1098, 740, 50, 24],
+    "booth_1": [1450, 348, 57, 24], "booth_2": [1450, 513, 57, 24], "booth_3": [1450, 681, 57, 24]
+  },
+  "seats": [
+    {"name": "table_1_left", "kind": "table", "label": "Table 1, left chair", "x": 526, "y": 464, "table": "table_1", "path": [[838, 852], [838, 535], [526, 535], [526, 510]]},
+    {"name": "table_1_right", "kind": "table", "label": "Table 1, right chair", "x": 646, "y": 464, "table": "table_1", "flip": true, "path": [[838, 852], [838, 535], [646, 535], [646, 510]]},
+    {"name": "table_2_left", "kind": "table", "label": "Table 2, left chair", "x": 1037, "y": 464, "table": "table_2", "path": [[838, 852], [838, 535], [1037, 535], [1037, 510]]},
+    {"name": "table_2_right", "kind": "table", "label": "Table 2, right chair", "x": 1157, "y": 464, "table": "table_2", "flip": true, "path": [[838, 852], [838, 535], [1157, 535], [1157, 510]]},
+    {"name": "table_3_left", "kind": "table", "label": "Table 3, left chair", "x": 526, "y": 609, "table": "table_3", "path": [[838, 852], [838, 680], [526, 680], [526, 655]]},
+    {"name": "table_3_right", "kind": "table", "label": "Table 3, right chair", "x": 646, "y": 609, "table": "table_3", "flip": true, "path": [[838, 852], [838, 680], [646, 680], [646, 655]]},
+    {"name": "table_4_left", "kind": "table", "label": "Table 4, left chair", "x": 1038, "y": 609, "table": "table_4", "path": [[838, 852], [838, 680], [1038, 680], [1038, 655]]},
+    {"name": "table_4_right", "kind": "table", "label": "Table 4, right chair", "x": 1158, "y": 609, "table": "table_4", "flip": true, "path": [[838, 852], [838, 680], [1158, 680], [1158, 655]]},
+    {"name": "table_5_left", "kind": "table", "label": "Table 5, left chair", "x": 526, "y": 757, "table": "table_5", "path": [[838, 852], [526, 846], [526, 803]]},
+    {"name": "table_5_right", "kind": "table", "label": "Table 5, right chair", "x": 646, "y": 757, "table": "table_5", "flip": true, "path": [[838, 852], [646, 846], [646, 803]]},
+    {"name": "table_6_left", "kind": "table", "label": "Table 6, left chair", "x": 1038, "y": 757, "table": "table_6", "path": [[838, 852], [1038, 846], [1038, 803]]},
+    {"name": "table_6_right", "kind": "table", "label": "Table 6, right chair", "x": 1158, "y": 757, "table": "table_6", "flip": true, "path": [[838, 852], [1158, 846], [1158, 803]]},
+    {"name": "booth_1_left", "kind": "booth", "label": "Booth 1, left", "x": 1366, "y": 370, "table": "booth_1", "pose": "front", "clip": 396, "path": [[838, 852], [1240, 852], [1240, 400], [1366, 400]]},
+    {"name": "booth_1_back_left", "kind": "booth", "label": "Booth 1, back left", "x": 1421, "y": 337, "table": "booth_1", "pose": "front", "clip": 365, "path": [[838, 852], [1240, 852], [1240, 400], [1421, 400]]},
+    {"name": "booth_1_back_right", "kind": "booth", "label": "Booth 1, back right", "x": 1477, "y": 337, "table": "booth_1", "pose": "front", "clip": 365, "path": [[838, 852], [1240, 852], [1240, 400], [1477, 400]]},
+    {"name": "booth_1_right", "kind": "booth", "label": "Booth 1, right", "x": 1534, "y": 370, "table": "booth_1", "pose": "front", "clip": 396, "path": [[838, 852], [1240, 852], [1240, 400], [1534, 400]]},
+    {"name": "booth_2_left", "kind": "booth", "label": "Booth 2, left", "x": 1366, "y": 535, "table": "booth_2", "pose": "front", "clip": 561, "path": [[838, 852], [1240, 852], [1240, 565], [1366, 565]]},
+    {"name": "booth_2_back_left", "kind": "booth", "label": "Booth 2, back left", "x": 1421, "y": 502, "table": "booth_2", "pose": "front", "clip": 530, "path": [[838, 852], [1240, 852], [1240, 565], [1421, 565]]},
+    {"name": "booth_2_back_right", "kind": "booth", "label": "Booth 2, back right", "x": 1477, "y": 502, "table": "booth_2", "pose": "front", "clip": 530, "path": [[838, 852], [1240, 852], [1240, 565], [1477, 565]]},
+    {"name": "booth_2_right", "kind": "booth", "label": "Booth 2, right", "x": 1534, "y": 535, "table": "booth_2", "pose": "front", "clip": 561, "path": [[838, 852], [1240, 852], [1240, 565], [1534, 565]]},
+    {"name": "booth_3_left", "kind": "booth", "label": "Booth 3, left", "x": 1366, "y": 703, "table": "booth_3", "pose": "front", "clip": 729, "path": [[838, 852], [1240, 852], [1240, 733], [1366, 733]]},
+    {"name": "booth_3_back_left", "kind": "booth", "label": "Booth 3, back left", "x": 1421, "y": 670, "table": "booth_3", "pose": "front", "clip": 698, "path": [[838, 852], [1240, 852], [1240, 733], [1421, 733]]},
+    {"name": "booth_3_back_right", "kind": "booth", "label": "Booth 3, back right", "x": 1477, "y": 670, "table": "booth_3", "pose": "front", "clip": 698, "path": [[838, 852], [1240, 852], [1240, 733], [1477, 733]]},
+    {"name": "booth_3_right", "kind": "booth", "label": "Booth 3, right", "x": 1534, "y": 703, "table": "booth_3", "pose": "front", "clip": 729, "path": [[838, 852], [1240, 852], [1240, 733], [1534, 733]]},
+    {"name": "stool_1", "kind": "bar", "label": "Bar stool 1", "x": 365, "y": 462, "flip": true, "path": [[838, 852], [440, 852], [440, 508], [365, 508]]},
+    {"name": "stool_2", "kind": "bar", "label": "Bar stool 2", "x": 359, "y": 514, "flip": true, "path": [[838, 852], [440, 852], [440, 560], [359, 560]]},
+    {"name": "stool_3", "kind": "bar", "label": "Bar stool 3", "x": 349, "y": 567, "flip": true, "path": [[838, 852], [440, 852], [440, 613], [349, 613]]},
+    {"name": "stool_4", "kind": "bar", "label": "Bar stool 4", "x": 335, "y": 619, "flip": true, "path": [[838, 852], [440, 852], [440, 665], [335, 665]]},
+    {"name": "stool_5", "kind": "bar", "label": "Bar stool 5", "x": 325, "y": 672, "flip": true, "path": [[838, 852], [440, 852], [440, 718], [325, 718]]},
+    {"name": "stool_6", "kind": "bar", "label": "Bar stool 6", "x": 316, "y": 725, "flip": true, "path": [[838, 852], [440, 852], [440, 771], [316, 771]]}
+  ],
+  "glints": [
+    [178, 345], [212, 345], [235, 345], [178, 398], [205, 398], [233, 398], [185, 450], [230, 450],
+    [243, 522], [267, 530],
+    [643, 207], [723, 196], [822, 207], [823, 322],
+    [832, 34], [770, 48], [896, 48],
+    [797, 882], [334, 400], [1316, 300], [1316, 465], [1316, 632]
+  ]
+}

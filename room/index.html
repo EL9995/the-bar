@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="player.css">
+<style>
+  :root { --night: #0b0608; --label: #a98f76; }
+  html, body { height: 100%; margin: 0; background: var(--night); overflow: hidden; }
+  #stage { position: fixed; inset: 0; display: grid; place-items: center; }
+  #scene { position: relative; width: min(100vw, calc(100dvh * 1672 / 941)); aspect-ratio: 1672 / 941; container-type: inline-size; }
+  #room { display: block; width: 100%; height: 100%; }
+  #room.crisp { image-rendering: pixelated; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="scene">
+    <canvas id="room" width="1672" height="941" role="img" aria-label="A dim 1930s Shanghai jazz club, empty, with rain on the windows"></canvas>
+    <div id="ui"></div>
+  </div>
+</div>
+<audio id="audio" preload="none"></audio>
+<script src="cast.js"></script>
+<script src="room.js"></script>
+<script src="player.js"></script>
+</body>
+</html>

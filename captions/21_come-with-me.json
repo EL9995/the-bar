@@ -1,0 +1,201 @@
+{
+ "song": "21_come-with-me",
+ "title": "Come With Me (跟我走)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 97.68,
+ "key": "unclear",
+ "key_match": 0.808,
+ "key_runner_up": "F major",
+ "tempo_bpm": 124.0,
+ "tempo_could_be_felt_at": null,
+ "tempo_by_stretch": [
+  62.0,
+  62.02
+ ],
+ "vocal_range": "F3 to A#4",
+ "withheld_notes_needing_ear": [
+  35.57,
+  35.76,
+  35.91,
+  36.06,
+  36.49,
+  82.14
+ ],
+ "style_tags_given_to_the_music_model": "1980s city pop, upbeat, funky slap bass, synth brass, electric piano, groovy drums, glossy, night drive, romantic",
+ "events": [
+  {
+   "t": 8.69,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 8.74,
+   "lane": "lyric",
+   "zh": "城市的夜 闪着光",
+   "en": "The city night is shining"
+  },
+  {
+   "t": 11.41,
+   "lane": "lyric",
+   "zh": "我坐上 最后一班地铁",
+   "en": "I catch the last train"
+  },
+  {
+   "t": 15.8,
+   "lane": "lyric",
+   "zh": "耳机里 放着老歌",
+   "en": "old songs in my headphones"
+  },
+  {
+   "t": 18.9,
+   "lane": "lyric",
+   "zh": "窗外的楼 一层一层",
+   "en": "buildings going by, floor after floor"
+  },
+  {
+   "t": 23.7,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 23.75,
+   "lane": "lyric",
+   "zh": "跟我走 跟我走",
+   "en": "Come with me, come with me"
+  },
+  {
+   "t": 25.66,
+   "lane": "lyric",
+   "zh": "今晚不想 一个人",
+   "en": "I don't want to be alone tonight"
+  },
+  {
+   "t": 27.87,
+   "lane": "lyric",
+   "zh": "霓虹在跳 心在跳",
+   "en": "The neon's jumping, my heart's jumping"
+  },
+  {
+   "t": 29.66,
+   "lane": "lyric",
+   "zh": "跳到天亮 也不累",
+   "en": "we could dance till morning and not get tired",
+   "heard": "聊到天亮也不累"
+  },
+  {
+   "t": 39.78,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 39.83,
+   "lane": "lyric",
+   "zh": "手机里 有你的消息",
+   "en": "There's a message from you on my phone"
+  },
+  {
+   "t": 42.17,
+   "lane": "lyric",
+   "zh": "我笑着 不回你",
+   "en": "I smile and don't reply"
+  },
+  {
+   "t": 43.21,
+   "lane": "vocal",
+   "text": "A#4, her highest note of the song"
+  },
+  {
+   "t": 46.69,
+   "lane": "lyric",
+   "zh": "让你猜 让你等",
+   "en": "Let you guess, let you wait"
+  },
+  {
+   "t": 50.38,
+   "lane": "lyric",
+   "zh": "就像那年 你对我",
+   "en": "just like you did to me that year"
+  },
+  {
+   "t": 54.7,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 54.75,
+   "lane": "lyric",
+   "zh": "跟我走 跟我走",
+   "en": "Come with me, come with me"
+  },
+  {
+   "t": 56.63,
+   "lane": "lyric",
+   "zh": "今晚不想 一个人",
+   "en": "I don't want to be alone tonight"
+  },
+  {
+   "t": 58.86,
+   "lane": "lyric",
+   "zh": "霓虹在跳 心在跳",
+   "en": "The neon's jumping, my heart's jumping",
+   "heard": "霓虹在倒映在跳"
+  },
+  {
+   "t": 60.8,
+   "lane": "lyric",
+   "zh": "跳到天亮 也不累",
+   "en": "we could dance till morning and not get tired"
+  },
+  {
+   "t": 66.37,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 66.42,
+   "lane": "lyric",
+   "zh": "Take me dancing in the rain",
+   "en": "Take me dancing in the rain",
+   "approx": true
+  },
+  {
+   "t": 70.54,
+   "lane": "lyric",
+   "zh": "这座城 永远年轻",
+   "en": "this city stays young forever",
+   "approx": true
+  },
+  {
+   "t": 72.6,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 78.05,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 82.58,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 82.63,
+   "lane": "lyric",
+   "zh": "跟我走",
+   "en": "Come with me"
+  },
+  {
+   "t": 86.48,
+   "lane": "lyric",
+   "zh": "跟我走",
+   "en": "Come with me"
+  },
+  {
+   "t": 97.63,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "song": "09_a-dolls-house",
+ "title": "A Doll's House (玩偶之家)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 128.28,
+ "key": "unclear",
+ "key_match": 0.645,
+ "key_runner_up": "A# major",
+ "tempo_bpm": 84.0,
+ "tempo_by_stretch": [
+  84.0
+ ],
+ "vocal_range": "A3 to C#5",
+ "withheld_notes_needing_ear": [
+  9.57,
+  9.81,
+  11.05,
+  11.26,
+  12.46,
+  12.9,
+  13.23,
+  13.37,
+  13.53,
+  13.87,
+  14.1,
+  15.31,
+  15.78,
+  16.05,
+  16.21,
+  16.37,
+  16.69,
+  16.99,
+  35.31,
+  35.56,
+  36.34,
+  36.69,
+  37.02,
+  37.77,
+  38.0,
+  38.18,
+  38.36,
+  38.57,
+  38.74,
+  38.92,
+  39.25,
+  39.56,
+  40.21,
+  40.53,
+  40.67,
+  40.81,
+  41.03,
+  41.44,
+  42.05,
+  42.4,
+  42.76,
+  43.49,
+  43.73,
+  43.87,
+  44.07,
+  44.26,
+  44.43,
+  44.62,
+  44.78,
+  44.96,
+  45.14,
+  45.27,
+  45.99,
+  46.22,
+  46.37,
+  46.51,
+  46.72,
+  46.85,
+  52.07,
+  52.91,
+  53.29,
+  56.73,
+  56.98,
+  57.85,
+  58.0,
+  77.78,
+  78.08,
+  78.57,
+  79.0,
+  79.24,
+  79.64,
+  80.29,
+  92.42,
+  92.61,
+  95.17,
+  95.33,
+  95.56,
+  95.73,
+  96.91,
+  97.09,
+  97.23,
+  97.42,
+  97.58,
+  97.77,
+  97.94,
+  98.15,
+  98.31,
+  98.48,
+  100.81,
+  100.97,
+  101.19,
+  101.35,
+  102.82,
+  102.96,
+  103.16,
+  103.29,
+  103.49,
+  103.68,
+  103.83,
+  104.03,
+  104.19,
+  106.52,
+  106.69,
+  106.86,
+  107.03,
+  108.3,
+  108.47,
+  108.65,
+  108.81,
+  108.97,
+  109.2,
+  109.36,
+  109.52,
+  109.72,
+  109.88,
+  112.22,
+  112.36,
+  112.57,
+  112.75,
+  116.0,
+  116.33,
+  116.69,
+  117.05,
+  117.37,
+  117.75,
+  117.97,
+  118.17,
+  118.36,
+  118.53,
+  119.2,
+  119.59,
+  119.77,
+  120.27,
+  120.49,
+  120.63,
+  120.77,
+  120.98,
+  121.14,
+  121.7,
+  122.04,
+  122.41,
+  122.78,
+  123.17,
+  123.47,
+  123.69,
+  123.89,
+  124.08,
+  124.24,
+  124.92,
+  125.3,
+  125.47,
+  125.97,
+  126.19,
+  126.35,
+  126.48,
+  126.7,
+  126.85,
+  127.04,
+  127.24
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, lo-fi hip hop, slow tempo, dusty boom bap drums, vinyl crackle, warm Rhodes piano, upright bass, muted trumpet, long sustained notes, legato, mellow, nostalgic",
+ "events": [
+  {
+   "t": 0.01,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 0.06,
+   "lane": "lyric",
+   "zh": "局长金表二爷刀",
+   "en": "The commissioner's gold watch, Second Master's knife",
+   "approx": true
+  },
+  {
+   "t": 1.35,
+   "lane": "music",
+   "text": "the other instruments enter"
+  },
+  {
+   "t": 8.13,
+   "lane": "lyric",
+   "zh": "同坐一桌等我笑",
+   "en": "at one table, both waiting for me to smile",
+   "approx": true
+  },
+  {
+   "t": 11.7,
+   "lane": "music",
+   "text": "drums enter"
+  },
+  {
+   "t": 12.75,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 18.12,
+   "lane": "lyric",
+   "zh": "我只眨了一下眼",
+   "en": "I only blinked once",
+   "heard": "墨汁眨了一下眼"
+  },
+  {
+   "t": 20.6,
+   "lane": "lyric",
+   "zh": "两个男人都醉倒",
+   "en": "and both men went down drunk"
+  },
+  {
+   "t": 23.35,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 23.4,
+   "lane": "lyric",
+   "zh": "玩偶之家真热闹",
+   "en": "The doll's house is really jumping"
+  },
+  {
+   "t": 26.31,
+   "lane": "lyric",
+   "zh": "每根线我都握牢",
+   "en": "I've got a firm grip on every string"
+  },
+  {
+   "t": 29.1,
+   "lane": "lyric",
+   "zh": "轻轻一拉你就来",
+   "en": "One light pull and you come"
+  },
+  {
+   "t": 31.97,
+   "lane": "lyric",
+   "zh": "再拉你就掏腰包",
+   "en": "pull again and you reach for your wallet",
+   "heard": "再拉你就掏又爆"
+  },
+  {
+   "t": 47.66,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 47.71,
+   "lane": "lyric",
+   "zh": "低声说起北边炮",
+   "en": "In low voices they talk about guns in the north",
+   "heard": "闭上说起北边炮"
+  },
+  {
+   "t": 49.83,
+   "lane": "lyric",
+   "zh": "米价金价一起跳",
+   "en": "rice and gold jump up together"
+  },
+  {
+   "t": 53.77,
+   "lane": "lyric",
+   "zh": "唇印落在上海角",
+   "en": "and my lipstick lands on the corner of Shanghai",
+   "heard": "春樱落在上海角"
+  },
+  {
+   "t": 58.39,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 58.44,
+   "lane": "lyric",
+   "zh": "玩偶之家真热闹",
+   "en": "The doll's house is really jumping",
+   "heard": "花都之下真热闹"
+  },
+  {
+   "t": 60.61,
+   "lane": "lyric",
+   "zh": "每根线我都握牢",
+   "en": "I've got a firm grip on every string"
+  },
+  {
+   "t": 63.4,
+   "lane": "lyric",
+   "zh": "轻轻一拉你就来",
+   "en": "One light pull and you come",
+   "heard": "轻轻一拉你就累"
+  },
+  {
+   "t": 66.25,
+   "lane": "lyric",
+   "zh": "再拉你就掏腰包",
+   "en": "pull again and you reach for your wallet",
+   "heard": "再拉你就掏又饱"
+  },
+  {
+   "t": 69.05,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 69.1,
+   "lane": "lyric",
+   "zh": "他们叫我洋娃娃",
+   "en": "They call me their little doll"
+  },
+  {
+   "t": 71.33,
+   "lane": "lyric",
+   "zh": "娃娃从来不便宜",
+   "en": "Dolls never come cheap"
+  },
+  {
+   "t": 73.88,
+   "lane": "lyric",
+   "zh": "Darling, I'm the prettiest thing in the room",
+   "en": "Darling, I'm the prettiest thing in the room",
+   "approx": true
+  },
+  {
+   "t": 74.56,
+   "lane": "lyric",
+   "zh": "窗外的雷不关我",
+   "en": "The thunder outside is none of my business",
+   "approx": true
+  },
+  {
+   "t": 80.92,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 80.97,
+   "lane": "lyric",
+   "zh": "门是我亲手锁好",
+   "en": "I locked that door with my own hands",
+   "heard": "那是我亲手做好"
+  },
+  {
+   "t": 82.09,
+   "lane": "vocal",
+   "text": "C#5, her highest note of the song"
+  },
+  {
+   "t": 84.23,
+   "lane": "lyric",
+   "zh": "钥匙挂在我的腰",
+   "en": "the key hangs at my waist",
+   "heard": "宝石挂在我的腰"
+  },
+  {
+   "t": 85.99,
+   "lane": "lyric",
+   "zh": "玩偶之家真热闹",
+   "en": "The doll's house is really jumping"
+  },
+  {
+   "t": 89.44,
+   "lane": "lyric",
+   "zh": "今夜谁都别想逃",
+   "en": "Nobody's getting away tonight",
+   "heard": "今夜谁都别想偷"
+  },
+  {
+   "t": 102.2,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 114.9,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 115.7,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 128.23,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

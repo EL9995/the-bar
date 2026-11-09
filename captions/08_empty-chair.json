@@ -1,0 +1,335 @@
+{
+ "song": "08_empty-chair",
+ "title": "Empty Chair (空椅子)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 161.28,
+ "key": "unclear",
+ "key_match": 0.555,
+ "key_runner_up": "G major",
+ "tempo_bpm": 65.0,
+ "tempo_by_stretch": [
+  32.51,
+  64.99,
+  65.0
+ ],
+ "vocal_range": "G3 to C5",
+ "withheld_notes_needing_ear": [
+  5.99,
+  8.87,
+  16.44,
+  16.78,
+  17.12,
+  17.64,
+  17.99,
+  18.69,
+  20.97,
+  23.17,
+  23.45,
+  23.74,
+  58.07,
+  58.52,
+  58.95,
+  59.27,
+  59.48,
+  59.94,
+  60.71,
+  61.76,
+  62.52,
+  62.66,
+  62.98,
+  63.17,
+  63.62,
+  64.44,
+  65.47,
+  66.21,
+  66.37,
+  66.68,
+  66.85,
+  67.3,
+  68.09,
+  68.65,
+  69.64,
+  70.48,
+  90.21,
+  105.48,
+  106.06,
+  106.53,
+  107.03,
+  107.68,
+  108.41,
+  109.16,
+  109.78,
+  109.94,
+  114.48,
+  115.11,
+  132.37,
+  132.83,
+  133.3,
+  133.76,
+  134.22,
+  134.59,
+  135.63,
+  136.07,
+  140.72,
+  141.17,
+  141.63,
+  145.29,
+  145.47,
+  145.66,
+  146.03,
+  146.69,
+  147.15,
+  147.61,
+  148.99,
+  150.39,
+  150.92,
+  151.3
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, slow tempo, piano, upright bass, brushed drums, muted trumpet, noir, melancholic, vintage 1920s",
+ "events": [
+  {
+   "t": 13.3,
+   "lane": "music",
+   "text": "drums and bass enter"
+  },
+  {
+   "t": 26.78,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 26.83,
+   "lane": "lyric",
+   "zh": "前排的位子 一直空着",
+   "en": "The seat in the front row stays empty"
+  },
+  {
+   "t": 31.02,
+   "lane": "lyric",
+   "zh": "每晚 我都为你留着",
+   "en": "every night I save it for you"
+  },
+  {
+   "t": 34.73,
+   "lane": "lyric",
+   "zh": "酒杯斟满 灯光调暗",
+   "en": "The glass poured full, the lights turned down"
+  },
+  {
+   "t": 38.42,
+   "lane": "lyric",
+   "zh": "等你推门 走进来",
+   "en": "waiting for you to push the door and walk in"
+  },
+  {
+   "t": 41.72,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 41.77,
+   "lane": "lyric",
+   "zh": "空椅子 不说话",
+   "en": "The empty chair doesn't say a word"
+  },
+  {
+   "t": 45.79,
+   "lane": "lyric",
+   "zh": "陪我唱 到夜深",
+   "en": "it keeps me company, singing late into the night"
+  },
+  {
+   "t": 49.21,
+   "lane": "lyric",
+   "zh": "你不来 我也唱",
+   "en": "If you don't come, I'll sing anyway"
+  },
+  {
+   "t": 52.85,
+   "lane": "lyric",
+   "zh": "唱给 空椅子听",
+   "en": "I'll sing to the empty chair"
+  },
+  {
+   "t": 54.5,
+   "lane": "music",
+   "text": "the whole band stops"
+  },
+  {
+   "t": 56.5,
+   "lane": "music",
+   "text": "drums and the other instruments come back"
+  },
+  {
+   "t": 57.45,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 72.04,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 72.09,
+   "lane": "lyric",
+   "zh": "小号吹着 你爱的调",
+   "en": "The trumpet plays the tune you love",
+   "heard": "小孩吹着你爱的调"
+  },
+  {
+   "t": 75.31,
+   "lane": "lyric",
+   "zh": "鼓手 轻轻地敲",
+   "en": "the drummer taps it softly",
+   "heard": "古树轻轻的敲"
+  },
+  {
+   "t": 79.56,
+   "lane": "lyric",
+   "zh": "客人来了 又走了",
+   "en": "The customers come and go"
+  },
+  {
+   "t": 82.76,
+   "lane": "lyric",
+   "zh": "只有那把椅子 还在等",
+   "en": "only that chair is still waiting"
+  },
+  {
+   "t": 84.0,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 86.03,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 86.08,
+   "lane": "lyric",
+   "zh": "空椅子 不说话",
+   "en": "The empty chair doesn't say a word"
+  },
+  {
+   "t": 86.25,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 90.58,
+   "lane": "lyric",
+   "zh": "陪我唱 到夜深",
+   "en": "it keeps me company, singing late into the night",
+   "heard": "给我唱到夜深"
+  },
+  {
+   "t": 93.53,
+   "lane": "lyric",
+   "zh": "你不来 我也唱",
+   "en": "If you don't come, I'll sing anyway"
+  },
+  {
+   "t": 97.17,
+   "lane": "lyric",
+   "zh": "唱给 空椅子听",
+   "en": "I'll sing to the empty chair"
+  },
+  {
+   "t": 102.34,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 102.39,
+   "lane": "lyric",
+   "zh": "Save the last song just for you",
+   "en": "Save the last song just for you",
+   "approx": true
+  },
+  {
+   "t": 103.25,
+   "lane": "music",
+   "text": "bass stops"
+  },
+  {
+   "t": 103.81,
+   "lane": "vocal",
+   "text": "C5, her highest note of the song"
+  },
+  {
+   "t": 109.35,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 110.3,
+   "lane": "music",
+   "text": "bass stops"
+  },
+  {
+   "t": 110.48,
+   "lane": "lyric",
+   "zh": "不管你 来不来",
+   "en": "whether you come or not",
+   "heard": "不怪你来不来"
+  },
+  {
+   "t": 113.0,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 115.54,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 115.59,
+   "lane": "lyric",
+   "zh": "空椅子 不说话",
+   "en": "The empty chair doesn't say a word"
+  },
+  {
+   "t": 119.64,
+   "lane": "lyric",
+   "zh": "陪我唱 到夜深",
+   "en": "it keeps me company, singing late into the night"
+  },
+  {
+   "t": 123.07,
+   "lane": "lyric",
+   "zh": "你不来 我也唱",
+   "en": "If you don't come, I'll sing anyway"
+  },
+  {
+   "t": 126.72,
+   "lane": "lyric",
+   "zh": "唱给 空椅子听",
+   "en": "I'll sing to the empty chair"
+  },
+  {
+   "t": 130.29,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 130.34,
+   "lane": "lyric",
+   "zh": "空椅子",
+   "en": "The empty chair"
+  },
+  {
+   "t": 152.13,
+   "lane": "lyric",
+   "zh": "陪我唱",
+   "en": "keeps me company while I sing"
+  },
+  {
+   "t": 161.23,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

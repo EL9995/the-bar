@@ -1,0 +1,279 @@
+{
+ "song": "10_a-dolls-house-torch",
+ "title": "A Doll's House (玩偶之家), torch take",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 170.84,
+ "key": "A# minor",
+ "key_match": 0.759,
+ "key_runner_up": "A# major",
+ "tempo_bpm": 92.0,
+ "tempo_could_be_felt_at": null,
+ "tempo_by_stretch": [
+  45.67,
+  46.03,
+  46.21
+ ],
+ "vocal_range": "A#3 to A#4",
+ "withheld_notes_needing_ear": [
+  44.9,
+  63.55,
+  63.77,
+  79.37,
+  79.51,
+  83.06,
+  86.94
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, slow tempo, piano, upright bass, brushed drums, muted trumpet, noir, melancholic, vintage 1920s",
+ "events": [
+  {
+   "t": 17.71,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 17.76,
+   "lane": "lyric",
+   "zh": "局长金表二爷刀",
+   "en": "The commissioner's gold watch, Second Master's knife",
+   "approx": true
+  },
+  {
+   "t": 18.75,
+   "lane": "music",
+   "text": "drums and bass enter"
+  },
+  {
+   "t": 22.32,
+   "lane": "lyric",
+   "zh": "同坐一桌等我笑",
+   "en": "at one table, both waiting for me to smile"
+  },
+  {
+   "t": 27.69,
+   "lane": "lyric",
+   "zh": "我只眨了一下眼",
+   "en": "I only blinked once"
+  },
+  {
+   "t": 30.3,
+   "lane": "lyric",
+   "zh": "两个男人都醉倒",
+   "en": "and both men went down drunk"
+  },
+  {
+   "t": 37.1,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 37.15,
+   "lane": "lyric",
+   "zh": "玩偶之家真热闹",
+   "en": "The doll's house is really jumping",
+   "heard": "温柔之家真热闹"
+  },
+  {
+   "t": 37.43,
+   "lane": "vocal",
+   "text": "A#4, her highest note of the song"
+  },
+  {
+   "t": 42.43,
+   "lane": "lyric",
+   "zh": "每根线我都握牢",
+   "en": "I've got a firm grip on every string"
+  },
+  {
+   "t": 47.33,
+   "lane": "lyric",
+   "zh": "轻轻一拉你就来",
+   "en": "One light pull and you come"
+  },
+  {
+   "t": 50.34,
+   "lane": "lyric",
+   "zh": "再拉你就掏腰包",
+   "en": "pull again and you reach for your wallet",
+   "heard": "再拉你就逃又跑"
+  },
+  {
+   "t": 58.24,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 58.29,
+   "lane": "lyric",
+   "zh": "低声说起北边炮",
+   "en": "In low voices they talk about guns in the north"
+  },
+  {
+   "t": 64.14,
+   "lane": "lyric",
+   "zh": "米价金价一起跳",
+   "en": "rice and gold jump up together"
+  },
+  {
+   "t": 68.76,
+   "lane": "lyric",
+   "zh": "一张地图当杯垫",
+   "en": "A map for a coaster",
+   "heard": "一张地图当北边"
+  },
+  {
+   "t": 71.32,
+   "lane": "lyric",
+   "zh": "唇印落在上海角",
+   "en": "and my lipstick lands on the corner of Shanghai",
+   "heard": "春樱落在上海角"
+  },
+  {
+   "t": 80.21,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 80.26,
+   "lane": "lyric",
+   "zh": "玩偶之家真热闹",
+   "en": "The doll's house is really jumping",
+   "heard": "欢乐之家真热闹"
+  },
+  {
+   "t": 84.49,
+   "lane": "lyric",
+   "zh": "每根线我都握牢",
+   "en": "I've got a firm grip on every string",
+   "heard": "每根弦我都舞牢"
+  },
+  {
+   "t": 89.26,
+   "lane": "lyric",
+   "zh": "轻轻一拉你就来",
+   "en": "One light pull and you come",
+   "heard": "亲轻易拉你就来"
+  },
+  {
+   "t": 92.29,
+   "lane": "lyric",
+   "zh": "再拉你就掏腰包",
+   "en": "pull again and you reach for your wallet"
+  },
+  {
+   "t": 99.14,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 99.19,
+   "lane": "lyric",
+   "zh": "他们叫我洋娃娃",
+   "en": "They call me their little doll"
+  },
+  {
+   "t": 101.63,
+   "lane": "lyric",
+   "zh": "娃娃从来不便宜",
+   "en": "Dolls never come cheap"
+  },
+  {
+   "t": 102.15,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 102.95,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 105.37,
+   "lane": "vocal",
+   "text": "holds F4 for 2.1 s"
+  },
+  {
+   "t": 109.55,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 109.55,
+   "lane": "lyric",
+   "zh": "Darling, I'm the prettiest thing in the room",
+   "en": "Darling, I'm the prettiest thing in the room",
+   "approx": true
+  },
+  {
+   "t": 109.6,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 116.65,
+   "lane": "lyric",
+   "zh": "窗外的雷不关我",
+   "en": "The thunder outside is none of my business",
+   "approx": true
+  },
+  {
+   "t": 118.35,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 119.05,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 124.07,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 124.12,
+   "lane": "lyric",
+   "zh": "门是我亲手锁好",
+   "en": "I locked that door with my own hands"
+  },
+  {
+   "t": 129.38,
+   "lane": "lyric",
+   "zh": "钥匙挂在我的腰",
+   "en": "the key hangs at my waist"
+  },
+  {
+   "t": 134.61,
+   "lane": "lyric",
+   "zh": "玩偶之家真热闹",
+   "en": "The doll's house is really jumping",
+   "heard": "花楼之家正热闹"
+  },
+  {
+   "t": 137.85,
+   "lane": "music",
+   "text": "drums stop"
+  },
+  {
+   "t": 138.15,
+   "lane": "lyric",
+   "zh": "今夜谁都别想逃",
+   "en": "Nobody's getting away tonight"
+  },
+  {
+   "t": 138.9,
+   "lane": "music",
+   "text": "bass stops"
+  },
+  {
+   "t": 145.15,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 170.79,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

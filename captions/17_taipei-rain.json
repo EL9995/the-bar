@@ -1,0 +1,257 @@
+{
+ "song": "17_taipei-rain",
+ "title": "Taipei Rain (台北的雨)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 157.68,
+ "key": "D minor",
+ "key_match": 0.8,
+ "key_runner_up": "F major",
+ "tempo_bpm": 71.0,
+ "tempo_by_stretch": [
+  71.0
+ ],
+ "vocal_range": "G3 to D5",
+ "withheld_notes_needing_ear": [
+  5.99,
+  6.15,
+  7.62,
+  9.8,
+  10.24,
+  11.3,
+  135.27,
+  135.71,
+  135.88,
+  136.08,
+  136.97,
+  137.15,
+  137.37,
+  138.47,
+  138.84,
+  146.08,
+  146.31,
+  146.47,
+  146.85,
+  147.73,
+  147.96,
+  154.32,
+  154.53
+ ],
+ "style_tags_given_to_the_music_model": "1980s Mandopop ballad, power ballad, lush string orchestra, grand piano, soft electric bass, gentle drums, saxophone solo, dramatic, emotional, nostalgic, big chorus",
+ "events": [
+  {
+   "t": 5.75,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 10.55,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 13.78,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 13.83,
+   "lane": "lyric",
+   "zh": "台北的雨 下个不停",
+   "en": "The rain in Taipei won't stop"
+  },
+  {
+   "t": 20.27,
+   "lane": "lyric",
+   "zh": "老唱片里 是我的声音",
+   "en": "that's my voice on the old record"
+  },
+  {
+   "t": 27.33,
+   "lane": "lyric",
+   "zh": "窗台上的 绿色盆景",
+   "en": "The green plant on the windowsill",
+   "heard": "窗台上的绿色痕迹"
+  },
+  {
+   "t": 33.32,
+   "lane": "lyric",
+   "zh": "陪我度过 一个个黄昏",
+   "en": "keeps me company, one dusk after another"
+  },
+  {
+   "t": 37.6,
+   "lane": "music",
+   "text": "drums enter"
+  },
+  {
+   "t": 37.7,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 39.11,
+   "lane": "music",
+   "text": "[chorus] 4 dB louder than the last section"
+  },
+  {
+   "t": 39.16,
+   "lane": "lyric",
+   "zh": "胸口的伤 早已不痛",
+   "en": "The wound in my chest stopped hurting long ago",
+   "heard": "胸口的伤早已无痛"
+  },
+  {
+   "t": 40.85,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 45.97,
+   "lane": "lyric",
+   "zh": "海浪汹涌 也会平静",
+   "en": "even a rough sea goes calm"
+  },
+  {
+   "t": 52.69,
+   "lane": "lyric",
+   "zh": "我拥抱着 那些旧梦",
+   "en": "I hold on to those old dreams"
+  },
+  {
+   "t": 59.09,
+   "lane": "lyric",
+   "zh": "穷尽一生 等你回来",
+   "en": "and spend my whole life waiting for you to come back"
+  },
+  {
+   "t": 61.71,
+   "lane": "vocal",
+   "text": "holds E4 for 2.4 s"
+  },
+  {
+   "t": 68.2,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 68.25,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 72.9,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 74.46,
+   "lane": "music",
+   "text": "[verse] 3 dB louder than the last section"
+  },
+  {
+   "t": 74.51,
+   "lane": "lyric",
+   "zh": "女人的心 像一卷书",
+   "en": "A woman's heart is like a scroll"
+  },
+  {
+   "t": 81.4,
+   "lane": "lyric",
+   "zh": "翻过一页 又是一页",
+   "en": "you turn one page and there's another"
+  },
+  {
+   "t": 88.15,
+   "lane": "lyric",
+   "zh": "你的名字 我从不提",
+   "en": "I never say your name",
+   "heard": "你的名字我从不听"
+  },
+  {
+   "t": 90.23,
+   "lane": "vocal",
+   "text": "D5, her highest note of the song"
+  },
+  {
+   "t": 94.12,
+   "lane": "lyric",
+   "zh": "却在每首歌里 藏着",
+   "en": "but it's hidden in every song"
+  },
+  {
+   "t": 99.94,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 99.99,
+   "lane": "lyric",
+   "zh": "胸口的伤 早已不痛",
+   "en": "The wound in my chest stopped hurting long ago"
+  },
+  {
+   "t": 106.8,
+   "lane": "lyric",
+   "zh": "海浪汹涌 也会平静",
+   "en": "even a rough sea goes calm"
+  },
+  {
+   "t": 113.58,
+   "lane": "lyric",
+   "zh": "我拥抱着 那些旧梦",
+   "en": "I hold on to those old dreams"
+  },
+  {
+   "t": 119.89,
+   "lane": "lyric",
+   "zh": "穷尽一生 等你回来",
+   "en": "and spend my whole life waiting for you to come back",
+   "heard": "用尽一生等你回来"
+  },
+  {
+   "t": 125.34,
+   "lane": "vocal",
+   "text": "holds D4 for 2.1 s"
+  },
+  {
+   "t": 128.01,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 128.06,
+   "lane": "lyric",
+   "zh": "I still sing this song for you",
+   "en": "I still sing this song for you",
+   "approx": true
+  },
+  {
+   "t": 131.91,
+   "lane": "vocal",
+   "text": "holds A4 for 2.6 s"
+  },
+  {
+   "t": 148.94,
+   "lane": "music",
+   "text": "[outro] 15 dB softer than the last section"
+  },
+  {
+   "t": 148.99,
+   "lane": "lyric",
+   "zh": "台北的雨",
+   "en": "The rain in Taipei"
+  },
+  {
+   "t": 152.38,
+   "lane": "lyric",
+   "zh": "还在下",
+   "en": "is still coming down",
+   "approx": true
+  },
+  {
+   "t": 157.63,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

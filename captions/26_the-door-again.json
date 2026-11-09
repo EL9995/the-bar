@@ -1,0 +1,272 @@
+{
+ "song": "26_the-door-again",
+ "title": "The Door Again (门又开了)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 182.72,
+ "key": "A# major",
+ "key_match": 0.969,
+ "key_runner_up": "G minor",
+ "tempo_bpm": 66.0,
+ "tempo_by_stretch": [
+  66.0,
+  66.01,
+  66.01
+ ],
+ "vocal_range": "G3 to F5",
+ "withheld_notes_needing_ear": [
+  127.94,
+  128.54,
+  132.49,
+  132.63,
+  133.15,
+  133.8,
+  134.04,
+  134.43,
+  135.17,
+  135.32,
+  135.6,
+  135.77,
+  136.35,
+  136.55,
+  137.92,
+  138.11,
+  138.59,
+  138.72,
+  139.03,
+  139.26,
+  139.48,
+  139.64,
+  139.8,
+  140.22,
+  154.77,
+  154.95,
+  155.17,
+  155.62,
+  156.55,
+  156.76,
+  156.99,
+  157.42
+ ],
+ "style_tags_given_to_the_music_model": "1980s Mandopop ballad, power ballad, lush string orchestra, grand piano, soft electric bass, gentle drums, saxophone solo, dramatic, emotional, nostalgic, big chorus",
+ "events": [
+  {
+   "t": 6.18,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 6.23,
+   "lane": "lyric",
+   "zh": "十一月的风 吹进窗口",
+   "en": "The November wind comes in the window"
+  },
+  {
+   "t": 7.54,
+   "lane": "vocal",
+   "text": "F5, her highest note of the song"
+  },
+  {
+   "t": 23.28,
+   "lane": "lyric",
+   "zh": "报纸上说 门开了",
+   "en": "the paper says the door is open",
+   "heard": "把纸箱锁门开了"
+  },
+  {
+   "t": 30.6,
+   "lane": "lyric",
+   "zh": "当年的英雄 白了头",
+   "en": "The heroes of those days have gone white"
+  },
+  {
+   "t": 37.37,
+   "lane": "lyric",
+   "zh": "排着长队 哭成一团",
+   "en": "standing in long lines, crying all together"
+  },
+  {
+   "t": 43.11,
+   "lane": "music",
+   "text": "[chorus] 3 dB louder than the last section"
+  },
+  {
+   "t": 43.16,
+   "lane": "lyric",
+   "zh": "四十年了 门又开了",
+   "en": "Forty years, and the door is open again"
+  },
+  {
+   "t": 45.2,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 50.52,
+   "lane": "lyric",
+   "zh": "公家的表格 我填了一半",
+   "en": "I've filled out half the government form"
+  },
+  {
+   "t": 57.69,
+   "lane": "lyric",
+   "zh": "姓名那一格 写不下去",
+   "en": "I can't get through the box for my name",
+   "heard": "姓名那一个写不下去"
+  },
+  {
+   "t": 65.52,
+   "lane": "lyric",
+   "zh": "哪一个名字 才是我",
+   "en": "which of my names is really me?"
+  },
+  {
+   "t": 67.1,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 74.3,
+   "lane": "music",
+   "text": "drums enter"
+  },
+  {
+   "t": 74.3,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 74.53,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 74.58,
+   "lane": "lyric",
+   "zh": "外滩还在吗 弄堂还在吗",
+   "en": "Is the Bund still there? Is the lane still there?",
+   "heard": "外的爱在吗梦的爱在吗"
+  },
+  {
+   "t": 81.84,
+   "lane": "lyric",
+   "zh": "怀里的照片 已经发黄",
+   "en": "The photo I carry has gone yellow"
+  },
+  {
+   "t": 88.7,
+   "lane": "lyric",
+   "zh": "娘的坟 该有人扫吧",
+   "en": "Someone must be tending my mother's grave"
+  },
+  {
+   "t": 94.99,
+   "lane": "lyric",
+   "zh": "我怕认不出 我怕被认出",
+   "en": "I'm afraid I won't know it, afraid someone will know me",
+   "heard": "我怕忍不住我怕被认出"
+  },
+  {
+   "t": 101.29,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 101.34,
+   "lane": "lyric",
+   "zh": "四十年了 门又开了",
+   "en": "Forty years, and the door is open again"
+  },
+  {
+   "t": 108.7,
+   "lane": "lyric",
+   "zh": "公家的表格 我填了一半",
+   "en": "I've filled out half the government form"
+  },
+  {
+   "t": 115.87,
+   "lane": "lyric",
+   "zh": "姓名那一格 写不下去",
+   "en": "I can't get through the box for my name",
+   "heard": "姓名哪一个写不下去"
+  },
+  {
+   "t": 123.77,
+   "lane": "lyric",
+   "zh": "哪一个名字 才是我",
+   "en": "which of my names is really me?",
+   "approx": true
+  },
+  {
+   "t": 125.7,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 126.98,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 127.03,
+   "lane": "lyric",
+   "zh": "Tell me, is the river still there",
+   "en": "Tell me, is the river still there",
+   "approx": true
+  },
+  {
+   "t": 128.85,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 141.24,
+   "lane": "lyric",
+   "zh": "我把笔 放下又拿起",
+   "en": "I put the pen down and pick it up again",
+   "heard": "我把你放下又拿起"
+  },
+  {
+   "t": 142.93,
+   "lane": "vocal",
+   "text": "holds A#4 for 3.6 s"
+  },
+  {
+   "t": 145.48,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 145.53,
+   "lane": "lyric",
+   "zh": "四十年了",
+   "en": "Forty years"
+  },
+  {
+   "t": 146.77,
+   "lane": "lyric",
+   "zh": "门又开了",
+   "en": "and the door is open again",
+   "heard": "那又开了"
+  },
+  {
+   "t": 147.25,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 148.05,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 157.95,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 182.67,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

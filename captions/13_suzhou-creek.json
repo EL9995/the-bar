@@ -1,0 +1,237 @@
+{
+ "song": "13_suzhou-creek",
+ "title": "Suzhou Creek (苏州河)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 119.84,
+ "key": "unclear",
+ "key_match": 0.746,
+ "key_runner_up": "D minor",
+ "tempo_bpm": 57.9,
+ "tempo_by_stretch": [
+  57.88
+ ],
+ "vocal_range": "E3 to A#4",
+ "withheld_notes_needing_ear": [
+  59.37,
+  59.8
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, slow tempo, piano, upright bass, brushed drums, muted trumpet, noir, melancholic, vintage 1920s",
+ "events": [
+  {
+   "t": 5.85,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 17.57,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 17.62,
+   "lane": "lyric",
+   "zh": "苏州河上 小船摇摇",
+   "en": "Little boats rock on Suzhou Creek"
+  },
+  {
+   "t": 17.95,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 20.55,
+   "lane": "music",
+   "text": "drums enter"
+  },
+  {
+   "t": 21.45,
+   "lane": "lyric",
+   "zh": "我在桥头 卖花唱谣",
+   "en": "I sell flowers at the bridge and sing"
+  },
+  {
+   "t": 26.15,
+   "lane": "lyric",
+   "zh": "妈妈说哭 也没有用",
+   "en": "Mama says crying won't help"
+  },
+  {
+   "t": 29.78,
+   "lane": "lyric",
+   "zh": "苦日子里 要会笑",
+   "en": "when times are bitter, you learn to smile",
+   "heard": "苦日子里要微笑"
+  },
+  {
+   "t": 34.99,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 35.04,
+   "lane": "lyric",
+   "zh": "快一点长大 快一点走",
+   "en": "Grow up fast, get out fast"
+  },
+  {
+   "t": 39.68,
+   "lane": "lyric",
+   "zh": "别靠别人 别回头",
+   "en": "don't lean on anyone, don't look back"
+  },
+  {
+   "t": 43.28,
+   "lane": "lyric",
+   "zh": "草鞋踩过 泥水的坑",
+   "en": "Straw sandals through the muddy puddles"
+  },
+  {
+   "t": 46.41,
+   "lane": "lyric",
+   "zh": "从不肯说 一声愁",
+   "en": "and never one word about being sad",
+   "heard": "从不肯说一声求"
+  },
+  {
+   "t": 52.98,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 53.03,
+   "lane": "lyric",
+   "zh": "擦亮了皮鞋 换上旗袍",
+   "en": "Shoes polished, into the qipao"
+  },
+  {
+   "t": 56.93,
+   "lane": "lyric",
+   "zh": "一层一层 胭脂描好",
+   "en": "the rouge goes on, layer by layer",
+   "heard": "一层一层验证老号"
+  },
+  {
+   "t": 60.92,
+   "lane": "lyric",
+   "zh": "那些夸我的 狂妄的人",
+   "en": "All those arrogant men who praise me"
+  },
+  {
+   "t": 64.12,
+   "lane": "lyric",
+   "zh": "不知道我 错过多少",
+   "en": "have no idea how much I've missed"
+  },
+  {
+   "t": 70.21,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 70.26,
+   "lane": "lyric",
+   "zh": "快一点长大 快一点走",
+   "en": "Grow up fast, get out fast"
+  },
+  {
+   "t": 75.01,
+   "lane": "lyric",
+   "zh": "别靠别人 别回头",
+   "en": "don't lean on anyone, don't look back"
+  },
+  {
+   "t": 78.51,
+   "lane": "lyric",
+   "zh": "草鞋踩过 泥水的坑",
+   "en": "Straw sandals through the muddy puddles",
+   "heard": "草鞋踩过你睡的坑"
+  },
+  {
+   "t": 81.64,
+   "lane": "lyric",
+   "zh": "从不肯说 一声愁",
+   "en": "and never one word about being sad"
+  },
+  {
+   "t": 88.0,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 88.7,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 88.91,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 88.96,
+   "lane": "lyric",
+   "zh": "Mama, I will sing for you",
+   "en": "Mama, I will sing for you",
+   "approx": true
+  },
+  {
+   "t": 90.59,
+   "lane": "vocal",
+   "text": "A#4, her highest note of the song"
+  },
+  {
+   "t": 92.43,
+   "lane": "vocal",
+   "text": "holds E4 for 2.4 s"
+  },
+  {
+   "t": 92.65,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 95.68,
+   "lane": "lyric",
+   "zh": "我把小曲 唱成了歌",
+   "en": "I turned those little street tunes into songs",
+   "approx": true
+  },
+  {
+   "t": 97.31,
+   "lane": "vocal",
+   "text": "holds A4 for 1.9 s"
+  },
+  {
+   "t": 103.61,
+   "lane": "music",
+   "text": "[outro] 8 dB softer than the last section"
+  },
+  {
+   "t": 103.66,
+   "lane": "lyric",
+   "zh": "苏州河水",
+   "en": "The water of Suzhou Creek"
+  },
+  {
+   "t": 103.85,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 107.83,
+   "lane": "lyric",
+   "zh": "慢慢地流",
+   "en": "keeps slowly moving"
+  },
+  {
+   "t": 109.95,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 119.79,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

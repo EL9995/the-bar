@@ -1,0 +1,244 @@
+{
+ "song": "18_the-lane",
+ "title": "The Lane (弄堂)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 164.84,
+ "key": "G minor",
+ "key_match": 0.723,
+ "key_runner_up": "G major",
+ "tempo_bpm": 61.8,
+ "tempo_by_stretch": [
+  61.76
+ ],
+ "vocal_range": "G3 to A#4",
+ "withheld_notes_needing_ear": [
+  0.6,
+  1.15,
+  1.58,
+  2.08,
+  2.57,
+  2.79,
+  4.12,
+  4.28,
+  5.0,
+  5.35,
+  5.51,
+  5.85,
+  5.98,
+  6.59,
+  6.8,
+  6.96,
+  7.24,
+  8.46,
+  9.57,
+  9.87,
+  10.14,
+  10.36,
+  10.56,
+  11.09,
+  11.57,
+  12.06,
+  12.51,
+  12.97,
+  13.81,
+  17.05,
+  118.83,
+  119.17,
+  119.36,
+  119.57,
+  119.84,
+  120.35,
+  120.79,
+  121.25,
+  121.78,
+  122.29,
+  122.68
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, slow tempo, piano, upright bass, brushed drums, muted trumpet, noir, melancholic, vintage 1920s",
+ "events": [
+  {
+   "t": 2.55,
+   "lane": "music",
+   "text": "the whole band enters"
+  },
+  {
+   "t": 17.41,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 17.46,
+   "lane": "lyric",
+   "zh": "弄堂深处 有座小楼",
+   "en": "Deep in the lane there's a little house"
+  },
+  {
+   "t": 22.5,
+   "lane": "music",
+   "text": "the other instruments stop"
+  },
+  {
+   "t": 24.45,
+   "lane": "music",
+   "text": "the other instruments come back"
+  },
+  {
+   "t": 24.83,
+   "lane": "lyric",
+   "zh": "屋檐漏雨 滴到天亮",
+   "en": "the eaves leak and drip until morning"
+  },
+  {
+   "t": 32.66,
+   "lane": "lyric",
+   "zh": "娘在灯下 补我的袖",
+   "en": "Mother mends my sleeve under the lamp"
+  },
+  {
+   "t": 41.01,
+   "lane": "lyric",
+   "zh": "一针一线 缝着忧愁",
+   "en": "stitching her worries in, one by one"
+  },
+  {
+   "t": 48.24,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 48.29,
+   "lane": "lyric",
+   "zh": "粗茶淡饭 也是暖的",
+   "en": "Cheap tea and plain rice, and still it was warm"
+  },
+  {
+   "t": 52.5,
+   "lane": "lyric",
+   "zh": "楼上的猫 楼下的鸟",
+   "en": "the cat upstairs, the bird downstairs"
+  },
+  {
+   "t": 56.17,
+   "lane": "lyric",
+   "zh": "娘说孩子 你要记得",
+   "en": "Mother said, child, remember this"
+  },
+  {
+   "t": 60.1,
+   "lane": "lyric",
+   "zh": "唱歌的人 心不会老",
+   "en": "people who sing don't grow old inside"
+  },
+  {
+   "t": 63.95,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 71.62,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 71.67,
+   "lane": "lyric",
+   "zh": "后来我走 走得很远",
+   "en": "Later I left and went very far"
+  },
+  {
+   "t": 75.8,
+   "lane": "lyric",
+   "zh": "铁门外面 是霓虹灯",
+   "en": "outside the iron gate were the neon lights",
+   "heard": "天幕外面是霓虹灯",
+   "approx": true
+  },
+  {
+   "t": 79.61,
+   "lane": "lyric",
+   "zh": "每一回唱到 这首小调",
+   "en": "Every time I get to this little tune"
+  },
+  {
+   "t": 82.95,
+   "lane": "lyric",
+   "zh": "就想起娘 那双手",
+   "en": "I think of my mother's hands"
+  },
+  {
+   "t": 87.24,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 87.29,
+   "lane": "lyric",
+   "zh": "粗茶淡饭 也是暖的",
+   "en": "Cheap tea and plain rice, and still it was warm"
+  },
+  {
+   "t": 91.53,
+   "lane": "lyric",
+   "zh": "楼上的猫 楼下的鸟",
+   "en": "the cat upstairs, the bird downstairs"
+  },
+  {
+   "t": 95.15,
+   "lane": "lyric",
+   "zh": "娘说孩子 你要记得",
+   "en": "Mother said, child, remember this"
+  },
+  {
+   "t": 99.0,
+   "lane": "lyric",
+   "zh": "唱歌的人 心不会老",
+   "en": "people who sing don't grow old inside"
+  },
+  {
+   "t": 104.27,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 104.32,
+   "lane": "lyric",
+   "zh": "Mama, keep the light on for me",
+   "en": "Mama, keep the light on for me",
+   "approx": true
+  },
+  {
+   "t": 106.29,
+   "lane": "vocal",
+   "text": "A#4, her highest note of the song"
+  },
+  {
+   "t": 112.02,
+   "lane": "lyric",
+   "zh": "我会回来 喝一碗热汤",
+   "en": "I'll come back for a bowl of hot soup"
+  },
+  {
+   "t": 122.98,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 123.03,
+   "lane": "lyric",
+   "zh": "弄堂深处",
+   "en": "Deep in the lane",
+   "heard": "梦旁深处"
+  },
+  {
+   "t": 127.78,
+   "lane": "lyric",
+   "zh": "灯还亮着",
+   "en": "the light is still on"
+  },
+  {
+   "t": 164.79,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

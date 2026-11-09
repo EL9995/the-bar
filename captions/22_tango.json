@@ -1,0 +1,299 @@
+{
+ "song": "22_tango",
+ "title": "Tango (探戈)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 121.84,
+ "key": "unclear",
+ "key_match": 0.771,
+ "key_runner_up": "A minor",
+ "tempo_bpm": 119.0,
+ "tempo_could_be_felt_at": null,
+ "tempo_by_stretch": [
+  59.46,
+  59.58,
+  59.51
+ ],
+ "vocal_range": "A3 to D5",
+ "withheld_notes_needing_ear": [
+  0.49,
+  0.83,
+  1.13,
+  1.51,
+  1.8,
+  2.88,
+  3.35,
+  3.64,
+  3.96,
+  4.23,
+  4.53,
+  6.02,
+  6.5,
+  6.76,
+  7.08,
+  7.31,
+  7.77,
+  8.66,
+  9.89,
+  10.68,
+  11.97,
+  13.29,
+  18.1,
+  18.72,
+  19.82,
+  22.51,
+  22.76,
+  23.03,
+  23.3,
+  23.54,
+  23.79,
+  102.19,
+  102.51,
+  102.83,
+  103.19,
+  105.15,
+  105.48,
+  105.93,
+  107.25,
+  107.51,
+  107.88,
+  108.25,
+  111.04,
+  111.28,
+  111.52,
+  111.82,
+  115.6,
+  115.96,
+  116.36,
+  116.87,
+  117.71,
+  118.84,
+  119.15,
+  119.49,
+  119.95
+ ],
+ "style_tags_given_to_the_music_model": "tango, bandoneon, staccato violin, dramatic piano, passionate, cinematic, minor key",
+ "events": [
+  {
+   "t": 24.13,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 24.18,
+   "lane": "lyric",
+   "zh": "他伸出手 请我跳舞",
+   "en": "He holds out his hand and asks me to dance",
+   "heard": "他伸出手牵我跳舞"
+  },
+  {
+   "t": 28.47,
+   "lane": "lyric",
+   "zh": "金表在腕上 闪着冷光",
+   "en": "the gold watch on his wrist has a cold shine",
+   "heard": "肩标在雨上闪着冷光"
+  },
+  {
+   "t": 31.5,
+   "lane": "music",
+   "text": "drums enter"
+  },
+  {
+   "t": 31.6,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 32.0,
+   "lane": "lyric",
+   "zh": "我抬起头 笑得端庄",
+   "en": "I lift my chin and smile like a lady"
+  },
+  {
+   "t": 35.75,
+   "lane": "lyric",
+   "zh": "心里数着 每一步",
+   "en": "and count every step in my head"
+  },
+  {
+   "t": 39.2,
+   "lane": "music",
+   "text": "the other instruments stop"
+  },
+  {
+   "t": 39.98,
+   "lane": "music",
+   "text": "[chorus] 3 dB louder than the last section"
+  },
+  {
+   "t": 40.03,
+   "lane": "lyric",
+   "zh": "进一步 退一步",
+   "en": "One step in, one step back"
+  },
+  {
+   "t": 42.15,
+   "lane": "music",
+   "text": "the other instruments come back"
+  },
+  {
+   "t": 42.2,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 42.2,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 44.11,
+   "lane": "lyric",
+   "zh": "你要的 我不给",
+   "en": "What you want, I won't give"
+  },
+  {
+   "t": 46.63,
+   "lane": "lyric",
+   "zh": "转一圈 再一圈",
+   "en": "Spin again, and again"
+  },
+  {
+   "t": 48.39,
+   "lane": "lyric",
+   "zh": "谁先心动 谁就输",
+   "en": "Whoever falls first, loses"
+  },
+  {
+   "t": 58.62,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 58.67,
+   "lane": "lyric",
+   "zh": "音乐停了 他还不放",
+   "en": "The music stops and he doesn't let go"
+  },
+  {
+   "t": 62.75,
+   "lane": "lyric",
+   "zh": "贴着耳朵 说着秘密",
+   "en": "telling secrets right against my ear"
+  },
+  {
+   "t": 66.01,
+   "lane": "lyric",
+   "zh": "我听见了 刀和枪",
+   "en": "I heard knives and guns"
+  },
+  {
+   "t": 69.09,
+   "lane": "lyric",
+   "zh": "也听见了 一个名字",
+   "en": "and I heard a name"
+  },
+  {
+   "t": 72.19,
+   "lane": "vocal",
+   "text": "holds D4 for 2.0 s"
+  },
+  {
+   "t": 74.15,
+   "lane": "music",
+   "text": "drums and bass stop"
+  },
+  {
+   "t": 74.24,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 74.29,
+   "lane": "lyric",
+   "zh": "进一步 退一步",
+   "en": "One step in, one step back"
+  },
+  {
+   "t": 76.5,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 78.4,
+   "lane": "lyric",
+   "zh": "你要的 我不给",
+   "en": "What you want, I won't give"
+  },
+  {
+   "t": 80.91,
+   "lane": "lyric",
+   "zh": "转一圈 再一圈",
+   "en": "Spin again, and again"
+  },
+  {
+   "t": 82.68,
+   "lane": "lyric",
+   "zh": "谁先心动 谁就输",
+   "en": "Whoever falls first, loses",
+   "heard": "谁先行动谁就输"
+  },
+  {
+   "t": 88.54,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 88.59,
+   "lane": "lyric",
+   "zh": "Careful, darling, I bite back",
+   "en": "Careful, darling, I bite back",
+   "approx": true
+  },
+  {
+   "t": 89.89,
+   "lane": "lyric",
+   "zh": "这支舞 我说了算",
+   "en": "this dance goes the way I say",
+   "approx": true
+  },
+  {
+   "t": 94.8,
+   "lane": "music",
+   "text": "the whole band stops"
+  },
+  {
+   "t": 98.1,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 98.15,
+   "lane": "lyric",
+   "zh": "进一步",
+   "en": "One step in",
+   "approx": true
+  },
+  {
+   "t": 99.1,
+   "lane": "music",
+   "text": "the whole band comes back"
+  },
+  {
+   "t": 101.44,
+   "lane": "vocal",
+   "text": "D5, her highest note of the song"
+  },
+  {
+   "t": 101.44,
+   "lane": "lyric",
+   "zh": "退一步",
+   "en": "one step back",
+   "approx": true
+  },
+  {
+   "t": 121.79,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

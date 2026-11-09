@@ -1,0 +1,8 @@
+{"wall": 1794185196.326, "door": "t", "client": "leaver", "status": "left_early", "sent": 8, "total": 62, "secs": 28.15}
+{"wall": 1794185283.056, "door": "t", "client": "late", "status": "finished", "sent": 38, "total": 38, "secs": 114.88}
+{"wall": 1794185353.056, "door": "t", "client": "full2", "status": "finished", "sent": 62, "total": 62, "secs": 184.88}
+{"wall": 1794185353.057, "door": "t", "client": "full0", "status": "finished", "sent": 62, "total": 62, "secs": 184.88}
+{"wall": 1794185353.057, "door": "t", "client": "full4", "status": "finished", "sent": 62, "total": 62, "secs": 184.88}
+{"wall": 1794185353.057, "door": "t", "client": "full3", "status": "finished", "sent": 62, "total": 62, "secs": 184.88}
+{"wall": 1794185353.057, "door": "t", "client": "full1", "status": "finished", "sent": 62, "total": 62, "secs": 184.88}
+{"wall": 1794185353.057, "door": "t", "client": "fetch", "status": "finished", "sent": 62, "total": 62, "secs": 184.87}

@@ -1,0 +1,367 @@
+{
+ "song": "31_one-year-short",
+ "title": "One Year Short (差一年)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 159.32,
+ "key": "unclear",
+ "key_match": 0.745,
+ "key_runner_up": "G major",
+ "tempo_bpm": 67.2,
+ "tempo_by_stretch": [
+  67.18,
+  67.17
+ ],
+ "vocal_range": "G3 to A4",
+ "withheld_notes_needing_ear": [
+  2.05,
+  2.22,
+  2.51,
+  2.74,
+  3.18,
+  3.45,
+  3.74,
+  4.05,
+  4.37,
+  4.81,
+  5.16,
+  5.62,
+  6.12,
+  6.32,
+  11.18,
+  11.49,
+  11.81,
+  12.01,
+  12.23,
+  12.5,
+  12.8,
+  13.1,
+  13.55,
+  13.9,
+  14.86,
+  72.02,
+  72.26,
+  72.44,
+  82.75,
+  82.96,
+  83.17,
+  83.43,
+  83.62,
+  83.82,
+  84.07,
+  84.3,
+  84.49,
+  107.08,
+  107.21,
+  107.52,
+  107.94,
+  108.09,
+  108.63,
+  108.99,
+  109.71,
+  111.05,
+  111.35,
+  111.51,
+  111.76,
+  111.95,
+  112.2,
+  112.45,
+  112.63,
+  112.85,
+  113.81,
+  114.64,
+  115.77,
+  116.02,
+  116.19,
+  117.3,
+  118.24,
+  119.12,
+  119.53,
+  119.78,
+  120.0,
+  120.89,
+  121.78,
+  122.7,
+  123.02,
+  123.33,
+  123.59,
+  123.79,
+  124.45,
+  125.37,
+  126.27,
+  126.67,
+  126.92,
+  127.2,
+  127.68,
+  128.24,
+  130.1,
+  130.36,
+  130.52,
+  149.46,
+  149.92,
+  150.1,
+  150.39,
+  150.8,
+  151.22,
+  151.77,
+  152.18,
+  153.92,
+  154.19,
+  154.41,
+  154.64,
+  154.83,
+  155.07,
+  155.3,
+  155.54,
+  155.71
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, lo-fi hip hop, slow tempo, dusty boom bap drums, vinyl crackle, warm Rhodes piano, upright bass, muted trumpet, long sustained notes, legato, mellow, nostalgic",
+ "events": [
+  {
+   "t": 6.95,
+   "lane": "music",
+   "text": "the other instruments enter"
+  },
+  {
+   "t": 18.48,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 18.53,
+   "lane": "lyric",
+   "zh": "我走的那一年 码头很冷"
+  },
+  {
+   "t": 30.8,
+   "lane": "music",
+   "text": "drums and bass enter"
+  },
+  {
+   "t": 30.9,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 33.2,
+   "lane": "lyric",
+   "zh": "第二年 那边开了新的舞厅"
+  },
+  {
+   "t": 36.76,
+   "lane": "lyric",
+   "zh": "唐人街的姑娘 穿着亮片",
+   "heard": "唐人街的姑娘穿着两片"
+  },
+  {
+   "t": 36.8,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 36.85,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 40.38,
+   "lane": "lyric",
+   "zh": "跳给全城的人 看"
+  },
+  {
+   "t": 40.45,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 40.5,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 44.16,
+   "lane": "music",
+   "text": "[chorus] 6 dB louder than the last section"
+  },
+  {
+   "t": 44.21,
+   "lane": "lyric",
+   "zh": "差一年 差一年"
+  },
+  {
+   "t": 44.95,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 46.0,
+   "lane": "lyric",
+   "zh": "我就能站在 那盏灯前",
+   "heard": "我就能站在那扇门前"
+  },
+  {
+   "t": 48.2,
+   "lane": "lyric",
+   "zh": "差一步 差一步"
+  },
+  {
+   "t": 50.05,
+   "lane": "lyric",
+   "zh": "你就在我 身边"
+  },
+  {
+   "t": 51.24,
+   "lane": "vocal",
+   "text": "A4, her highest note of the song"
+  },
+  {
+   "t": 58.46,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 58.51,
+   "lane": "lyric",
+   "zh": "后来法律 也改了"
+  },
+  {
+   "t": 61.9,
+   "lane": "lyric",
+   "zh": "六年以后 才有人记得",
+   "heard": "六年以后才有脸记得"
+  },
+  {
+   "t": 65.46,
+   "lane": "lyric",
+   "zh": "那时候 我已经不敢"
+  },
+  {
+   "t": 68.34,
+   "lane": "lyric",
+   "zh": "再写你的 地址"
+  },
+  {
+   "t": 72.74,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 72.79,
+   "lane": "lyric",
+   "zh": "差一年 差一年"
+  },
+  {
+   "t": 74.59,
+   "lane": "lyric",
+   "zh": "我就能站在 那盏灯前",
+   "heard": "我就能站在那扇门前"
+  },
+  {
+   "t": 76.78,
+   "lane": "lyric",
+   "zh": "差一步 差一步"
+  },
+  {
+   "t": 78.67,
+   "lane": "lyric",
+   "zh": "你就在我 身边"
+  },
+  {
+   "t": 86.18,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 86.23,
+   "lane": "lyric",
+   "zh": "人生的账 不要算得太清"
+  },
+  {
+   "t": 89.72,
+   "lane": "lyric",
+   "zh": "算来算去 总是亏"
+  },
+  {
+   "t": 93.75,
+   "lane": "lyric",
+   "zh": "我喝口茶 笑一笑"
+  },
+  {
+   "t": 96.15,
+   "lane": "lyric",
+   "zh": "就当是 天气不对"
+  },
+  {
+   "t": 101.19,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 101.24,
+   "lane": "lyric",
+   "zh": "One more year and I'd have stayed",
+   "approx": true
+  },
+  {
+   "t": 101.8,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 105.32,
+   "lane": "lyric",
+   "zh": "这句话 我只说一次",
+   "approx": true
+  },
+  {
+   "t": 105.75,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 106.6,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 109.3,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 113.3,
+   "lane": "music",
+   "text": "bass stops"
+  },
+  {
+   "t": 116.45,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 133.42,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 133.47,
+   "lane": "lyric",
+   "zh": "差一年"
+  },
+  {
+   "t": 138.65,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 145.88,
+   "lane": "lyric",
+   "zh": "差一年",
+   "heard": "这一年"
+  },
+  {
+   "t": 159.27,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

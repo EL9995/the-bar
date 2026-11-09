@@ -1,0 +1,367 @@
+{
+ "song": "11_a-dolls-house-velvet",
+ "title": "A Doll's House (玩偶之家), Velvet Sorrow-brief take",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 167.76,
+ "key": "G# major",
+ "key_match": 0.892,
+ "key_runner_up": "F minor",
+ "tempo_bpm": 71.7,
+ "tempo_by_stretch": [
+  71.72,
+  71.7,
+  71.54
+ ],
+ "vocal_range": "F3 to C5",
+ "withheld_notes_needing_ear": [
+  17.4,
+  57.96,
+  58.21,
+  58.37,
+  58.57,
+  58.96,
+  59.22,
+  59.87,
+  60.23,
+  70.74,
+  70.92,
+  71.11,
+  71.36,
+  71.58,
+  71.75,
+  71.95,
+  72.6,
+  72.8,
+  86.06,
+  86.23,
+  86.41,
+  86.63,
+  86.84,
+  87.01,
+  87.2,
+  87.67,
+  88.15,
+  88.5,
+  88.89,
+  89.44,
+  89.72,
+  89.98,
+  90.14,
+  90.38,
+  90.57,
+  90.77,
+  90.98,
+  91.19,
+  91.39,
+  91.58,
+  91.76,
+  91.98,
+  92.31,
+  93.11,
+  93.39,
+  93.84,
+  94.25,
+  94.66,
+  94.81,
+  95.24,
+  95.83,
+  96.52,
+  96.87,
+  97.06,
+  97.31,
+  97.51,
+  97.68,
+  97.89,
+  98.13,
+  98.33,
+  98.56,
+  98.77,
+  98.98,
+  99.17,
+  99.32,
+  99.57,
+  100.04,
+  100.19,
+  100.43,
+  100.63,
+  100.84,
+  101.04,
+  101.25,
+  101.46,
+  101.67,
+  101.89,
+  102.06,
+  102.36,
+  102.71,
+  102.92,
+  103.35,
+  103.53,
+  103.76,
+  103.97,
+  104.18,
+  104.37,
+  104.58,
+  104.81,
+  105.02,
+  105.2,
+  105.42,
+  105.62,
+  106.55,
+  106.78,
+  107.1,
+  107.41,
+  107.63,
+  108.14,
+  108.48,
+  108.96,
+  111.1,
+  111.32,
+  111.5,
+  111.71,
+  111.89,
+  118.43,
+  118.58,
+  118.83,
+  119.01,
+  119.66,
+  120.08,
+  120.44,
+  120.78,
+  120.95,
+  121.32,
+  121.75,
+  122.15,
+  122.35
+ ],
+ "style_tags_given_to_the_music_model": "",
+ "events": [
+  {
+   "t": 11.15,
+   "lane": "music",
+   "text": "her voice stops, the band plays on"
+  },
+  {
+   "t": 17.71,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 17.76,
+   "lane": "lyric",
+   "zh": "局长金表二爷刀",
+   "en": "The commissioner's gold watch, Second Master's knife"
+  },
+  {
+   "t": 18.6,
+   "lane": "music",
+   "text": "drums and bass enter"
+  },
+  {
+   "t": 20.57,
+   "lane": "lyric",
+   "zh": "同坐一桌等我笑",
+   "en": "at one table, both waiting for me to smile",
+   "heard": "同坐一桌灯火小"
+  },
+  {
+   "t": 24.08,
+   "lane": "lyric",
+   "zh": "我只眨了一下眼",
+   "en": "I only blinked once",
+   "heard": "我只烧了一下烟",
+   "approx": true
+  },
+  {
+   "t": 27.82,
+   "lane": "lyric",
+   "zh": "两个男人都醉倒",
+   "en": "and both men went down drunk",
+   "approx": true
+  },
+  {
+   "t": 31.16,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 31.21,
+   "lane": "lyric",
+   "zh": "玩偶之家真热闹",
+   "en": "The doll's house is really jumping",
+   "approx": true
+  },
+  {
+   "t": 34.48,
+   "lane": "lyric",
+   "zh": "每根线我都握牢",
+   "en": "I've got a firm grip on every string",
+   "approx": true
+  },
+  {
+   "t": 44.45,
+   "lane": "lyric",
+   "zh": "轻轻一拉你就来",
+   "en": "One light pull and you come",
+   "approx": true
+  },
+  {
+   "t": 60.74,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 60.79,
+   "lane": "lyric",
+   "zh": "米价金价一起跳",
+   "en": "rice and gold jump up together",
+   "heard": "你扎金甲一起跳"
+  },
+  {
+   "t": 63.83,
+   "lane": "lyric",
+   "zh": "一张地图当杯垫",
+   "en": "A map for a coaster"
+  },
+  {
+   "t": 64.28,
+   "lane": "vocal",
+   "text": "C5, her highest note of the song"
+  },
+  {
+   "t": 66.2,
+   "lane": "lyric",
+   "zh": "唇印落在上海角",
+   "en": "and my lipstick lands on the corner of Shanghai",
+   "heard": "春影落在上海角"
+  },
+  {
+   "t": 72.6,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 73.59,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 73.64,
+   "lane": "lyric",
+   "zh": "玩偶之家真热闹",
+   "en": "The doll's house is really jumping"
+  },
+  {
+   "t": 74.65,
+   "lane": "lyric",
+   "zh": "每根线我都握牢",
+   "en": "I've got a firm grip on every string"
+  },
+  {
+   "t": 75.5,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 75.9,
+   "lane": "music",
+   "text": "bass stops"
+  },
+  {
+   "t": 77.96,
+   "lane": "lyric",
+   "zh": "轻轻一拉你就来",
+   "en": "One light pull and you come"
+  },
+  {
+   "t": 78.9,
+   "lane": "music",
+   "text": "bass comes back"
+  },
+  {
+   "t": 80.03,
+   "lane": "lyric",
+   "zh": "再拉你就掏腰包",
+   "en": "pull again and you reach for your wallet",
+   "heard": "再拉你就掏又抱"
+  },
+  {
+   "t": 85.7,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 88.9,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 89.05,
+   "lane": "music",
+   "text": "drums and bass stop"
+  },
+  {
+   "t": 92.25,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 99.15,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 102.3,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 112.2,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 112.25,
+   "lane": "lyric",
+   "zh": "门是我亲手锁好",
+   "en": "I locked that door with my own hands"
+  },
+  {
+   "t": 115.59,
+   "lane": "lyric",
+   "zh": "钥匙挂在我的腰",
+   "en": "the key hangs at my waist"
+  },
+  {
+   "t": 125.05,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 125.45,
+   "lane": "lyric",
+   "zh": "玩偶之家真热闹",
+   "en": "The doll's house is really jumping"
+  },
+  {
+   "t": 128.18,
+   "lane": "lyric",
+   "zh": "今夜谁都别想逃",
+   "en": "Nobody's getting away tonight"
+  },
+  {
+   "t": 135.91,
+   "lane": "vocal",
+   "text": "holds F4 for 1.9 s"
+  },
+  {
+   "t": 141.05,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 167.71,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "song": "12_spring-on-the-solitary-island",
+ "title": "Spring on the Solitary Island (孤岛之春)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 132.52,
+ "key": "G minor",
+ "key_match": 0.754,
+ "key_runner_up": "C major",
+ "tempo_bpm": 84.0,
+ "tempo_could_be_felt_at": null,
+ "tempo_by_stretch": [
+  84.03,
+  42.0,
+  42.01
+ ],
+ "vocal_range": "G3 to D5",
+ "withheld_notes_needing_ear": [
+  1.63,
+  1.82,
+  2.06,
+  2.22,
+  2.48,
+  2.83,
+  3.06,
+  3.26,
+  3.57,
+  3.86,
+  4.15,
+  4.41,
+  4.78,
+  5.14,
+  5.68,
+  6.45,
+  109.17,
+  109.37,
+  109.54,
+  109.73,
+  109.92,
+  110.23,
+  110.63,
+  111.0,
+  111.34,
+  111.9,
+  113.16,
+  113.51,
+  113.89,
+  114.2,
+  119.24,
+  119.55,
+  120.04,
+  129.45,
+  129.68
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, slow tempo, piano, upright bass, brushed drums, muted trumpet, noir, melancholic, vintage 1920s",
+ "events": [
+  {
+   "t": 1.6,
+   "lane": "music",
+   "text": "the other instruments stop"
+  },
+  {
+   "t": 6.95,
+   "lane": "music",
+   "text": "the other instruments come back"
+  },
+  {
+   "t": 9.91,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 9.96,
+   "lane": "lyric",
+   "zh": "孤岛的春天 来得匆匆",
+   "en": "Spring on the solitary island comes in a hurry"
+  },
+  {
+   "t": 13.45,
+   "lane": "music",
+   "text": "drums and bass enter"
+  },
+  {
+   "t": 17.23,
+   "lane": "lyric",
+   "zh": "窗外的炮火 照红天空",
+   "en": "gunfire outside the window turns the sky red"
+  },
+  {
+   "t": 22.62,
+   "lane": "lyric",
+   "zh": "租界里的人 照样跳舞",
+   "en": "People in the Concessions go on dancing",
+   "heard": "酒街里的人照样跳舞"
+  },
+  {
+   "t": 23.35,
+   "lane": "vocal",
+   "text": "D5, her highest note of the song"
+  },
+  {
+   "t": 28.66,
+   "lane": "lyric",
+   "zh": "谁也不说 心里的痛",
+   "en": "and nobody mentions how much it hurts"
+  },
+  {
+   "t": 33.65,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 34.59,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 34.64,
+   "lane": "lyric",
+   "zh": "春风吹过 灯火的城",
+   "en": "Spring wind blows through the city of lights"
+  },
+  {
+   "t": 36.35,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 40.49,
+   "lane": "lyric",
+   "zh": "军靴走过 无人的村",
+   "en": "army boots walk through an empty village",
+   "heard": "单车走过无人的村"
+  },
+  {
+   "t": 46.23,
+   "lane": "lyric",
+   "zh": "我把眼泪 藏进歌声",
+   "en": "I hide my tears in the singing"
+  },
+  {
+   "t": 50.11,
+   "lane": "lyric",
+   "zh": "唱给远方 不归的魂",
+   "en": "and sing to the far-off souls who won't come home"
+  },
+  {
+   "t": 56.8,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 56.91,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 56.96,
+   "lane": "lyric",
+   "zh": "英雄的名字 写在报上",
+   "en": "The heroes' names are in the papers"
+  },
+  {
+   "t": 59.2,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 62.54,
+   "lane": "lyric",
+   "zh": "穷人的孩子 睡在街旁",
+   "en": "poor kids sleep by the side of the road"
+  },
+  {
+   "t": 68.13,
+   "lane": "lyric",
+   "zh": "我穿着白裙 站在台上",
+   "en": "I stand on stage in a white dress"
+  },
+  {
+   "t": 73.64,
+   "lane": "lyric",
+   "zh": "笑得比谁 都要漂亮",
+   "en": "and my smile is prettier than anyone's"
+  },
+  {
+   "t": 80.3,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 80.35,
+   "lane": "lyric",
+   "zh": "春风吹过 灯火的城",
+   "en": "Spring wind blows through the city of lights"
+  },
+  {
+   "t": 86.19,
+   "lane": "lyric",
+   "zh": "军靴走过 无人的村",
+   "en": "army boots walk through an empty village",
+   "heard": "军车走过无人的村"
+  },
+  {
+   "t": 91.95,
+   "lane": "lyric",
+   "zh": "我把眼泪 藏进歌声",
+   "en": "I hide my tears in the singing"
+  },
+  {
+   "t": 95.8,
+   "lane": "lyric",
+   "zh": "唱给远方 不归的魂",
+   "en": "and sing to the far-off souls who won't come home"
+  },
+  {
+   "t": 103.42,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 103.47,
+   "lane": "lyric",
+   "zh": "Hold me till the music stops",
+   "en": "Hold me till the music stops",
+   "approx": true
+  },
+  {
+   "t": 105.98,
+   "lane": "vocal",
+   "text": "holds C4 for 1.8 s"
+  },
+  {
+   "t": 105.98,
+   "lane": "lyric",
+   "zh": "一轮明月 照着江水",
+   "en": "a full moon on the river",
+   "approx": true
+  },
+  {
+   "t": 114.73,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 114.78,
+   "lane": "lyric",
+   "zh": "孤岛的春天",
+   "en": "Spring on the solitary island"
+  },
+  {
+   "t": 116.76,
+   "lane": "vocal",
+   "text": "holds C4 for 2.5 s"
+  },
+  {
+   "t": 120.61,
+   "lane": "lyric",
+   "zh": "不会太久",
+   "en": "won't last long",
+   "approx": true
+  },
+  {
+   "t": 122.09,
+   "lane": "vocal",
+   "text": "holds G3 for 2.8 s"
+  },
+  {
+   "t": 132.47,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

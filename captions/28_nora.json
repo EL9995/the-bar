@@ -1,0 +1,311 @@
+{
+ "song": "28_nora",
+ "title": "Nora (娜拉)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 147.44,
+ "key": "A# major",
+ "key_match": 0.753,
+ "key_runner_up": "G minor",
+ "tempo_bpm": 67.0,
+ "tempo_by_stretch": [
+  66.94,
+  67.03,
+  67.01
+ ],
+ "vocal_range": "G3 to G5",
+ "withheld_notes_needing_ear": [
+  66.49,
+  124.18,
+  124.32,
+  124.94,
+  125.31,
+  127.73,
+  127.94,
+  128.59,
+  129.0,
+  131.32,
+  131.45,
+  132.05,
+  132.57,
+  135.13,
+  135.36,
+  136.0,
+  136.68
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, slow tempo, piano, upright bass, brushed drums, muted trumpet, noir, melancholic, vintage 1920s",
+ "events": [
+  {
+   "t": 15.58,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 15.63,
+   "lane": "lyric",
+   "zh": "这一年 满城都在演娜拉"
+  },
+  {
+   "t": 15.95,
+   "lane": "music",
+   "text": "the other instruments stop"
+  },
+  {
+   "t": 18.2,
+   "lane": "music",
+   "text": "bass enters"
+  },
+  {
+   "t": 18.25,
+   "lane": "music",
+   "text": "the other instruments come back"
+  },
+  {
+   "t": 19.1,
+   "lane": "music",
+   "text": "drums enter"
+  },
+  {
+   "t": 22.98,
+   "lane": "lyric",
+   "zh": "女学生 排队买票看她",
+   "heard": "啊学生排队买票看它"
+  },
+  {
+   "t": 23.2,
+   "lane": "music",
+   "text": "the other instruments stop"
+  },
+  {
+   "t": 26.6,
+   "lane": "music",
+   "text": "the other instruments come back"
+  },
+  {
+   "t": 29.98,
+   "lane": "lyric",
+   "zh": "她推开门 走进风雪",
+   "heard": "他推开门走进风雪"
+  },
+  {
+   "t": 32.95,
+   "lane": "lyric",
+   "zh": "台下的人 鼓掌又回家"
+  },
+  {
+   "t": 37.2,
+   "lane": "music",
+   "text": "drums stop"
+  },
+  {
+   "t": 38.61,
+   "lane": "music",
+   "text": "[chorus] 3 dB louder than the last section"
+  },
+  {
+   "t": 38.66,
+   "lane": "lyric",
+   "zh": "娜拉走后 又怎样",
+   "heard": "来了走后又怎样"
+  },
+  {
+   "t": 39.7,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 41.45,
+   "lane": "lyric",
+   "zh": "有人说 她会死在路上",
+   "heard": "有人说他会死在路上"
+  },
+  {
+   "t": 44.88,
+   "lane": "lyric",
+   "zh": "有人说 她会回头敲门",
+   "heard": "有人说他会回头敲门"
+  },
+  {
+   "t": 47.86,
+   "lane": "lyric",
+   "zh": "我偏要 走给他们看"
+  },
+  {
+   "t": 53.69,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 53.74,
+   "lane": "lyric",
+   "zh": "我收起名字 写下这两字",
+   "heard": "我手写名字写下这两字"
+  },
+  {
+   "t": 54.3,
+   "lane": "music",
+   "text": "the whole band stops"
+  },
+  {
+   "t": 56.57,
+   "lane": "lyric",
+   "zh": "一张船票 压在枕头底"
+  },
+  {
+   "t": 57.65,
+   "lane": "music",
+   "text": "the whole band comes back"
+  },
+  {
+   "t": 57.95,
+   "lane": "music",
+   "text": "drums and bass stop"
+  },
+  {
+   "t": 60.57,
+   "lane": "lyric",
+   "zh": "码头的风 吹得人疼",
+   "heard": "满头的风吹得人疼"
+  },
+  {
+   "t": 61.2,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 62.9,
+   "lane": "lyric",
+   "zh": "汽笛一响 我就不是谁的",
+   "heard": "击地一响我就不是谁的"
+  },
+  {
+   "t": 66.84,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 66.89,
+   "lane": "lyric",
+   "zh": "娜拉走后 又怎样"
+  },
+  {
+   "t": 70.15,
+   "lane": "lyric",
+   "zh": "有人说 她会死在路上",
+   "heard": "有人说他会死在路上"
+  },
+  {
+   "t": 73.53,
+   "lane": "lyric",
+   "zh": "有人说 她会回头敲门",
+   "heard": "有人说他会回头叫门"
+  },
+  {
+   "t": 76.63,
+   "lane": "lyric",
+   "zh": "我偏要 走给他们看"
+  },
+  {
+   "t": 81.85,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 81.9,
+   "lane": "lyric",
+   "zh": "权贵送行 花篮排到街尾",
+   "heard": "劝慰送鲜花单排到结尾"
+  },
+  {
+   "t": 84.79,
+   "lane": "lyric",
+   "zh": "有人恨我 有人怨我"
+  },
+  {
+   "t": 86.85,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 88.92,
+   "lane": "lyric",
+   "zh": "我都不理 挺直了背",
+   "heard": "我都不理停止了背"
+  },
+  {
+   "t": 89.9,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 92.03,
+   "lane": "lyric",
+   "zh": "高跟鞋响 一步不悔",
+   "heard": "高跟鞋像一步不色"
+  },
+  {
+   "t": 94.05,
+   "lane": "music",
+   "text": "drums stop"
+  },
+  {
+   "t": 95.0,
+   "lane": "music",
+   "text": "the other instruments stop"
+  },
+  {
+   "t": 97.05,
+   "lane": "music",
+   "text": "drums and the other instruments come back"
+  },
+  {
+   "t": 99.7,
+   "lane": "music",
+   "text": "[bridge]"
+  },
+  {
+   "t": 99.75,
+   "lane": "lyric",
+   "zh": "Watch me walk out of this town",
+   "approx": true
+  },
+  {
+   "t": 106.72,
+   "lane": "lyric",
+   "zh": "门外的雪 是软的",
+   "heard": "恋爱的雪是蓝的",
+   "approx": true
+  },
+  {
+   "t": 107.55,
+   "lane": "vocal",
+   "text": "holds A#4 for 1.9 s"
+  },
+  {
+   "t": 110.86,
+   "lane": "music",
+   "text": "[outro]"
+  },
+  {
+   "t": 110.91,
+   "lane": "lyric",
+   "zh": "娜拉走后",
+   "approx": true
+  },
+  {
+   "t": 111.82,
+   "lane": "vocal",
+   "text": "G5, her highest note of the song"
+  },
+  {
+   "t": 120.77,
+   "lane": "lyric",
+   "zh": "轮到我了",
+   "approx": true
+  },
+  {
+   "t": 147.39,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}
