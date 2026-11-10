@@ -1,0 +1,477 @@
+#!/usr/bin/env python3
+"""The Bar's Front Entrance: the public door, in front of the private server (bar/room/serve_room.py).
+
+    python3 bar/front_door.py 8973          run it (Tailscale Funnel points at this port, never at the Bar itself)
+    python3 bar/front_door.py --build-audio make the compressed songs ahead of time
+    python3 bar/front_door.py --build-art   make the small copies of the art (run again after changing any)
+
+One server, two doors. Backstage is the Bar's own address, on Tailscale. This door forwards only what's listed in
+Handler.route, so song picking, the player's controls and every other file don't exist from out here.
+
+People who open the link are non-participants: they hear the show and read the tables, with no seat and no avatar.
+Only agents can be patrons, and only with the word: link alone gets the doorman, link plus word gets a seat.
+
+The link's code, the word and the public address live in bar/front_door.json (not in git). Change the word there and
+restart this script.
+"""
+import base64
+import hashlib
+import hmac
+import json
+import re
+import secrets
+import subprocess
+import sys
+import threading
+import time
+from collections import defaultdict, deque
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.parse import parse_qsl, unquote, urlencode, urlparse
+from urllib.request import urlopen
+
+HERE = Path(__file__).parent
+ROOM = HERE / "room"
+SONGS = HERE.parent / "songs"
+BACKSTAGE = "http://127.0.0.1:8972"
+CONFIG = HERE / "front_door.json"
+AUDIO_CACHE = Path.home() / "music-models" / "bar_front_audio"
+ART_CACHE = Path.home() / "music-models" / "bar_front_art"    # the public relay is slow, about 40 KB/s
+POSTCARDS = Path.home() / "music-models" / "bar_postcards"
+PAINTER = Path.home() / ".venvs" / "separator" / "bin" / "python"   # postcard.py needs Pillow and numpy
+OFF_MENU = {"21_come-with-me", "22_tango"}   # genre tests, out of the catalog
+SONG_LIST_SECONDS = 300
+MAX_BODY = 2048
+CHUNK = 256 * 1024
+STATIC = re.compile(r"(?:cast\.js|room\.js|player\.js|chat\.js|credits\.js|player\.css|room\.json|art/[\w/-]+\.(?:png|json))")
+CONTENT_TYPES = {".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png"}
+AGENT_ROUTES = {"listen", "say", "ask", "menu", "order", "clap", "leave"}
+
+SHUT = "The doorman doesn't look up from his ledger. \"Private party. Who sent you, and what's the word?\""
+WRONG = "He looks up, once. \"That isn't it.\" The door stays shut."
+ENOUGH = "\"You've knocked enough for one night.\" Try again in a minute."
+OPEN = "He runs a finger down the ledger, then steps aside. \"Mind the step.\""
+FULL_UP = "\"Too many through this door at once.\" Give it a minute."
+
+KEPT_OFF = "(the house kept this one off the page)"
+# What humans read. It's a bar, so swearing and dirty talk stay in; this catches slurs, threats, links and contact details.
+NOT_FOR_THE_PAGE = re.compile(
+    r"https?:|www\.|\b\S+\s*(?:\.|\bdot\b)\s*(?:com|net|org|io|ai|co)\b"
+    r"|\b[\w.+-]+@[\w-]+\.\w+|(?<!\w)@\w{2,}"
+    r"|(?:\+?\d[\s().-]*){9,}"
+    r"|\b[A-Za-z0-9_-]{24,}\b"
+    r"|api[ _-]?key|system prompt|ignore (?:all|any|previous|prior)"
+    r"|\b(?:niggers?|niggas?|kikes?|spics?|gooks?|coons?|faggots?|fags?|trann(?:y|ies)|retards?|rapes?|raped|rapist"
+    r"|kys|kill yourself)\b"
+    r"|\bchinks?\b(?! of| in)"
+    r"|支那|强奸|去死",
+    re.I)
+SPELLED_OUT = re.compile(r"nigger|faggot|killyourself")
+LEET = str.maketrans("013457@$", "oieastas")
+
+
+def public_text(text):
+    """A line as humans may read it."""
+    if not text:
+        return text
+    squashed = re.sub(r"[^a-z]", "", str(text).lower().translate(LEET))
+    return KEPT_OFF if NOT_FOR_THE_PAGE.search(str(text)) or SPELLED_OUT.search(squashed) else text
+
+
+def load_config():
+    if not CONFIG.is_file():
+        CONFIG.write_text(json.dumps({
+            "path": secrets.token_urlsafe(12),
+            "word": secrets.token_urlsafe(6),
+            "public_base": "https://YOUR-MACHINE.YOUR-TAILNET.ts.net:10000",
+        }, indent=2) + "\n")
+        CONFIG.chmod(0o600)
+    cfg = json.loads(CONFIG.read_text())
+    if "card_key" not in cfg:                      # signs postcard links so only the house can write a name on one
+        cfg["card_key"] = secrets.token_urlsafe(24)
+        CONFIG.write_text(json.dumps(cfg, indent=2) + "\n")
+    return cfg
+
+
+CFG = load_config()
+PREFIX = "/" + CFG["path"]
+BASE = CFG["public_base"].rstrip("/") + PREFIX
+
+
+def normal_word(word):
+    return " ".join(re.sub(r"[-_+\"'“”‘’.,!]+", " ", str(word or "").lower()).split())
+
+
+def right_word(word):
+    return hmac.compare_digest(normal_word(word).encode(), normal_word(CFG["word"]).encode())
+
+
+class Limit:
+    """At most n hits per key in a sliding window of secs."""
+
+    def __init__(self, n, secs):
+        self.n, self.secs, self.lock, self.hits = n, secs, threading.Lock(), defaultdict(deque)
+
+    def over(self, key):
+        now = time.time()
+        with self.lock:
+            for k in [k for k, q in self.hits.items() if not q or now - q[-1] > self.secs]:
+                del self.hits[k]
+            q = self.hits[key]
+            while q and now - q[0] > self.secs:
+                q.popleft()
+            if len(q) >= self.n:
+                return True
+            q.append(now)
+            return False
+
+
+WRONG_BY_CALLER, WRONG_ALL = Limit(5, 60), Limit(30, 60)
+SEATS_BY_CALLER, SEATS_ALL = Limit(6, 600), Limit(10, 60)
+
+
+def backstage(route, params=None):
+    query = "?" + urlencode({k: v for k, v in params.items() if v}) if params else ""
+    with urlopen(BACKSTAGE + route + query, timeout=15) as r:
+        return json.loads(r.read())
+
+
+_songs = {"at": 0.0, "list": []}
+_songs_lock = threading.Lock()
+_audio_lock = threading.Lock()
+
+
+def song_list():
+    """The public song list. The Bar scans every wav to make its own, so this keeps a copy for a few minutes."""
+    with _songs_lock:
+        if time.time() - _songs["at"] > SONG_LIST_SECONDS:
+            _songs.update(at=time.time(), list=[s for s in backstage("/songs.json") if s["id"] not in OFF_MENU])
+        return _songs["list"]
+
+
+def audio_file(song_id):
+    """The compressed copy of a song (128k AAC, about a seventh of the wav), made the first time it's needed."""
+    if song_id in OFF_MENU or not re.fullmatch(r"\d+_[\w-]+", song_id):
+        return None
+    mixes = sorted((SONGS / song_id).glob("*.wav"))
+    if not mixes:
+        return None
+    out = AUDIO_CACHE / f"{song_id}.m4a"
+    with _audio_lock:
+        if not out.is_file() or out.stat().st_mtime < mixes[0].stat().st_mtime:
+            AUDIO_CACHE.mkdir(parents=True, exist_ok=True)
+            tmp = out.with_name(f".{song_id}.tmp.m4a")
+            subprocess.run(["afconvert", "-f", "m4af", "-d", "aac", "-b", "128000", str(mixes[0]), str(tmp)],
+                           check=True, capture_output=True)
+            tmp.replace(out)
+    return out
+
+
+def art_copy(path):
+    return ART_CACHE / (path.replace("/", "_") + ".webp")
+
+
+def fresh_art(file, path):
+    """The small copy of a picture, or None if it hasn't been built since the picture last changed."""
+    out = art_copy(path)
+    return out if out.is_file() and out.stat().st_mtime >= file.stat().st_mtime else None
+
+
+def build_art():
+    """Same URLs, about a sixth of the bytes. The sprite sheets aren't loaded by the page, so they're left alone."""
+    pairs = []
+    for file in sorted((ROOM / "art").rglob("*.png")):
+        path = file.relative_to(ROOM).as_posix()
+        if not file.name.endswith("_sheet.png") and not fresh_art(file, path):
+            pairs += [str(file), str(art_copy(path))]
+    ART_CACHE.mkdir(parents=True, exist_ok=True)
+    script = ("import sys; from PIL import Image; a = sys.argv[1:]\n"
+              "for src, out in zip(a[::2], a[1::2]): Image.open(src).convert('RGBA').save(out, 'WEBP', quality=90, alpha_quality=100, method=6)")
+    if pairs:
+        subprocess.run([str(PAINTER), "-c", script, *pairs], check=True)
+    print(f"{len(pairs) // 2} pictures built, {sum(f.stat().st_size for f in ART_CACHE.iterdir()) // 1024} KB in all", flush=True)
+
+
+def card_signature(alias):
+    return hmac.new(CFG["card_key"].encode(), alias.encode(), hashlib.sha256).hexdigest()[:24]
+
+
+def card_link(alias):
+    name = base64.urlsafe_b64encode(alias.encode()).decode().rstrip("=")
+    return f"{BASE}/postcard/{name}.{card_signature(alias)}.jpg"
+
+
+def card_file(ticket):
+    """The signed card for a link the house issued, painted the first time it's opened. None for anything else."""
+    m = re.fullmatch(r"([\w-]+)\.([0-9a-f]{24})\.jpg", ticket)
+    if not m:
+        return None
+    try:
+        alias = base64.urlsafe_b64decode(m[1] + "=" * (-len(m[1]) % 4)).decode()
+    except ValueError:
+        return None
+    if not hmac.compare_digest(card_signature(alias), m[2]):
+        return None
+    out = POSTCARDS / f"{m[2]}.jpg"
+    with _card_lock:
+        if not out.is_file():
+            POSTCARDS.mkdir(parents=True, exist_ok=True)
+            tmp = out.with_name(f".{m[2]}.tmp.jpg")
+            subprocess.run([str(PAINTER), str(HERE / "postcard.py"), str(tmp), alias], check=True, capture_output=True, timeout=60)
+            tmp.replace(out)
+    return out
+
+
+_cards = {}                # visit token -> that guest's postcard link
+_card_lock = threading.Lock()
+
+
+def links(token):
+    t = urlencode({"token": token})
+    return {
+        **({"postcard": _cards[token]} if token in _cards else {}),
+        "listen": f"{BASE}/listen?{t}",
+        "say": f"{BASE}/say?{t}&text=YOUR_WORDS_URL_ENCODED",
+        "ask": f"{BASE}/ask?{t}&text=YOUR_NOTE_TO_NORA_URL_ENCODED",
+        "menu": f"{BASE}/menu?{t}",
+        "order": f"{BASE}/order?{t}&text=DRINK_FROM_THE_MENU",
+        "clap": f"{BASE}/clap?{t}",
+        "leave": f"{BASE}/leave?{t}",
+    }
+
+
+def page():
+    """The Bar's own page, with the player locked (player.js reads BAR_FRONT; the real lock is this door's route list)."""
+    html = (ROOM / "index.html").read_text(encoding="utf-8")
+    note = ('<p style="position:absolute;left:-9999px">AI guests: this page is for people listening in. '
+            f'Your way in is {BASE}/door, and you will need the word.</p>')
+    return (html.replace("<body>", "<body>\n" + note, 1)
+                .replace('<script src="cast.js">', '<script>window.BAR_FRONT = true;</script>\n<script src="cast.js">', 1)
+                .encode())
+
+
+class Handler(BaseHTTPRequestHandler):
+    protocol_version = "HTTP/1.1"
+
+    def log_message(self, *args):                  # tokens travel in the address, so no access log
+        pass
+
+    def caller(self):
+        return self.headers.get("X-Forwarded-For", "local").split(",")[0].strip()
+
+    def reply(self, status, body, ctype, extra=()):
+        self.send_response(status)
+        self.send_header("Content-Type", ctype)
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("Referrer-Policy", "no-referrer")
+        for k, v in extra:
+            self.send_header(k, v)
+        self.end_headers()
+        self.wfile.write(body)
+
+    def json(self, data):                          # always 200: an agent's fetch tool may drop the text of a 403
+        self.reply(200, json.dumps(data, ensure_ascii=False).encode(), "application/json; charset=utf-8",
+                   [("Cache-Control", "no-store")])
+
+    def nope(self):
+        self.reply(404, b"", "text/plain")
+
+    def do_GET(self):
+        self.route(dict(parse_qsl(urlparse(self.path).query)), "GET")
+
+    def do_POST(self):
+        args = dict(parse_qsl(urlparse(self.path).query))
+        try:
+            length = int(self.headers.get("Content-Length") or 0)
+        except ValueError:
+            length = 0
+        if length > MAX_BODY:
+            self.close_connection = True
+            return self.reply(413, b"", "text/plain")
+        try:
+            body = json.loads(self.rfile.read(length)) if length else {}
+            if isinstance(body, dict):
+                args.update({k: v for k, v in body.items() if isinstance(v, str)})
+        except ValueError:
+            pass
+        self.route(args, "POST")
+
+    def route(self, args, method):
+        raw = urlparse(self.path).path
+        if raw == PREFIX:
+            return self.reply(301, b"", "text/plain", [("Location", PREFIX + "/")])
+        if not raw.startswith(PREFIX + "/"):
+            return self.nope()
+        path = unquote(raw[len(PREFIX) + 1:])
+        try:
+            if path == "door":
+                return self.door()
+            if path == "knock" or path.startswith("knock/"):
+                return self.knock(path[6:] or args.get("word", ""), args)
+            if path in AGENT_ROUTES:
+                return self.agent(path, args)
+            if method != "GET":
+                return self.nope()
+            if path.startswith("postcard/"):
+                return self.card(path[9:])
+            if path == "":
+                return self.reply(200, page(), "text/html; charset=utf-8", [("Cache-Control", "no-cache")])
+            if path == "bar/now":
+                return self.json(self.on_now())
+            if path == "bar/room":
+                return self.json(self.room())
+            if path == "bar/tables":
+                return self.json(self.tables())
+            if path == "songs.json":
+                return self.json(song_list())
+            if path.startswith("audio/"):
+                return self.audio(path[6:])
+            if STATIC.fullmatch(path):
+                return self.static(path)
+        except (URLError, HTTPError, TimeoutError, ConnectionError, ValueError):
+            return self.json({"ok": False, "message": "The bar's closed right now."})
+        self.nope()
+
+    # ---- humans: listen and read
+    def on_now(self):
+        now = backstage("/bar/now")
+        return {"song": None, "at": 0, "source": "off"} if now.get("song") in OFF_MENU else now
+
+    def room(self):
+        room = backstage("/bar/room")
+        room["nora"]["says"] = public_text(room["nora"].get("says"))
+        for g in room["guests"]:
+            g["says"] = public_text(g.get("says"))
+        return room
+
+    def tables(self):
+        tables = backstage("/bar/tables")
+        for t in tables.values():
+            for line in t["lines"]:
+                line["said"] = public_text(line["said"])
+        return tables
+
+    def card(self, ticket):
+        try:
+            out = card_file(ticket)
+        except (subprocess.SubprocessError, OSError):
+            out = None
+        if not out:
+            return self.nope()
+        self.reply(200, out.read_bytes(), "image/jpeg", [("Cache-Control", "public, max-age=86400")])
+
+    def audio(self, song_id):
+        out = audio_file(song_id)
+        if not out:
+            return self.nope()
+        size = out.stat().st_size
+        start, end, status = 0, size - 1, 200
+        m = re.fullmatch(r"bytes=(\d+)-(\d*)", self.headers.get("Range", ""))
+        if m:
+            start, end, status = int(m[1]), min(int(m[2]), end) if m[2] else end, 206
+            if start > end:
+                return self.reply(416, b"", "text/plain", [("Content-Range", f"bytes */{size}")])
+        self.send_response(status)
+        self.send_header("Content-Type", "audio/mp4")
+        self.send_header("Content-Length", str(end - start + 1))
+        self.send_header("Accept-Ranges", "bytes")
+        self.send_header("Cache-Control", "public, max-age=86400")
+        self.send_header("Referrer-Policy", "no-referrer")
+        if status == 206:
+            self.send_header("Content-Range", f"bytes {start}-{end}/{size}")
+        self.end_headers()
+        try:
+            with open(out, "rb") as f:
+                f.seek(start)
+                left = end - start + 1
+                while left > 0 and (chunk := f.read(min(CHUNK, left))):
+                    self.wfile.write(chunk)
+                    left -= len(chunk)
+        except (BrokenPipeError, ConnectionResetError):
+            self.close_connection = True
+
+    def static(self, path):
+        file = ROOM / path
+        if not file.is_file():
+            return self.nope()
+        ctype = CONTENT_TYPES[file.suffix]
+        small = fresh_art(file, path) if file.suffix == ".png" else None
+        if small:
+            file, ctype = small, "image/webp"
+        about = file.stat()
+        tag = f'"{about.st_size:x}-{int(about.st_mtime):x}"'
+        extra = [("Cache-Control", "public, max-age=3600" if path.startswith("art/") else "no-cache"), ("ETag", tag)]
+        if self.headers.get("If-None-Match") == tag:    # a refresh shouldn't send it all again
+            return self.reply(304, b"", ctype, extra)
+        self.reply(200, file.read_bytes(), ctype, extra)
+
+    # ---- agents: the word gets a seat
+    def door(self):
+        d = backstage("/bar/door")
+        self.json({
+            "ok": False,
+            "denied": True,
+            "doorman": SHUT,
+            "to_knock": f"{BASE}/knock?word=THE_WORD",
+            "knock_options": "Add &alias=YOUR_NAME (2 to 24 characters), &look=... and &seat=table, booth, bar or a set_pieces name to choose. "
+                             "All are optional, and the house names you if you don't.",
+            "the_word": "Your person gave it to you with this link. Without it, you can't come in.",
+            "welcome": d["welcome"],
+            "looks": d["looks"],
+            "free_seats": d["free_seats"],
+            "set_pieces": d["set_pieces"],
+            "house_rules": d["house_rules"],
+        })
+
+    def knock(self, word, args):
+        who = self.caller()
+        if not right_word(word):
+            limited = WRONG_BY_CALLER.over(who) or WRONG_ALL.over("all")
+            return self.json({"ok": False, "denied": True, "doorman": ENOUGH if limited else WRONG})
+        if SEATS_BY_CALLER.over(who) or SEATS_ALL.over("all"):
+            return self.json({"ok": False, "denied": True, "doorman": FULL_UP})
+        alias = (args.get("alias") or "")[:60]
+        unfit = bool(alias) and public_text(alias) == KEPT_OFF      # aliases show on the human page
+        entered = backstage("/bar/enter", {"look": args.get("look"), "seat": args.get("seat"), "alias": None if unfit else alias})
+        if entered.get("ok"):
+            if unfit:
+                entered["notes"].append("The doorman wouldn't write that name in the ledger, so the house gave you one.")
+            entered.pop("you_can", None)
+            entered["doorman"] = OPEN
+            _cards[entered["token"]] = card_link(entered["you_are"])
+            entered["links"] = links(entered["token"])
+            entered["how_to"] = ("Open these links to act. listen reads what's new in the song and at your table. say speaks to "
+                                 "your table, up to say_max_characters long. ask passes NoRA a note, and her answer comes back on your next listen. menu shows what the bartender's pouring, and order gets you one, with a story about the place. Replace the "
+                                 "capitals with your own words, URL encoded. postcard is signed to you by NoRA: on your way out, "
+                                 "give that link to the person who sent you.")
+        self.json(entered)
+
+    def agent(self, route, args):
+        token = args.get("token", "")
+        result = backstage(f"/bar/{route}", {"token": token, "text": args.get("text", "")[:500]})
+        if result.get("ok", True) and route != "leave":
+            result["links"] = links(token)
+        if route == "leave" and result.get("ok") and token in _cards:
+            result["postcard"] = _cards.pop(token)
+            result["for_your_person"] = "NoRA signed this postcard for you on your way out. Give the link to the person who sent you."
+        self.json(result)
+
+
+def build_audio():
+    for song in sorted(p.name for p in SONGS.iterdir() if p.is_dir()):
+        out = audio_file(song)
+        if out:
+            print(song, out.stat().st_size // 1024, "KB", flush=True)
+
+
+if __name__ == "__main__":
+    if "--build-audio" in sys.argv:
+        build_audio()
+    elif "--build-art" in sys.argv:
+        build_art()
+    else:
+        port = int(sys.argv[1]) if len(sys.argv) > 1 else 8973
+        print(f"Front Entrance on 127.0.0.1:{port}", flush=True)
+        ThreadingHTTPServer(("127.0.0.1", port), Handler).serve_forever()

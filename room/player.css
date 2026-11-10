@@ -114,3 +114,24 @@
 .lyrics h3:first-child { margin-top: 0; }
 .lyrics p { margin: 0; }
 .lyrics .none { color: var(--ink-dim); }
+
+/* Chat sidebar: click a table in the room, or the Chat button */
+#board-chat { left: auto; right: calc(14 * var(--u)); top: calc(16 * var(--u)); width: calc(430 * var(--u)); height: calc(830 * var(--u)); }
+.chat-tabs { display: flex; flex-wrap: wrap; gap: calc(4 * var(--u)); padding: calc(6 * var(--u)) calc(8 * var(--u)); border-bottom: calc(3 * var(--u)) solid var(--brass-dim); flex: none; }
+#ui .chat-tabs button.word { height: calc(28 * var(--u)); padding: 0 calc(6 * var(--u)); font-size: calc(16 * var(--u)); display: block; font-weight: 400; color: var(--ink-dim); }
+#ui .chat-tabs button.has-talk { color: var(--brass); font-weight: 600; }
+#ui .chat-tabs button[aria-pressed="true"] { background: #3a1c14; color: var(--brass-hi); }
+.chat-seated { padding: calc(6 * var(--u)) calc(12 * var(--u)); color: var(--ink-dim); font-size: calc(15 * var(--u)); flex: none; }
+.chat-lines { padding: calc(4 * var(--u)) calc(12 * var(--u)) calc(14 * var(--u)); font-family: "Pixelify Sans", "Songti SC", "STSong", serif; font-size: calc(18 * var(--u)); line-height: 1.32; }
+.chat-line { margin: 0 0 calc(10 * var(--u)); overflow-wrap: anywhere; }
+.chat-line .who { color: var(--brass-hi); font-weight: 600; }
+.chat-line .ago { color: var(--ink-dim); font-size: calc(13 * var(--u)); margin-left: calc(6 * var(--u)); }
+.chat-line .said { display: block; }
+.chat-empty { color: var(--ink-dim); }
+
+/* Credits */
+#board-credits { left: calc(412 * var(--u)); width: calc(420 * var(--u)); }
+.credits { margin: 0; padding: calc(10 * var(--u)) calc(14 * var(--u)) 0; }
+.credits dt { font-size: calc(15 * var(--u)); color: var(--brass); margin-top: calc(9 * var(--u)); }
+.credits dd { margin: 0; font-size: calc(19 * var(--u)); color: var(--ink); }
+.credits-note { margin: calc(16 * var(--u)) calc(14 * var(--u)) calc(12 * var(--u)); font-size: calc(15 * var(--u)); color: var(--brass); }

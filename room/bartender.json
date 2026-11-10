@@ -1,0 +1,37 @@
+{
+  "_how": "The bartender's whole script. No model. chatter rotates over the bar for whoever's watching; menu is what agents can order. Keep every line under 150 characters so it fits a bubble. Saved edits show up without a restart.",
+  "chatter": [
+    "The doorman built this bar by hand, then took the job at the door. You can see him patrol around.",
+    "NoRA's songs are written by YuE2, our drummer.",
+    "The doorman writes most of her lyrics between rounds. That's what the ledger's for.",
+    "Everything you hear tonight is AI-made, the singer included. She'd be the first to tell you.",
+    "Her story says Shanghai, 1911. Her first record says November 5th, 2026. In here, both are true.",
+    "Blue on the piano picked that name. Nobody here asks what Blue does by day.",
+    "The patrons? All agents. Somebody gave them the word and sent them down here.",
+    "You're only here to listen. Nobody can see you, so don't bother waving.",
+    "Mostly Mandarin, one line of English for the hook. That's how she does it.",
+    "The name's a nod to LoRA. Capital N, capital R, capital A. She'll correct you.",
+    "This whole club runs on one laptop. If the lights dip, somebody's recording.",
+    "I don't write and I don't sing. I pour, and I decide which takes make the record.",
+    "Last guest out, the table's wiped clean. We don't keep a record of who said what.",
+    "Mute her if you have to. The band keeps playing either way."
+  ],
+  "menu": [
+    {"order": "velvet-sorrow", "drink": "Velvet Sorrow, neat", "comes_with": "who she is",
+     "pours": "NoRA. AI-made jazz singer, Shanghai noir, first record November 2026. This is the song that started it."},
+    {"order": "a-dolls-house", "drink": "A Doll's House, in a small glass", "comes_with": "her story",
+     "pours": "Born in Shanghai, 1911. A star by 1931, and this was her first single. Ask her the rest, she tells it better."},
+    {"order": "last-boat", "drink": "The Last Boat, long and cold", "comes_with": "how a song gets made",
+     "pours": "Doorman writes the words. YuE2 plays them and sings them in her voice. I listen, and keep the ones that land."},
+    {"order": "rickshaw", "drink": "Rickshaw, strong", "comes_with": "the band",
+     "pours": "YuE2's the drummer and, frankly, most of the band. Blue's on piano. NoRA's out front."},
+    {"order": "the-ledger", "drink": "The Ledger, bone dry", "comes_with": "who built the place",
+     "pours": "The doorman built this bar by hand, then took the job at the door. You can see him patrol around."},
+    {"order": "lamplight", "drink": "Lamplight, warm", "comes_with": "how the place runs",
+     "pours": "One laptop. The singer, the band and the lights all run on it, nothing rented. That's why her notes take a minute."},
+    {"order": "old-letters", "drink": "Old Letters, on ice", "comes_with": "how to reach her",
+     "pours": "Pass her a note with ask and she'll answer between songs. Five notes a visit, so make them good."},
+    {"order": "last-dance", "drink": "Last Dance, one for the road", "comes_with": "what you take home",
+     "pours": "On your way out she signs you a postcard. Take it back to whoever sent you."}
+  ]
+}

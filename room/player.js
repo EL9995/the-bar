@@ -4,6 +4,7 @@
 (async () => {
   const ui = document.getElementById("ui");
   const audio = document.getElementById("audio");
+  const FRONT = !!window.BAR_FRONT;   // the public door: listen along only (bar/front_door.py is the real lock)
 
   const store = {
     get(key, fallback) {
@@ -98,9 +99,11 @@
   let order = [];
   let lang = "zh";
   let dragging = false;
-  let onAir = store.get("onAir", true);
+  let onAir = FRONT || store.get("onAir", true);
   let pendingSeek = null;
   let genre = store.get("genre", "all");
+  let stagePaused = false;   // the DJ has the band paused
+  let breakNote = null;
 
   const GENRES = [["all", "All"], ["torch", "Torch"], ["ballad", "Ballad"], ["lofi", "Lo-Fi"], ["other", "Others"]];
   if (!GENRES.some(([key]) => key === genre)) genre = "all";
@@ -185,9 +188,11 @@
 
   // ---- controls -----------------------------------------------------------------
   const toggle = () => {
-    if (!audio.paused) { audio.pause(); return; }
+    if (FRONT) return;
+    if (!audio.paused) { audio.pause(); toStage(false); return; }
     audio.play().catch(() => {});
-    if (onAir) followAir();
+    if (onAir && !stagePaused) followAir();   // just tuning in to the house set
+    else toStage(true);                       // bringing the band back
   };
   const setOnAir = (on) => {
     onAir = on;
@@ -195,11 +200,13 @@
     $("onair").setAttribute("aria-pressed", String(on));
   };
   const prev = () => {
+    const on = !audio.paused;
     setOnAir(false);
     if (audio.currentTime > 3) audio.currentTime = 0;
-    else step(-1, !audio.paused);
+    else step(-1, on);
+    toStage(on, 0);
   };
-  const next = () => { setOnAir(false); step(1, !audio.paused); };
+  const next = () => { const on = !audio.paused; setOnAir(false); step(1, on); toStage(on, 0); };
 
   // On Air: stay on whatever song and second the house set has reached.
   async function followAir(forcePlay) {
@@ -209,7 +216,13 @@
       if (!res.ok) return;
       air = await res.json();
     } catch { return; }
-    if (!onAir || air.source === "picked") return;
+    stagePaused = air.source === "paused";
+    if (FRONT) {
+      if (breakNote) breakNote.style.display = stagePaused ? "" : "none";
+      if (stagePaused) { if (!audio.paused) audio.pause(); return; }
+      if (liveNow && audio.paused) audio.play().catch(() => {});   // back on, or the page fell off the broadcast
+    }
+    if (!onAir || (air.source === "picked" && !FRONT)) return;
     const i = songs.findIndex((s) => s.id === air.song);
     if (i < 0) return;
     const playing = forcePlay || !audio.paused;
@@ -266,16 +279,45 @@
   };
   $("song-rows").onclick = (e) => {
     const row = e.target.closest(".row");
-    if (row) { setOnAir(false); load(+row.dataset.i, true); }
+    if (row) { setOnAir(false); load(+row.dataset.i, true); toStage(true, 0); }
   };
-  $("onair").onclick = () => { setOnAir(true); report(); followAir(); };
+  $("onair").onclick = () => { setOnAir(true); toStage(true, 0, "air"); followAir(); };
 
   $("volume").value = store.get("volume", 0.8);
   audio.volume = +$("volume").value;
   $("volume").oninput = (e) => { audio.volume = +e.target.value; store.set("volume", audio.volume); };
 
   $("seek").oninput = (e) => { dragging = true; $("np-at").textContent = clock(+e.target.value); };
-  $("seek").onchange = (e) => { setOnAir(false); audio.currentTime = +e.target.value; dragging = false; };
+  $("seek").onchange = (e) => { setOnAir(false); audio.currentTime = +e.target.value; dragging = false; toStage(!audio.paused, +e.target.value); };
+
+  // ---- the public page is a broadcast: it joins the show live, with no play button -----
+  // Browsers won't start sound without a tap, so where they refuse it runs muted, in sync, until the first tap.
+  let liveNow = false;
+  async function startLive() {
+    await followAir();
+    audio.muted = store.get("muted", false);
+    try { await audio.play(); liveNow = true; return; } catch {}
+    audio.muted = true;
+    audio.play().then(() => { liveNow = true; }).catch(() => {});
+    const hint = document.createElement("div");
+    hint.className = "word";
+    hint.id = "tap-for-sound";
+    hint.textContent = "Live now \u00b7 tap for sound";
+    hint.style.cssText = "position:absolute;left:50%;top:8%;transform:translateX(-50%);padding:.6cqw 1.4cqw;font-size:1.5cqw;background:#0b0608cc;border:1px solid #a98f76;color:#f0dfc4;";
+    ui.appendChild(hint);
+    const sound = (e) => {
+      removeEventListener("click", sound, true);
+      removeEventListener("keydown", sound, true);
+      hint.remove();
+      // Tapping the mute button itself: its own handler runs next and flips this, so leave it ready to come on.
+      audio.muted = e.target.closest?.("#mute") ? true : store.get("muted", false);
+      liveNow = true;
+      if (!stagePaused) audio.play().catch(() => {});
+      followAir();
+    };
+    addEventListener("click", sound, true);
+    addEventListener("keydown", sound, true);
+  }
 
   // ---- audio events --------------------------------------------------------------
   const paint = () => {
@@ -284,19 +326,22 @@
     $("play").setAttribute("aria-label", playing ? "Pause" : "Play");
     if ("mediaSession" in navigator) navigator.mediaSession.playbackState = playing ? "playing" : "paused";
   };
-  // The server tells listening agents what's on, so it needs to know.
-  function report() {
+  // Backstage is the DJ booth: only a press here changes what's on stage, never a page opening or a tab closing.
+  function toStage(on, at = audio.currentTime, mode = "pick") {
+    if (FRONT) return;
+    stagePaused = !on && mode === "pick";
     fetch("bar/playing", {
       method: "POST",
-      body: JSON.stringify({ song: songs[index].id, at: String(audio.currentTime), on: audio.paused ? "false" : "true", mode: onAir ? "air" : "pick" }),
+      body: JSON.stringify({ song: songs[index].id, at: String(at), on: on ? "true" : "false", mode }),
     }).catch(() => {});
   }
-  // Only a tab that's actually playing keeps reporting, so an idle tab can't talk over it.
-  setInterval(() => { if (!audio.paused) report(); if (onAir) followAir(); }, 2000);
-  ["play", "pause", "seeked"].forEach((name) => audio.addEventListener(name, report));
+  setInterval(() => { if (onAir) followAir(); }, 2000);
   audio.addEventListener("play", paint);
   audio.addEventListener("pause", paint);
-  audio.addEventListener("ended", () => { if (onAir) followAir(true); else step(1, true); });
+  audio.addEventListener("ended", () => {
+    if (onAir) setTimeout(() => followAir(true), 1500);   // a moment for the stage to reach the end too
+    else { step(1, true); toStage(true, 0); }
+  });
   audio.addEventListener("loadedmetadata", () => {
     if (pendingSeek !== null) { audio.currentTime = pendingSeek; pendingSeek = null; }
     $("seek").max = Math.floor(audio.duration);
@@ -311,23 +356,30 @@
     if (audio.getAttribute("src")) $("np-title").textContent = "Couldn't load this song";
   });
 
-  if ("mediaSession" in navigator) {
-    navigator.mediaSession.setActionHandler("play", () => audio.play());
-    navigator.mediaSession.setActionHandler("pause", () => audio.pause());
-    navigator.mediaSession.setActionHandler("previoustrack", prev);
-    navigator.mediaSession.setActionHandler("nexttrack", next);
-  }
+  // No media-session handlers: Safari, headphones and lock screens fire them on their own (a tab switch can send "pause"),
+  // and on Backstage that would pause the whole show. Only a press on the DJ booth's own buttons touches the stage.
 
   addEventListener("keydown", (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.key === "Escape") { setBoard("songs", false); setBoard("lyrics", false); return; }
     if (e.key === " " && e.target.closest("button, input")) return;
+    if (FRONT && " npsl".includes(e.key.toLowerCase())) return;
     const action = {
       " ": toggle, n: next, p: prev, s: () => setShuffle(!shuffle), m: () => setMuted(!audio.muted),
       l: () => flipBoard("songs"), y: () => flipBoard("lyrics"), h: () => setHidden(!ui.classList.contains("hidden")),
     }[e.key.toLowerCase()];
     if (action) { e.preventDefault(); action(); }
   });
+
+  if (FRONT) {
+    ["prev", "play", "next", "shuffle", "onair", "open-songs"].forEach((id) => { $(id).style.display = "none"; });
+    $("seek").disabled = true;
+    breakNote = document.createElement("div");
+    breakNote.className = "word";
+    breakNote.textContent = "The band's on a break";
+    breakNote.style.cssText = "display:none;position:absolute;left:50%;top:14%;transform:translateX(-50%);padding:.6cqw 1.4cqw;font-size:1.5cqw;background:#0b0608cc;border:1px solid #a98f76;color:#f0dfc4;";
+    ui.appendChild(breakNote);
+  }
 
   // Start: everything set, nothing playing.
   setGenre(genre);
@@ -336,5 +388,6 @@
   setMuted(store.get("muted", false));
   setHidden(store.get("hidden", false));
   load(index, false);
-  if (onAir) followAir();
+  if (FRONT) startLive();
+  else if (onAir) followAir();
 })();

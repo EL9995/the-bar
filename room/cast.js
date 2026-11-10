@@ -7,8 +7,11 @@
   if (params.has("nocast")) return;
 
   const POSE = { stand: 0, walkA: 1, walkB: 2, sit: 3, clap: 4, front: 5, polish: 3, shake: 4, serve: 5, idle: 0, sing: 1, high: 2, r0: 0, r1: 1, r2: 2, r3: 3, l0: 4, l1: 5, l2: 6, l3: 7, downA: 1, downB: 2, upA: 4, upB: 5, sticksUp: 1, leftHit: 2, rightHit: 3, sticksDown: 4, keysBoth: 1, keysLeft: 2, keysRight: 3, keysHome: 4, flourish: 5, read: 5, ledger: 3, tip: 4 };
-  const loadImage = (src) => new Promise((ok, no) => {
-    const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src;
+  const loadImage = (src, tries = 4) => new Promise((ok, no) => {
+    const i = new Image();
+    i.onload = () => ok(i);
+    i.onerror = () => (tries > 1 ? setTimeout(() => loadImage(src, tries - 1).then(ok, no), 1500) : no(new Error("couldn't load " + src)));
+    i.src = src;
   });
 
   // Add a new outfit here once build_sprites.py has cut its sheet.
@@ -215,6 +218,7 @@
   const guests = new Map();
   let now = 0;
   let noraSays = null, noraSaysUntil = 0;
+  let barSays = null, barSaysUntil = 0;
 
   function pathLength(path) {
     let total = 0;
@@ -260,6 +264,7 @@
       state = await res.json();
     } catch { return; }
     if (state.nora) { noraSays = state.nora.says; noraSaysUntil = now + state.nora.says_left; }
+    if (state.bartender) { barSays = state.bartender.says; barSaysUntil = now + state.bartender.says_left; }
     const present = new Set();
     for (const g of state.guests) {
       present.add(g.id);
@@ -350,23 +355,46 @@
     for (const item of items) item.draw(ctx);
   };
 
-  function drawSpeech(ctx, text, x, bottom) {
-    const LINE = 22, WIDE = 270, PAD = 9;
+  // ---- what people say, placed so nothing covers anything else ------------------
+  const LINE = 22, WIDE = 270, PAD = 9, GAP = 6, FLOOR_LIMIT = 850;
+  const wrapped = new Map();
+
+  function bubbleFor(ctx, text) {
+    let b = wrapped.get(text);
+    if (b) return b;
+    // Chinese wraps at any character, English at spaces.
     const lines = [];
     let line = "";
-    // Chinese wraps at any character, English at spaces.
     for (const piece of text.match(/[\u2E80-\u9FFF\uFF00-\uFFEF]|[^\s\u2E80-\u9FFF\uFF00-\uFFEF]{1,24}\s*/g) || []) {
       if (line && ctx.measureText(line + piece.trimEnd()).width > WIDE) { lines.push(line.trimEnd()); line = piece; } else line += piece;
     }
     lines.push(line.trimEnd());
-    const w = Math.ceil(Math.max(...lines.map((l) => ctx.measureText(l).width))) + PAD * 2;
-    const h = lines.length * LINE + PAD * 2 - 4;
-    const left = Math.min(1672 - w - 6, Math.max(6, Math.round(x - w / 2)));
-    const top = Math.max(6, bottom - h);
-    ctx.fillStyle = "#b98a44"; ctx.fillRect(left - 3, top - 3, w + 6, h + 6);
-    ctx.fillStyle = "#170a0b"; ctx.fillRect(left, top, w, h);
-    ctx.fillStyle = "#e6d2ae";
-    lines.forEach((l, i) => ctx.fillText(l, left + w / 2, top + PAD + 14 + i * LINE));
+    b = { lines, w: Math.ceil(Math.max(...lines.map((l) => ctx.measureText(l).width))) + PAD * 2, h: lines.length * LINE + PAD * 2 - 4 };
+    wrapped.set(text, b);
+    if (wrapped.size > 300) wrapped.delete(wrapped.keys().next().value);
+    return b;
+  }
+
+  const hits = (a, b) => a.left < b.left + b.w + GAP && b.left < a.left + a.w + GAP && a.top < b.top + b.h + GAP && b.top < a.top + a.h + GAP;
+
+  // Nearest open spot to where it wants to be. Prefers up, then sideways.
+  function findRoom(w, h, wantLeft, wantTop, taken, sideways) {
+    let best = null;
+    for (let dy = 0; dy <= 420; dy += 16) {
+      for (const up of dy ? [-dy, dy] : [0]) {
+        for (const dx of sideways ? [0, -60, 60, -130, 130, -220, 220, -320, 320] : [0]) {
+          const left = Math.min(1672 - w - 6, Math.max(6, wantLeft + dx));
+          const top = wantTop + up;
+          if (top < 6 || top + h > FLOOR_LIMIT) continue;
+          const spot = { left, top, w, h };
+          if (taken.some((t) => hits(spot, t))) continue;
+          const cost = Math.abs(dx) + Math.abs(up) * (up > 0 ? 1.6 : 1);
+          if (!best || cost < best.cost) best = { ...spot, cost };
+        }
+      }
+      if (best && best.cost <= dy) break;
+    }
+    return best || { left: Math.min(1672 - w - 6, Math.max(6, wantLeft)), top: Math.max(6, wantTop), w, h };
   }
 
   // Name tags go on after the lighting so they stay readable.
@@ -375,16 +403,67 @@
     ctx.globalCompositeOperation = "source-over";
     ctx.font = '600 19px "Pixelify Sans", ui-monospace, monospace';
     ctx.textAlign = "center";
-    if (noraSays && noraSaysUntil > t) drawSpeech(ctx, noraSays, 842, 150);
-    for (const g of guests.values()) {
-      if (!g.alias || g.tagUntil <= t || !g.at) continue;
-      const x = Math.round(g.at.x), y = Math.round(g.at.y);
-      ctx.fillStyle = "#0b0608";
-      ctx.fillText(g.alias, x + 2, y + 2);
-      ctx.fillStyle = "#f3cf8a";
-      ctx.fillText(g.alias, x, y);
-      if (g.says && g.saysUntil > t) drawSpeech(ctx, g.says, x, y - 24);
+    const shown = [...guests.values()].filter((g) => g.alias && g.tagUntil > t && g.at);
+    const taken = [];
+
+    // Tags first: small, and they should stay right over their person.
+    const tags = shown.map((g) => {
+      const w = Math.ceil(ctx.measureText(g.alias).width) + 6;
+      const spot = findRoom(w, 22, Math.round(g.at.x - w / 2), Math.round(g.at.y) - 18, taken, false);
+      taken.push(spot);
+      return { g, spot, w };
+    });
+
+    const talkers = [];
+    if (noraSays && noraSaysUntil > t) talkers.push({ text: noraSays, x: 842, bottom: 150 });
+    if (barSays && barSaysUntil > t) talkers.push({ text: barSays, x: room.bartender.x, bottom: room.bartender.y - 170 });
+    for (const { g, spot } of tags) {
+      if (g.says && g.saysUntil > t) talkers.push({ text: g.says.length > 160 ? g.says.slice(0, 157) + "..." : g.says, x: spot.left + spot.w / 2, bottom: spot.top - 6 });
     }
+    const placed = talkers.map((talker) => {
+      const b = bubbleFor(ctx, talker.text);
+      const spot = findRoom(b.w, b.h, Math.round(talker.x - b.w / 2), talker.bottom - b.h, taken, true);
+      taken.push(spot);
+      return { ...talker, b, spot };
+    });
+
+    for (const { x, bottom, b, spot } of placed) {
+      // A bubble that had to move keeps a thread back to whoever's talking.
+      const cx = spot.left + b.w / 2, under = spot.top + b.h;
+      if (Math.hypot(cx - x, under - bottom) > 12) {
+        ctx.strokeStyle = "#b98a44"; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.moveTo(Math.max(spot.left + 6, Math.min(spot.left + b.w - 6, x)), under + 3); ctx.lineTo(x, bottom + 4); ctx.stroke();
+      }
+      ctx.fillStyle = "#b98a44"; ctx.fillRect(spot.left - 3, spot.top - 3, b.w + 6, b.h + 6);
+      ctx.fillStyle = "#170a0b"; ctx.fillRect(spot.left, spot.top, b.w, b.h);
+      ctx.fillStyle = "#e6d2ae";
+      b.lines.forEach((l, i) => ctx.fillText(l, spot.left + b.w / 2, spot.top + PAD + 14 + i * LINE));
+    }
+    for (const { g, spot } of tags) {
+      const x = spot.left + spot.w / 2, y = spot.top + 18;
+      ctx.fillStyle = "#0b0608"; ctx.fillText(g.alias, x + 2, y + 2);
+      ctx.fillStyle = "#f3cf8a"; ctx.fillText(g.alias, x, y);
+    }
+    window.bar.speech = placed.map((p) => p.spot);
     ctx.restore();
   };
+
+  // ---- click a table to read its talk -------------------------------------------
+  const canvas = document.getElementById("room");
+  function tableAt(event) {
+    const box = canvas.getBoundingClientRect();
+    const x = ((event.clientX - box.left) / box.width) * 1672, y = ((event.clientY - box.top) / box.height) * 941;
+    for (const [name, [cx, cy, rx, ry]] of Object.entries(room.tabletops)) {
+      // Wide enough to take in the chairs or the booth around the table.
+      const reachX = name.startsWith("booth") ? rx + 75 : rx + 62, reachY = ry + 60;
+      if (((x - cx) / reachX) ** 2 + ((y - cy) / reachY) ** 2 <= 1) return name;
+    }
+    if (x > 100 && x < 395 && y > 380 && y < 800) return "bar";
+    return null;
+  }
+  canvas.addEventListener("mousemove", (e) => { canvas.style.cursor = tableAt(e) ? "pointer" : ""; });
+  canvas.addEventListener("click", (e) => {
+    const name = tableAt(e);
+    if (name) window.dispatchEvent(new CustomEvent("bar-table", { detail: name }));
+  });
 })();

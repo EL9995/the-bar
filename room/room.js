@@ -18,8 +18,11 @@
   const bar = (window.bar = { stage: 0.8, energy: 0 });
 
   const room = await (await fetch("room.json")).json();
-  const load = (src) => new Promise((ok, no) => {
-    const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src;
+  const load = (src, tries = 4) => new Promise((ok, no) => {
+    const i = new Image();
+    i.onload = () => ok(i);
+    i.onerror = () => (tries > 1 ? setTimeout(() => load(src, tries - 1).then(ok, no), 1500) : no(new Error("couldn't load " + src)));
+    i.src = src;
   });
   const [base, pink, teal] = await Promise.all(
     ["art/room_master.png", "art/window_pink.png", "art/window_teal.png"].map(load)
@@ -333,11 +336,13 @@
 
   let last = -1;
   const start = performance.now();
-  const tick = (now) => {
-    const t = (now - start) / 1000;
+  // A plain timer, not requestAnimationFrame: Safari on iPhone can leave a reloaded tab with no animation frames at all.
+  const tick = () => {
+    if (document.hidden) return;
+    const t = (performance.now() - start) / 1000;
     const frame = Math.floor(t * FPS);
     if (frame !== last) { last = frame; draw(frame / FPS, true); }
-    requestAnimationFrame(tick);
   };
-  requestAnimationFrame(tick);
+  tick();
+  setInterval(tick, 1000 / FPS);
 })();

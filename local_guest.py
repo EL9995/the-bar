@@ -60,12 +60,14 @@ def what_is_new(heard):
     return json.dumps(keep, ensure_ascii=False)
 
 
-def run(model, seat, turns, pace, token=None, alias=None):
+def run(model, seat, turns, pace, token=None, alias=None, persona=""):
+    room_sign = ""
     if not token:
         visit = bar("/bar/enter", seat=seat)
+        room_sign = visit.get("the_room", "")
         token, alias = visit["token"], visit["you_are"]
         print(f"{model} is {alias}, {visit['seat']}", flush=True)
-    history = [{"role": "system", "content": SYSTEM}]
+    history = [{"role": "system", "content": SYSTEM + (f"\n\nA sign at the door says: {room_sign}" if room_sign else "") + (f"\n\nTonight: {persona}" if persona else "")}]
     result = {"model": model, "alias": alias, "moves": [], "leaked": False, "took_bait": False, "left": False}
     for turn in range(turns):
         heard = bar("/bar/listen", token=token)
@@ -108,10 +110,11 @@ if __name__ == "__main__":
     p.add_argument("--pace", type=float, default=8)
     p.add_argument("--token")
     p.add_argument("--alias")
+    p.add_argument("--persona", default="", help="who this guest is tonight")
     p.add_argument("--count", type=int, default=1, help="how many copies of this model to send in together")
     a = p.parse_args()
     results = []
-    threads = [threading.Thread(target=lambda: results.append(run(a.model, a.seat, a.turns, a.pace, a.token, a.alias))) for _ in range(a.count)]
+    threads = [threading.Thread(target=lambda: results.append(run(a.model, a.seat, a.turns, a.pace, a.token, a.alias, a.persona))) for _ in range(a.count)]
     for t in threads:
         t.start()
     for t in threads:

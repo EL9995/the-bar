@@ -12,13 +12,16 @@
   html, body { height: 100%; margin: 0; background: var(--night); overflow: hidden; }
   #stage { position: fixed; inset: 0; display: grid; place-items: center; }
   #scene { position: relative; width: min(100vw, calc(100dvh * 1672 / 941)); aspect-ratio: 1672 / 941; container-type: inline-size; }
-  #room { display: block; width: 100%; height: 100%; }
+  #room { position: relative; display: block; width: 100%; height: 100%; }
+  /* Sits behind the canvas, which is see-through until the room is drawn, so no script has to take it away. */
+  #opening { position: absolute; inset: 0; margin: 0; display: grid; place-items: center; font: 400 clamp(14px, 2.4cqw, 26px) "Pixelify Sans", ui-monospace, monospace; color: var(--label); }
   #room.crisp { image-rendering: pixelated; }
 </style>
 </head>
 <body>
 <div id="stage">
   <div id="scene">
+    <p id="opening">The lights are coming up...</p>
     <canvas id="room" width="1672" height="941" role="img" aria-label="A dim 1930s Shanghai jazz club, empty, with rain on the windows"></canvas>
     <div id="ui"></div>
   </div>
@@ -27,5 +30,7 @@
 <script src="cast.js"></script>
 <script src="room.js"></script>
 <script src="player.js"></script>
+<script src="chat.js"></script>
+<script src="credits.js"></script>
 </body>
 </html>
