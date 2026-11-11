@@ -25,8 +25,10 @@
     i.src = src;
   });
   const [base, pink, teal] = await Promise.all(
-    ["art/room_master.png", "art/window_pink.png", "art/window_teal.png"].map(load)
+    ["art/room_master.png", ...(room.windows.length ? ["art/window_pink.png", "art/window_teal.png"] : [])].map(load)
   );
+  if (room.title) document.title = room.title;
+  if (room.description) document.getElementById("room").setAttribute("aria-label", room.description);
 
   const [W, H] = room.size;
   const LW = Math.ceil(W / CELL), LH = Math.ceil(H / CELL);
@@ -95,7 +97,7 @@
   // The beam from the rigging down to the mic, added to the haze.
   const beam = new Float32Array(LW * LH);
   {
-    const b = room.beam;
+    const b = room.beam || { top: 0, bottom: 0 };
     for (let y = Math.floor(b.top / CELL); y < b.bottom / CELL; y++) {
       const t = (y * CELL - b.top) / (b.bottom - b.top);
       const half = (b.topWidth + (b.bottomWidth - b.topWidth) * t) / 2 / CELL;
@@ -143,6 +145,11 @@
   function renderLight(t) {
     R.fill(room.ambient[0]); G.fill(room.ambient[1]); B.fill(room.ambient[2]);
     GR.fill(0); GG.fill(0); GB.fill(0);
+    if (room.sky) {
+      // Open air above the skyline line: the lamps' darkness doesn't reach it.
+      const rows = Math.ceil(room.sky.below / CELL);
+      for (let i = 0; i < rows * LW; i++) { R[i] = 1; G[i] = 1; B[i] = 1; }
+    }
 
     for (const l of lights) {
       const v = lampLevel(l, t) * l.power;
@@ -178,9 +185,15 @@
         const h = hazeAt(x * 0.8 + drift1, y * 1.1) * hazeAt(x * 1.3 + drift2, y * 0.9 + t * 0.6);
         const air = h * lit * HAZE * 2.4 + beam[i] * beamLevel * (0.55 + h);
         const q = Math.floor(air * 26 + d * 0.8 + 0.5) / 26;
-        ad[o]     = 255 * clamp(GR[i] + q * 0.98);
-        ad[o + 1] = 255 * clamp(GG[i] + q * 0.84);
-        ad[o + 2] = 255 * clamp(GB[i] + q * 0.66);
+        let fog = 0;
+        if (room.fog && y * CELL >= room.fog.top && y * CELL < room.fog.bottom) {
+          const k = (y * CELL - room.fog.top) / (room.fog.bottom - room.fog.top);
+          const band = hazeAt(x * 0.55 + t * 2.6, y * 1.4) * hazeAt(x * 0.9 - t * 1.4, y * 2.1 + 40);
+          fog = Math.floor(band * room.fog.level * 4 * Math.sin(k * Math.PI) * 14 + d * 0.6 + 0.5) / 14;
+        }
+        ad[o]     = 255 * clamp(GR[i] + q * 0.98 + fog * 0.62);
+        ad[o + 1] = 255 * clamp(GG[i] + q * 0.84 + fog * 0.66);
+        ad[o + 2] = 255 * clamp(GB[i] + q * 0.66 + fog * 0.86);
         ad[o + 3] = 255;
       }
     }
@@ -192,8 +205,7 @@
   const RW = W >> 1, RH = H >> 1;
   const [rainC, rainX] = makeLayer(RW, RH);
   const [glassC, glassX] = makeLayer(RW, RH);
-  glassX.drawImage(pink, 0, 0, RW, RH);
-  glassX.drawImage(teal, 0, 0, RW, RH);
+  if (pink) { glassX.drawImage(pink, 0, 0, RW, RH); glassX.drawImage(teal, 0, 0, RW, RH); }
 
   const windows = room.windows.map(([x, y, w, h]) => ({ x: x / 2, y: y / 2, w: w / 2, h: h / 2 }));
   const drops = [];
@@ -232,7 +244,7 @@
 
     // Now and then a car goes by and its lights cross the windows.
     if (advance) {
-      if (!sweep && t > nextSweep) {
+      if (!sweep && t > nextSweep && windows.length) {
         const side = Math.random() < 0.5 ? [windows[0], 1] : [windows[1], 1];
         sweep = { win: side[0], x: -24, speed: 7 + Math.random() * 5 };
       }
@@ -257,10 +269,11 @@
   const dust = Array.from({ length: 34 }, () => ({
     t: Math.random(), u: Math.random(), v: Math.random() * 0.9, s: 0.5 + Math.random(),
   }));
-  const glints = room.glints.map(([x, y], i) => ({ x, y, seed: i * 3.7 + 1, life: 0 }));
+  const glints = (room.glints || []).map(([x, y], i) => ({ x, y, seed: i * 3.7 + 1, life: 0 }));
 
   function drawDust(t, advance) {
     const b = room.beam;
+    if (!b) return;
     ctx.globalCompositeOperation = "screen";
     for (const d of dust) {
       if (advance) { d.v += 0.0009 * d.s; if (d.v > 0.95) { d.v = 0.02; d.u = Math.random(); } }
@@ -305,8 +318,10 @@
     ctx.drawImage(lightC, 0, 0, W, H);
 
     ctx.globalCompositeOperation = "source-over";
-    ctx.globalAlpha = clamp(neonLevel.pink(t)); ctx.drawImage(pink, 0, 0);
-    ctx.globalAlpha = clamp(neonLevel.teal(t)); ctx.drawImage(teal, 0, 0);
+    if (pink) {
+      ctx.globalAlpha = clamp(neonLevel.pink(t)); ctx.drawImage(pink, 0, 0);
+      ctx.globalAlpha = clamp(neonLevel.teal(t)); ctx.drawImage(teal, 0, 0);
+    }
     ctx.globalAlpha = 1;
 
     ctx.globalCompositeOperation = "screen";

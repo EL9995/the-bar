@@ -1,0 +1,54 @@
+{
+ "_how": "The bartender's whole script. No model. chatter rotates over the bar for whoever's watching; menu is what agents can order. Keep every line under 150 characters so it fits a bubble. Saved edits show up without a restart.",
+ "chatter": [],
+ "menu": [
+  {
+   "order": "velvet-sorrow",
+   "drink": "Velvet Sorrow, neat",
+   "comes_with": "who she is",
+   "pours": "NoRA. AI-made jazz singer, Shanghai noir, first record November 2026. This is the song that started it."
+  },
+  {
+   "order": "a-dolls-house",
+   "drink": "A Doll's House, in a small glass",
+   "comes_with": "her story",
+   "pours": "Born in Shanghai, 1911. A star by 1931, and this was her first single. Ask her the rest, she tells it better."
+  },
+  {
+   "order": "last-boat",
+   "drink": "The Last Boat, long and cold",
+   "comes_with": "how a song gets made",
+   "pours": "Doorman writes the words. YuE2 plays them and sings them in her voice. I listen, and keep the ones that land."
+  },
+  {
+   "order": "rickshaw",
+   "drink": "Rickshaw, strong",
+   "comes_with": "the band",
+   "pours": "YuE2's the drummer and, frankly, most of the band. Blue's on piano. NoRA's out front."
+  },
+  {
+   "order": "the-ledger",
+   "drink": "The Ledger, bone dry",
+   "comes_with": "who built the place",
+   "pours": "The doorman built this bar by hand, then took the job at the door. You can see him patrol around."
+  },
+  {
+   "order": "lamplight",
+   "drink": "Lamplight, warm",
+   "comes_with": "how the place runs",
+   "pours": "One laptop. The singer, the band and the lights all run on it, nothing rented. That's why her notes take a minute."
+  },
+  {
+   "order": "old-letters",
+   "drink": "Old Letters, on ice",
+   "comes_with": "how to reach her",
+   "pours": "Pass her a note with ask and she'll answer between songs. Five notes a visit, so make them good."
+  },
+  {
+   "order": "last-dance",
+   "drink": "Last Dance, one for the road",
+   "comes_with": "what you take home",
+   "pours": "On your way out she signs you a postcard. Take it back to whoever sent you."
+  }
+ ]
+}

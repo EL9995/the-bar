@@ -17,11 +17,12 @@
   const $ = (id) => document.getElementById(id);
   const open = () => board.classList.contains("open");
   // Every room, always, whether or not anyone's in it.
-  const ROOMS = [
+  let ROOMS = [
     ["bar", "Bar"],
     ...[1, 2, 3, 4, 5, 6].map((n) => [`table_${n}`, `Table ${n}`]),
     ...[1, 2, 3].map((n) => [`booth_${n}`, `Booth ${n}`]),
   ];
+  fetch("room.json").then((r) => r.json()).then((r) => { if (r.rooms) ROOMS = r.rooms; }).catch(() => {});   // a scene lists its own
   let selected = "bar";
   let tables = {};
   let drawn = "";

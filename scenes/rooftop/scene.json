@@ -1,0 +1,23 @@
+{
+ "title": "The Rooftop",
+ "genres": [
+  "lofi"
+ ],
+ "room_memory": 200,
+ "looks": {
+  "sf_vest": "A grey fleece vest over a blue shirt, khakis and grey sneakers.",
+  "sf_blazer": "A soft brown blazer, wide jeans, loafers, curly hair and gold hoops.",
+  "sf_cap_fish": "A black hoodie, dark jeans, black sneakers and a black cap with a teal fish on it.",
+  "sf_cap_picks": "A dark hoodie, grey jeans, black sneakers and a red and tan cap with crossed pickaxes.",
+  "sf_cap_ball": "A dark hoodie, grey jeans, black sneakers and a green and gold cap with a baseball on it.",
+  "sf_bomber": "A black and teal varsity jacket with a small fish patch, white tee, baggy black jeans, white sneakers, a crossbody bag and long black hair.",
+  "sf_bomber_cap": "The same black and teal varsity jacket, baggy black jeans and white sneakers, with long black hair under a black cap with a teal fish on it."
+ },
+ "skins": [
+  "light",
+  "tan",
+  "medium",
+  "brown",
+  "deep"
+ ]
+}

@@ -1,0 +1,2027 @@
+{
+ "title": "The Rooftop",
+ "description": "A San Francisco rooftop bar at night, with the Golden Gate Bridge in the fog",
+ "size": [
+  1672,
+  941
+ ],
+ "windows": [],
+ "lights": [
+  {
+   "name": "bar_lamp",
+   "x": 161,
+   "y": 579,
+   "r": 250,
+   "core": 56,
+   "color": "lamp",
+   "power": 1.0,
+   "amp": 0.08
+  },
+  {
+   "name": "bar_shelf",
+   "x": 218,
+   "y": 430,
+   "r": 170,
+   "core": 0,
+   "color": "warm",
+   "power": 0.6,
+   "amp": 0.05
+  },
+  {
+   "name": "stools",
+   "x": 372,
+   "y": 560,
+   "r": 175,
+   "core": 0,
+   "color": "warm",
+   "power": 0.45,
+   "amp": 0.04
+  },
+  {
+   "name": "firepit",
+   "x": 1365,
+   "y": 560,
+   "r": 320,
+   "core": 60,
+   "color": "fire",
+   "power": 1.05,
+   "amp": 0.32
+  },
+  {
+   "name": "stage_glow",
+   "x": 790,
+   "y": 470,
+   "r": 210,
+   "core": 0,
+   "color": "stage",
+   "power": 0.55,
+   "amp": 0.03,
+   "stage": true
+  },
+  {
+   "name": "entrance",
+   "x": 838,
+   "y": 830,
+   "r": 210,
+   "core": 0,
+   "color": "warm",
+   "power": 0.42,
+   "amp": 0.04
+  },
+  {
+   "name": "rail_left",
+   "x": 60,
+   "y": 500,
+   "r": 130,
+   "core": 0,
+   "color": "warm",
+   "power": 0.3,
+   "amp": 0.04
+  },
+  {
+   "name": "rail_right",
+   "x": 1620,
+   "y": 500,
+   "r": 130,
+   "core": 0,
+   "color": "warm",
+   "power": 0.3,
+   "amp": 0.04
+  },
+  {
+   "name": "balcony",
+   "x": 1325,
+   "y": 335,
+   "r": 120,
+   "core": 26,
+   "color": "lamp",
+   "power": 0.9,
+   "amp": 0.1
+  },
+  {
+   "name": "floor_left",
+   "x": 640,
+   "y": 660,
+   "r": 330,
+   "core": 0,
+   "color": "warm",
+   "power": 0.34,
+   "amp": 0.02
+  },
+  {
+   "name": "floor_right",
+   "x": 1020,
+   "y": 660,
+   "r": 330,
+   "core": 0,
+   "color": "warm",
+   "power": 0.34,
+   "amp": 0.02
+  },
+  {
+   "name": "spot_left",
+   "x": 596,
+   "y": 470,
+   "r": 150,
+   "core": 0,
+   "color": "warm",
+   "power": 0.32,
+   "amp": 0.03
+  },
+  {
+   "name": "spot_right",
+   "x": 1036,
+   "y": 470,
+   "r": 150,
+   "core": 0,
+   "color": "warm",
+   "power": 0.32,
+   "amp": 0.03
+  }
+ ],
+ "colors": {
+  "warm": [
+   1.0,
+   0.8,
+   0.52
+  ],
+  "lamp": [
+   1.0,
+   0.84,
+   0.58
+  ],
+  "stage": [
+   0.86,
+   0.78,
+   1.0
+  ],
+  "fire": [
+   1.0,
+   0.6,
+   0.28
+  ]
+ },
+ "ambient": [
+  0.5,
+  0.5,
+  0.64
+ ],
+ "sky": {
+  "below": 336
+ },
+ "fog": {
+  "top": 170,
+  "bottom": 320,
+  "level": 0.2
+ },
+ "nora": {
+  "look": "nora_lofi",
+  "x": 752,
+  "y": 522,
+  "frames": {
+   "idle": 0,
+   "mix": 1,
+   "ear": 2,
+   "sing": 3,
+   "high": 4,
+   "look": 5
+  },
+  "set": [
+   [
+    "sing",
+    7
+   ],
+   [
+    "look",
+    1.5
+   ],
+   [
+    "sing",
+    3
+   ],
+   [
+    "high",
+    2
+   ],
+   [
+    "ear",
+    4
+   ]
+  ],
+  "bubble": [
+   745,
+   345
+  ]
+ },
+ "tabletops": {
+  "firepit": [
+   1365,
+   590,
+   82,
+   48
+  ],
+  "balcony": [
+   1325,
+   357,
+   38,
+   17
+  ]
+ },
+ "seats": [
+  {
+   "name": "spot_left_1",
+   "kind": "spot",
+   "label": "Left Spot, place 1",
+   "x": 538,
+   "y": 456,
+   "chat": "spot_left",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     838,
+     544
+    ],
+    [
+     538,
+     544
+    ],
+    [
+     538,
+     456
+    ]
+   ]
+  },
+  {
+   "name": "spot_left_2",
+   "kind": "spot",
+   "label": "Left Spot, place 2",
+   "x": 618,
+   "y": 450,
+   "chat": "spot_left",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     838,
+     544
+    ],
+    [
+     618,
+     544
+    ],
+    [
+     618,
+     450
+    ]
+   ]
+  },
+  {
+   "name": "spot_right_1",
+   "kind": "spot",
+   "label": "Right Spot, place 1",
+   "x": 1046,
+   "y": 450,
+   "chat": "spot_right",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     838,
+     544
+    ],
+    [
+     1046,
+     544
+    ],
+    [
+     1046,
+     450
+    ]
+   ]
+  },
+  {
+   "name": "spot_right_2",
+   "kind": "spot",
+   "label": "Right Spot, place 2",
+   "x": 1110,
+   "y": 456,
+   "chat": "spot_right",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     838,
+     544
+    ],
+    [
+     1110,
+     544
+    ],
+    [
+     1110,
+     456
+    ]
+   ]
+  },
+  {
+   "name": "floor_1",
+   "kind": "floor",
+   "label": "The Floor, spot 1",
+   "x": 471,
+   "y": 596,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     471,
+     826
+    ],
+    [
+     471,
+     596
+    ]
+   ]
+  },
+  {
+   "name": "floor_2",
+   "kind": "floor",
+   "label": "The Floor, spot 2",
+   "x": 540,
+   "y": 586,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     540,
+     826
+    ],
+    [
+     540,
+     586
+    ]
+   ]
+  },
+  {
+   "name": "floor_3",
+   "kind": "floor",
+   "label": "The Floor, spot 3",
+   "x": 681,
+   "y": 585,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     681,
+     826
+    ],
+    [
+     681,
+     585
+    ]
+   ]
+  },
+  {
+   "name": "floor_4",
+   "kind": "floor",
+   "label": "The Floor, spot 4",
+   "x": 747,
+   "y": 609,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     747,
+     826
+    ],
+    [
+     747,
+     609
+    ]
+   ]
+  },
+  {
+   "name": "floor_5",
+   "kind": "floor",
+   "label": "The Floor, spot 5",
+   "x": 849,
+   "y": 586,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     849,
+     826
+    ],
+    [
+     849,
+     586
+    ]
+   ]
+  },
+  {
+   "name": "floor_6",
+   "kind": "floor",
+   "label": "The Floor, spot 6",
+   "x": 896,
+   "y": 601,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     896,
+     826
+    ],
+    [
+     896,
+     601
+    ]
+   ]
+  },
+  {
+   "name": "floor_7",
+   "kind": "floor",
+   "label": "The Floor, spot 7",
+   "x": 1014,
+   "y": 581,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     1014,
+     826
+    ],
+    [
+     1014,
+     581
+    ]
+   ]
+  },
+  {
+   "name": "floor_8",
+   "kind": "floor",
+   "label": "The Floor, spot 8",
+   "x": 1069,
+   "y": 590,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     1069,
+     826
+    ],
+    [
+     1069,
+     590
+    ]
+   ]
+  },
+  {
+   "name": "floor_9",
+   "kind": "floor",
+   "label": "The Floor, spot 9",
+   "x": 1159,
+   "y": 583,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     1159,
+     826
+    ],
+    [
+     1159,
+     583
+    ]
+   ]
+  },
+  {
+   "name": "floor_10",
+   "kind": "floor",
+   "label": "The Floor, spot 10",
+   "x": 543,
+   "y": 638,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     543,
+     826
+    ],
+    [
+     543,
+     638
+    ]
+   ]
+  },
+  {
+   "name": "floor_11",
+   "kind": "floor",
+   "label": "The Floor, spot 11",
+   "x": 608,
+   "y": 632,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     608,
+     826
+    ],
+    [
+     608,
+     632
+    ]
+   ]
+  },
+  {
+   "name": "floor_12",
+   "kind": "floor",
+   "label": "The Floor, spot 12",
+   "x": 671,
+   "y": 638,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     671,
+     826
+    ],
+    [
+     671,
+     638
+    ]
+   ]
+  },
+  {
+   "name": "floor_13",
+   "kind": "floor",
+   "label": "The Floor, spot 13",
+   "x": 755,
+   "y": 629,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     755,
+     826
+    ],
+    [
+     755,
+     629
+    ]
+   ]
+  },
+  {
+   "name": "floor_14",
+   "kind": "floor",
+   "label": "The Floor, spot 14",
+   "x": 830,
+   "y": 641,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     830,
+     826
+    ],
+    [
+     830,
+     641
+    ]
+   ]
+  },
+  {
+   "name": "floor_15",
+   "kind": "floor",
+   "label": "The Floor, spot 15",
+   "x": 916,
+   "y": 644,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     916,
+     826
+    ],
+    [
+     916,
+     644
+    ]
+   ]
+  },
+  {
+   "name": "floor_16",
+   "kind": "floor",
+   "label": "The Floor, spot 16",
+   "x": 1045,
+   "y": 659,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     1045,
+     826
+    ],
+    [
+     1045,
+     659
+    ]
+   ]
+  },
+  {
+   "name": "floor_17",
+   "kind": "floor",
+   "label": "The Floor, spot 17",
+   "x": 1108,
+   "y": 664,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     1108,
+     826
+    ],
+    [
+     1108,
+     664
+    ]
+   ]
+  },
+  {
+   "name": "floor_18",
+   "kind": "floor",
+   "label": "The Floor, spot 18",
+   "x": 1203,
+   "y": 645,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     1203,
+     826
+    ],
+    [
+     1203,
+     645
+    ]
+   ]
+  },
+  {
+   "name": "floor_19",
+   "kind": "floor",
+   "label": "The Floor, spot 19",
+   "x": 466,
+   "y": 721,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     466,
+     826
+    ],
+    [
+     466,
+     721
+    ]
+   ]
+  },
+  {
+   "name": "floor_20",
+   "kind": "floor",
+   "label": "The Floor, spot 20",
+   "x": 568,
+   "y": 711,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     568,
+     826
+    ],
+    [
+     568,
+     711
+    ]
+   ]
+  },
+  {
+   "name": "floor_21",
+   "kind": "floor",
+   "label": "The Floor, spot 21",
+   "x": 618,
+   "y": 691,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     618,
+     826
+    ],
+    [
+     618,
+     691
+    ]
+   ]
+  },
+  {
+   "name": "floor_22",
+   "kind": "floor",
+   "label": "The Floor, spot 22",
+   "x": 721,
+   "y": 723,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     721,
+     826
+    ],
+    [
+     721,
+     723
+    ]
+   ]
+  },
+  {
+   "name": "floor_23",
+   "kind": "floor",
+   "label": "The Floor, spot 23",
+   "x": 852,
+   "y": 714,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     852,
+     826
+    ],
+    [
+     852,
+     714
+    ]
+   ]
+  },
+  {
+   "name": "floor_24",
+   "kind": "floor",
+   "label": "The Floor, spot 24",
+   "x": 881,
+   "y": 700,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     881,
+     826
+    ],
+    [
+     881,
+     700
+    ]
+   ]
+  },
+  {
+   "name": "floor_25",
+   "kind": "floor",
+   "label": "The Floor, spot 25",
+   "x": 973,
+   "y": 713,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     973,
+     826
+    ],
+    [
+     973,
+     713
+    ]
+   ]
+  },
+  {
+   "name": "floor_26",
+   "kind": "floor",
+   "label": "The Floor, spot 26",
+   "x": 1063,
+   "y": 692,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     1063,
+     826
+    ],
+    [
+     1063,
+     692
+    ]
+   ]
+  },
+  {
+   "name": "floor_27",
+   "kind": "floor",
+   "label": "The Floor, spot 27",
+   "x": 1192,
+   "y": 709,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     1192,
+     826
+    ],
+    [
+     1192,
+     709
+    ]
+   ]
+  },
+  {
+   "name": "floor_28",
+   "kind": "floor",
+   "label": "The Floor, spot 28",
+   "x": 520,
+   "y": 769,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     520,
+     826
+    ],
+    [
+     520,
+     769
+    ]
+   ]
+  },
+  {
+   "name": "floor_29",
+   "kind": "floor",
+   "label": "The Floor, spot 29",
+   "x": 618,
+   "y": 758,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     618,
+     826
+    ],
+    [
+     618,
+     758
+    ]
+   ]
+  },
+  {
+   "name": "floor_30",
+   "kind": "floor",
+   "label": "The Floor, spot 30",
+   "x": 721,
+   "y": 784,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     721,
+     826
+    ],
+    [
+     721,
+     784
+    ]
+   ]
+  },
+  {
+   "name": "floor_31",
+   "kind": "floor",
+   "label": "The Floor, spot 31",
+   "x": 790,
+   "y": 772,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     790,
+     826
+    ],
+    [
+     790,
+     772
+    ]
+   ]
+  },
+  {
+   "name": "floor_32",
+   "kind": "floor",
+   "label": "The Floor, spot 32",
+   "x": 844,
+   "y": 757,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     844,
+     826
+    ],
+    [
+     844,
+     757
+    ]
+   ]
+  },
+  {
+   "name": "floor_33",
+   "kind": "floor",
+   "label": "The Floor, spot 33",
+   "x": 926,
+   "y": 763,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     926,
+     826
+    ],
+    [
+     926,
+     763
+    ]
+   ]
+  },
+  {
+   "name": "floor_34",
+   "kind": "floor",
+   "label": "The Floor, spot 34",
+   "x": 1056,
+   "y": 748,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     1056,
+     826
+    ],
+    [
+     1056,
+     748
+    ]
+   ]
+  },
+  {
+   "name": "floor_35",
+   "kind": "floor",
+   "label": "The Floor, spot 35",
+   "x": 1114,
+   "y": 765,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     1114,
+     826
+    ],
+    [
+     1114,
+     765
+    ]
+   ]
+  },
+  {
+   "name": "floor_36",
+   "kind": "floor",
+   "label": "The Floor, spot 36",
+   "x": 1189,
+   "y": 747,
+   "chat": "floor",
+   "pose": "stand",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     838,
+     826
+    ],
+    [
+     1189,
+     826
+    ],
+    [
+     1189,
+     747
+    ]
+   ]
+  },
+  {
+   "name": "stool_1",
+   "kind": "bar",
+   "label": "Bar stool 1",
+   "x": 390,
+   "y": 449,
+   "flip": true,
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     445,
+     818
+    ],
+    [
+     445,
+     495
+    ],
+    [
+     390,
+     495
+    ]
+   ]
+  },
+  {
+   "name": "stool_2",
+   "kind": "bar",
+   "label": "Bar stool 2",
+   "x": 377,
+   "y": 489,
+   "flip": true,
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     445,
+     818
+    ],
+    [
+     445,
+     535
+    ],
+    [
+     377,
+     535
+    ]
+   ]
+  },
+  {
+   "name": "stool_3",
+   "kind": "bar",
+   "label": "Bar stool 3",
+   "x": 365,
+   "y": 534,
+   "flip": true,
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     445,
+     818
+    ],
+    [
+     445,
+     580
+    ],
+    [
+     365,
+     580
+    ]
+   ]
+  },
+  {
+   "name": "stool_4",
+   "kind": "bar",
+   "label": "Bar stool 4",
+   "x": 349,
+   "y": 579,
+   "flip": true,
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     445,
+     818
+    ],
+    [
+     445,
+     625
+    ],
+    [
+     349,
+     625
+    ]
+   ]
+  },
+  {
+   "name": "stool_5",
+   "kind": "bar",
+   "label": "Bar stool 5",
+   "x": 336,
+   "y": 627,
+   "flip": true,
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     445,
+     818
+    ],
+    [
+     445,
+     673
+    ],
+    [
+     336,
+     673
+    ]
+   ]
+  },
+  {
+   "name": "stool_6",
+   "kind": "bar",
+   "label": "Bar stool 6",
+   "x": 322,
+   "y": 675,
+   "flip": true,
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     445,
+     818
+    ],
+    [
+     445,
+     721
+    ],
+    [
+     322,
+     721
+    ]
+   ]
+  },
+  {
+   "name": "sofa_back_left",
+   "kind": "booth",
+   "label": "Fire pit, back sofa left",
+   "x": 1258,
+   "y": 490,
+   "pose": "front",
+   "clip": 532,
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     1195,
+     818
+    ],
+    [
+     1195,
+     532
+    ],
+    [
+     1258,
+     532
+    ]
+   ],
+   "chat": "firepit"
+  },
+  {
+   "name": "sofa_back_right",
+   "kind": "booth",
+   "label": "Fire pit, back sofa right",
+   "x": 1445,
+   "y": 490,
+   "pose": "front",
+   "clip": 532,
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     1195,
+     818
+    ],
+    [
+     1195,
+     532
+    ],
+    [
+     1445,
+     532
+    ]
+   ],
+   "chat": "firepit"
+  },
+  {
+   "name": "sofa_side_top",
+   "kind": "booth",
+   "label": "Fire pit, side sofa",
+   "x": 1522,
+   "y": 526,
+   "flip": true,
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     1590,
+     818
+    ],
+    [
+     1590,
+     572
+    ],
+    [
+     1522,
+     572
+    ]
+   ],
+   "chat": "firepit"
+  },
+  {
+   "name": "sofa_side_low",
+   "kind": "booth",
+   "label": "Fire pit, side sofa",
+   "x": 1548,
+   "y": 604,
+   "flip": true,
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     1590,
+     818
+    ],
+    [
+     1590,
+     650
+    ],
+    [
+     1548,
+     650
+    ]
+   ],
+   "chat": "firepit"
+  },
+  {
+   "name": "chair_left",
+   "kind": "booth",
+   "label": "Fire pit, left armchair",
+   "x": 1292,
+   "y": 668,
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     1292,
+     818
+    ],
+    [
+     1292,
+     714
+    ]
+   ],
+   "chat": "firepit"
+  },
+  {
+   "name": "chair_right",
+   "kind": "booth",
+   "label": "Fire pit, right armchair",
+   "x": 1460,
+   "y": 668,
+   "flip": true,
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     1460,
+     818
+    ],
+    [
+     1460,
+     714
+    ]
+   ],
+   "chat": "firepit"
+  },
+  {
+   "name": "balcony_left",
+   "kind": "balcony",
+   "label": "The Balcony, left chair",
+   "x": 1262,
+   "y": 362,
+   "table": "balcony",
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     1195,
+     826
+    ],
+    [
+     1195,
+     430
+    ],
+    [
+     1405,
+     430
+    ],
+    [
+     1405,
+     408
+    ],
+    [
+     1262,
+     408
+    ]
+   ]
+  },
+  {
+   "name": "balcony_right",
+   "kind": "balcony",
+   "label": "The Balcony, right chair",
+   "x": 1392,
+   "y": 362,
+   "table": "balcony",
+   "flip": true,
+   "path": [
+    [
+     838,
+     902
+    ],
+    [
+     1195,
+     826
+    ],
+    [
+     1195,
+     430
+    ],
+    [
+     1405,
+     430
+    ],
+    [
+     1405,
+     408
+    ],
+    [
+     1392,
+     408
+    ]
+   ]
+  }
+ ],
+ "glints": [],
+ "rooms": [
+  [
+   "bar",
+   "Bar"
+  ],
+  [
+   "floor",
+   "The Floor"
+  ],
+  [
+   "spot_left",
+   "Left Spot"
+  ],
+  [
+   "spot_right",
+   "Right Spot"
+  ],
+  [
+   "firepit",
+   "Fire Pit"
+  ],
+  [
+   "balcony",
+   "The Balcony"
+  ]
+ ],
+ "deck": {
+  "look": "dj_deck",
+  "x": 868,
+  "y": 526,
+  "idle": 0,
+  "smile": 5,
+  "playing": [
+   2,
+   3,
+   4
+  ]
+ },
+ "doorman": {
+  "look": "doorman_modern",
+  "route": [
+   [
+    792,
+    826,
+    [
+     [
+      "read",
+      9
+     ],
+     [
+      "stand",
+      2
+     ],
+     [
+      "ledger",
+      5
+     ],
+     [
+      "stand",
+      1.5
+     ],
+     [
+      "tip",
+      1.6
+     ],
+     [
+      "stand",
+      2
+     ]
+    ]
+   ],
+   [
+    445,
+    826
+   ],
+   [
+    445,
+    668,
+    [
+     [
+      "read",
+      3
+     ]
+    ]
+   ],
+   [
+    1195,
+    668,
+    [
+     [
+      "ledger",
+      3
+     ]
+    ]
+   ],
+   [
+    1195,
+    826
+   ]
+  ]
+ },
+ "maxBubbles": 6,
+ "areas": [
+  [
+   "bar",
+   50,
+   380,
+   412,
+   790
+  ],
+  [
+   "spot_left",
+   495,
+   290,
+   660,
+   470
+  ],
+  [
+   "spot_right",
+   1005,
+   290,
+   1150,
+   470
+  ],
+  [
+   "floor",
+   430,
+   540,
+   1200,
+   835
+  ]
+ ],
+ "bartender": {
+  "look": "bartender_modern",
+  "x": 205,
+  "y": 624,
+  "front": [
+   [
+    [
+     75,
+     616
+    ],
+    [
+     205,
+     612
+    ],
+    [
+     218,
+     586
+    ],
+    [
+     232,
+     552
+    ],
+    [
+     246,
+     522
+    ],
+    [
+     270,
+     490
+    ],
+    [
+     300,
+     490
+    ],
+    [
+     300,
+     700
+    ],
+    [
+     75,
+     700
+    ]
+   ],
+   [
+    [
+     124,
+     572
+    ],
+    [
+     127,
+     548
+    ],
+    [
+     142,
+     532
+    ],
+    [
+     156,
+     526
+    ],
+    [
+     160,
+     517
+    ],
+    [
+     164,
+     517
+    ],
+    [
+     168,
+     526
+    ],
+    [
+     184,
+     534
+    ],
+    [
+     196,
+     548
+    ],
+    [
+     199,
+     573
+    ]
+   ],
+   [
+    [
+     153,
+     572
+    ],
+    [
+     168,
+     572
+    ],
+    [
+     168,
+     626
+    ],
+    [
+     153,
+     626
+    ]
+   ],
+   [
+    [
+     223,
+     530
+    ],
+    [
+     238,
+     524
+    ],
+    [
+     244,
+     532
+    ],
+    [
+     245,
+     581
+    ],
+    [
+     224,
+     583
+    ]
+   ]
+  ]
+ },
+ "poses": {
+  "sf_vest": {
+   "stand": 0,
+   "walkA": 2,
+   "walkB": 2,
+   "sit": 3,
+   "clap": 3,
+   "front": 3
+  },
+  "sf_blazer": {
+   "stand": 0,
+   "walkA": 2,
+   "walkB": 2,
+   "sit": 3,
+   "clap": 3,
+   "front": 3
+  },
+  "sf_cap_fish": {
+   "stand": 1,
+   "walkA": 3,
+   "walkB": 3,
+   "sit": 4,
+   "clap": 4,
+   "front": 4
+  },
+  "sf_cap_picks": {
+   "stand": 1,
+   "walkA": 3,
+   "walkB": 3,
+   "sit": 4,
+   "clap": 4,
+   "front": 4
+  },
+  "sf_cap_ball": {
+   "stand": 1,
+   "walkA": 3,
+   "walkB": 3,
+   "sit": 4,
+   "clap": 4,
+   "front": 4
+  },
+  "sf_bomber": {
+   "stand": 1,
+   "walkA": 3,
+   "walkB": 3,
+   "sit": 4,
+   "clap": 4,
+   "front": 4
+  },
+  "sf_bomber_cap": {
+   "stand": 1,
+   "walkA": 3,
+   "walkB": 3,
+   "sit": 4,
+   "clap": 4,
+   "front": 4
+  }
+ },
+ "skins": 5
+}

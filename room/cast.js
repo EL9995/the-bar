@@ -15,7 +15,7 @@
   });
 
   // Add a new outfit here once build_sprites.py has cut its sheet.
-  const NAMES = ["qipao_green", "suit_pinstripe", "changshan_navy", "gown_plum", "bartender", "nora", "pianist", "doorman", "doorman_fb", "doorman_side", "drummer"];
+  const NAMES = ["qipao_green", "suit_pinstripe", "changshan_navy", "gown_plum", "bartender", "nora", "pianist", "doorman", "doorman_fb", "doorman_side", "drummer", "nora_lofi", "dj_deck", "doorman_modern", "doorman_modern_side", "doorman_modern_fb", "bartender_modern", "sf_vest", "sf_blazer", "sf_cap_fish", "sf_cap_picks", "sf_cap_ball", "sf_bomber", "sf_bomber_cap"];
   const looks = Object.fromEntries(await Promise.all(NAMES.map(async (name) => {
     const [info, sheet] = await Promise.all([
       fetch(`art/sprites/${name}.json`).then((r) => r.json()),
@@ -24,7 +24,7 @@
     return [name, { info, sheet }];
   })));
   // Extra walking sheets, picked up as soon as build_sprites.py has cut them.
-  await Promise.all(["qipao_green", "suit_pinstripe", "changshan_navy", "gown_plum"].flatMap((look) => ["_fb", "_side"].map(async (kind) => {
+  await Promise.all(["qipao_green", "suit_pinstripe", "changshan_navy", "gown_plum", "sf_vest", "sf_blazer", "sf_cap_fish", "sf_cap_picks", "sf_cap_ball", "sf_bomber", "sf_bomber_cap"].flatMap((look) => ["_fb", "_side"].map(async (kind) => {
     const name = look + kind;
     const res = await fetch(`art/sprites/${name}.json`).catch(() => null);
     if (res && res.ok) looks[name] = { info: await res.json(), sheet: await loadImage(`art/sprites/${name}.png`) };
@@ -33,6 +33,12 @@
   const room = await fetch("room.json").then((r) => r.json());
   const seats = Object.fromEntries(room.seats.map((s) => [s.name, s]));
   const lampOf = Object.fromEntries(room.lights.map((l) => [l.name, l]));
+  // Skin tones (build_skins.py): same frames as the base sheet, only the pixels differ.
+  await Promise.all(Object.keys(room.poses || {}).flatMap((look) => ["", "_side", "_fb"].filter((kind) => looks[look + kind]).flatMap((kind) =>
+    Array.from({ length: room.skins || 0 }, async (_, i) => {
+      const name = `${look}_s${i + 1}`;
+      looks[name + kind] = { info: looks[look + kind].info, sheet: await loadImage(`art/sprites/${name}${kind}.png`) };
+    }))));
 
   // Where the hips are inside each pose, as a share of the frame.
   const HIP = { sit: [0.3, 0.68], clap: [0.3, 0.68], front: [0.5, 0.66] };
@@ -50,7 +56,9 @@
   function drawFrame(ctx, look, pose, footX, footY, flip, hipAnchor, clipY) {
     const { info, sheet } = looks[look];
     const S = info.scale;
-    const f = info.frames[POSE[pose]];
+    // A look drawn with a different set of poses says so here; everyone else uses the standard order.
+    const own = room.poses && room.poses[look.replace(/_s\d$/, "")];
+    const f = info.frames[typeof pose === "number" ? pose : own && pose in own ? own[pose] : POSE[pose]];
     const w = f.w * S, h = f.h * S;
     let x, y;
     if (hipAnchor) {
@@ -93,7 +101,7 @@
     const step = Math.floor(t * 6);
     const dx = pose === "polish" ? (Math.floor(t * 3) % 2) * 3 : 0;
     const dy = pose === "shake" ? (step % 2) * 3 : 0;
-    drawFrame(ctx, "bartender", pose, room.bartender.x + dx, room.bartender.y + dy, false, false);
+    drawFrame(ctx, room.bartender.look || "bartender", pose, room.bartender.x + dx, room.bartender.y + dy, false, false);
     drawInFront(ctx, room.bartender.front);
   }
 
@@ -128,8 +136,26 @@
   const SET = [["sing", 6], ["idle", 0.7], ["sing", 2.5], ["high", 1.8]];
   const SET_LENGTH = SET.reduce((sum, [, secs]) => sum + secs, 0);
 
+  // A deck that plays along: its screen moves while music runs and rests when it stops.
+  function drawDeck(ctx, t, d) {
+    let frame = d.idle;
+    if (!audio.paused) {
+      const beat = Math.floor(t * 3);
+      const pick = Math.abs(Math.sin(beat * 9.17) * 43758.5453) % 1;
+      frame = pick > 0.96 ? d.smile : d.playing[beat % d.playing.length];
+    }
+    drawFrame(ctx, d.look, frame, d.x, d.y, false, false);
+  }
+
+  // A scene with its own NoRA names her sheet, its poses and how her set runs.
+  function drawSceneNora(ctx, t, n) {
+    const name = !audio.paused ? poseAt(n.set, t) : "idle";
+    drawFrame(ctx, n.look, n.frames[name], n.x, n.y, false, false);
+  }
+
   function drawNora(ctx, t) {
     const n = room.nora;
+    if (n.look) return drawSceneNora(ctx, t, n);
     const [px, py, pw, ph, shift] = n.plate;
     ctx.drawImage(base, px + shift, py, pw, ph, px, py, pw, ph);
     let pose = "idle";
@@ -177,10 +203,11 @@
   // Mr. Wen's rounds: wait at the door, then walk the aisles, stopping along the way.
   // Each stop in room.json is [x, y, optional list of [pose, seconds]].
   const SPEED = 85;
+  const wenLook = (room.doorman && room.doorman.look) || "doorman";
   const wenAt = +params.get("wenAt") || 0;   // jump ahead in the round, for tuning
   const legs = [];
   {
-    const route = room.doorman.route;
+    const route = room.doorman ? room.doorman.route : [];
     let facingLeft = false;
     route.forEach(([x, y, pauses], i) => {
       for (const [pose, secs] of pauses || []) legs.push({ pose, secs, x, y });
@@ -205,13 +232,13 @@
     let at = (t + wenAt) % ROUND;
     for (const l of legs) {
       if (at >= l.secs) { at -= l.secs; continue; }
-      if (!l.walk) return { look: "doorman", pose: l.pose, x: l.x, y: l.y, flip: false };
+      if (!l.walk) return { look: wenLook, pose: l.pose, x: l.x, y: l.y, flip: false };
       const k = at / l.secs;
       const cadence = Math.floor(t * 6);   // three steps a second, whichever way they're headed
       const x = l.x + (l.nx - l.x) * k, y = l.y + (l.ny - l.y) * k;
-      return { ...walkFrame("doorman", l.nx - l.x, l.ny - l.y, cadence, l.flip), x, y };
+      return { ...walkFrame(wenLook, l.nx - l.x, l.ny - l.y, cadence, l.flip), x, y };
     }
-    return { look: "doorman", pose: "stand", x: legs[0].x, y: legs[0].y, flip: false };
+    return { look: wenLook, pose: "stand", x: legs[0].x, y: legs[0].y, flip: false };
   }
 
   // ---- guests -----------------------------------------------------------------
@@ -248,7 +275,7 @@
     const walk = pathLength(seat.path);
     const arrived = g.age >= walk;
     guests.set(g.id, {
-      ...g, s: seat, n: guests.size, walk, clapForever,
+      ...g, look: g.skin ? `${g.look}_s${g.skin}` : g.look, s: seat, n: guests.size, walk, clapForever,
       leaving: null,
       started: now - g.age,
       tagUntil: arrived ? now : now + (walk - g.age) + 8,
@@ -322,6 +349,13 @@
       const inbound = walking(g.s.path, t - g.started);
       if (inbound) return inbound;
     }
+    if (g.s.pose === "stand") {
+      // On an open floor: on their feet, bouncing a little off the beat from each other while music plays.
+      const clapping = g.clapForever || g.clapUntil > t;
+      const dy = !audio.paused && (cadence + g.n * 3) % 4 < 2 ? 3 : clapping && cadence % 2 ? 3 : 0;
+      g.at = { x: g.s.x, y: g.s.y - 178 };
+      return { feetY: g.s.y, draw: (ctx) => drawFrame(ctx, g.look, "stand", g.s.x, g.s.y - dy, false, false) };
+    }
     const front = g.s.pose === "front";
     const clapping = g.clapForever || g.clapUntil > t;
     const pose = front ? "front" : clapping ? clapPose(t, g.n) : "sit";
@@ -340,13 +374,18 @@
   window.barCast = (ctx, t) => {
     now = t;
     ctx.globalCompositeOperation = "source-over";
-    drawPianist(ctx, t);
-    drawDrummer(ctx, t);
-    drawNora(ctx, t);
-    drawBartender(ctx, t);
+    // Only the staff this scene actually has.
+    if (room.pianist) drawPianist(ctx, t);
+    if (room.drummer) drawDrummer(ctx, t);
+    if (room.nora) drawNora(ctx, t);
+    if (room.deck) drawDeck(ctx, t, room.deck);
+    if (room.bartender) drawBartender(ctx, t);
     // Back to front, so whoever is nearer the camera draws last.
-    const wen = doormanNow(t);
-    const items = [{ feetY: wen.y, draw: (c) => drawFrame(c, wen.look, wen.pose, wen.x, wen.y, wen.flip, false) }];
+    const items = [];
+    if (room.doorman) {
+      const wen = doormanNow(t);
+      items.push({ feetY: wen.y, draw: (c) => drawFrame(c, wen.look, wen.pose, wen.x, wen.y, wen.flip, false) });
+    }
     for (const g of [...guests.values()]) {
       const item = guestItem(g, t);
       if (item) items.push(item);
@@ -415,10 +454,15 @@
     });
 
     const talkers = [];
-    if (noraSays && noraSaysUntil > t) talkers.push({ text: noraSays, x: 842, bottom: 150 });
-    if (barSays && barSaysUntil > t) talkers.push({ text: barSays, x: room.bartender.x, bottom: room.bartender.y - 170 });
+    if (noraSays && noraSaysUntil > t) talkers.push({ text: noraSays, x: room.nora && room.nora.bubble ? room.nora.bubble[0] : 842, bottom: room.nora && room.nora.bubble ? room.nora.bubble[1] : 150 });
+    if (room.bartender && barSays && barSaysUntil > t) talkers.push({ text: barSays, x: room.bartender.x, bottom: room.bartender.y - 170 });
     for (const { g, spot } of tags) {
-      if (g.says && g.saysUntil > t) talkers.push({ text: g.says.length > 160 ? g.says.slice(0, 157) + "..." : g.says, x: spot.left + spot.w / 2, bottom: spot.top - 6 });
+      if (g.says && g.saysUntil > t) talkers.push({ until: g.saysUntil, text: g.says.length > 160 ? g.says.slice(0, 157) + "..." : g.says, x: spot.left + spot.w / 2, bottom: spot.top - 6 });
+    }
+    // In a packed room only the newest few get a bubble; the sidebar has everyone.
+    if (room.maxBubbles && talkers.length > room.maxBubbles) {
+      talkers.sort((a, b) => (b.until || Infinity) - (a.until || Infinity));
+      talkers.length = room.maxBubbles;
     }
     const placed = talkers.map((talker) => {
       const b = bubbleFor(ctx, talker.text);
@@ -456,9 +500,11 @@
     for (const [name, [cx, cy, rx, ry]] of Object.entries(room.tabletops)) {
       // Wide enough to take in the chairs or the booth around the table.
       const reachX = name.startsWith("booth") ? rx + 75 : rx + 62, reachY = ry + 60;
-      if (((x - cx) / reachX) ** 2 + ((y - cy) / reachY) ** 2 <= 1) return name;
+      if (((x - cx) / reachX) ** 2 + ((y - cy) / reachY) ** 2 <= 1) return (room.chatOf && room.chatOf[name]) || name;
     }
-    if (x > 100 && x < 395 && y > 380 && y < 800) return "bar";
+    for (const [name, left, top, right, bottom] of room.areas || [["bar", 100, 380, 395, 800]]) {
+      if (x > left && x < right && y > top && y < bottom) return name;
+    }
     return null;
   }
   canvas.addEventListener("mousemove", (e) => { canvas.style.cursor = tableAt(e) ? "pointer" : ""; });
