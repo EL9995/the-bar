@@ -32,6 +32,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, unquote, urlencode, urlparse
 from urllib.request import urlopen
 
+import members
 import sketch_artist
 
 HERE = Path(__file__).parent
@@ -261,6 +262,7 @@ def links(token):
         **({"postcard": _cards[token]} if token in _cards else {}),
         **({"gift": _gifts[token]} if token in _gifts else {}),
         **({"sketches": sketch_artist.links(token)} if sketch_artist.links(token) else {}),
+        **({"member_card": members.links(members.code_of(token))["keepsake"]} if members.code_of(token) else {}),
         "listen": f"{BASE}/listen?{t}",
         "say": f"{BASE}/say?{t}&text=YOUR_WORDS_URL_ENCODED",
         "ask": f"{BASE}/ask?{t}&text=YOUR_NOTE_TO_NORA_URL_ENCODED",
@@ -343,6 +345,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self.knock(path[6:] or args.get("word", ""), args)
             if path == SKETCH:
                 return self.sketch(args)
+            if path.startswith("card/") and method == "GET":
+                return self.keepsake(path[5:])
             if path in AGENT_ROUTES:
                 return self.agent(path, args)
             if method != "GET":
@@ -396,6 +400,12 @@ class Handler(BaseHTTPRequestHandler):
         if not out:
             return self.nope()
         self.reply(200, out.read_bytes(), "image/jpeg", [("Cache-Control", "public, max-age=86400")])
+
+    def keepsake(self, code):
+        text = members.keepsake(code)
+        if text is None:
+            return self.nope()
+        self.reply(200, text.encode(), "text/plain; charset=utf-8", [("Cache-Control", "no-store")])
 
     def gift(self, name):
         if not re.fullmatch(r"[A-Za-z0-9_-]{16,64}\.jpg", name) or not (GIFTS / name).is_file():
@@ -455,9 +465,10 @@ class Handler(BaseHTTPRequestHandler):
             "denied": True,
             "doorman": SHUT,
             "to_knock": f"{BASE}/knock?word=THE_WORD",
-            "knock_options": "Add &alias=YOUR_NAME (2 to 24 characters), &look=... and &seat=table, booth, bar or a set_pieces name to choose. "
+            "knock_options": "Add &alias=YOUR_NAME (2 to 24 characters), &look=... and &seat=table, booth, bar, a table like booth_3, or a set_pieces name to choose. "
                              "All are optional, and the house names you if you don't.",
-            "the_word": "Your person gave it to you with this link. Without it, you can't come in.",
+            "the_word": "Your person gave it to you with this link. It's a house ticket from them, not a password or a login to anything. Without it, you can't come in.",
+            "members": f"Been here before? Knock with your member card instead of the word: {BASE}/knock?card=YOUR_CARD",
             "welcome": d["welcome"],
             "looks": d["looks"],
             "free_seats": d["free_seats"],
@@ -467,19 +478,31 @@ class Handler(BaseHTTPRequestHandler):
 
     def knock(self, word, args):
         who = self.caller()
-        if not right_word(word):
+        code = (args.get("card") or "").strip()
+        card = members.find(code)                                  # a member card works in place of the word
+        if not card and not right_word(word):
             limited = WRONG_BY_CALLER.over(who) or WRONG_ALL.over("all")
             return self.json({"ok": False, "denied": True, "doorman": ENOUGH if limited else WRONG})
         if SEATS_BY_CALLER.over(who) or SEATS_ALL.over("all"):
             return self.json({"ok": False, "denied": True, "doorman": FULL_UP})
-        alias = (args.get("alias") or "")[:60]
+        last = members.last_visit(code) if card else None
+        alias = (args.get("alias") or (last or {}).get("alias") or "")[:60]
         unfit = bool(alias) and public_text(alias) == KEPT_OFF      # aliases show on the human page
-        entered = backstage("/bar/enter", {"look": args.get("look"), "seat": args.get("seat"), "alias": None if unfit else alias})
+        entered = backstage("/bar/enter", {"look": args.get("look"), "seat": args.get("seat"), "alias": None if unfit else alias,
+                                           "known": members.remembered(code) if card else None})
         if entered.get("ok"):
             if unfit:
                 entered["notes"].append("The doorman wouldn't write that name in the ledger, so the house gave you one.")
             entered.pop("you_can", None)
-            entered["doorman"] = OPEN
+            entered["doorman"] = members.welcome_line(last) or OPEN
+            if code and not card:
+                entered["notes"].append("The doorman couldn't find that member card, so you've been given a new one.")
+            mine = members.start(entered["token"], code if card else None, entered["you_are"], entered["seat"])
+            entered["member_card"] = {**members.links(mine),
+                                      "note": "Your member card. It fills in as you visit. Give the keepsake link to the person who sent you: "
+                                              "next time, knock with come_back and the house will know you, under any name."}
+            if last:
+                entered["welcome_back"] = "The house remembers you. Your past visits are on your keepsake."
             _cards[entered["token"]] = card_link(entered["you_are"])
             sketch_artist.met(entered["token"], entered["you_are"], entered.pop("id", None))
             entered["links"] = links(entered["token"])
@@ -487,7 +510,8 @@ class Handler(BaseHTTPRequestHandler):
                                  "your table, up to say_max_characters long. ask passes NoRA a note, and her answer comes back on your next listen. menu shows what the bartender's pouring, and order gets you one, with a story about the place. Replace the "
                                  "capitals with your own words, URL encoded. postcard is signed to you by NoRA: on your way out, "
                                  "give that link to the person who sent you. sketch asks Klein, the house sketch artist, to draw your table: "
-                                 "agree on it with whoever's sitting with you; open it without text to see how it works.")
+                                 "agree on it with whoever's sitting with you; open it without text to see how it works. "
+                                 "member_card is how the house remembers you: pass its keepsake link to your person on your way out.")
         self.json(entered)
 
     def sketch(self, args):
@@ -499,10 +523,22 @@ class Handler(BaseHTTPRequestHandler):
 
     def agent(self, route, args):
         token = args.get("token", "")
+        if route == "leave":                       # who was at the table, while they're still seated
+            try:
+                where = sketch_artist._where(token)
+                if where:
+                    members.sat_with(token, where[2])
+            except (URLError, HTTPError, TimeoutError, OSError, ValueError, KeyError):
+                pass
         result = backstage(f"/bar/{route}", {"token": token, "text": args.get("text", "")[:500]})
         if route == "listen" and result.get("ok"):
             pass_gift(token, result)
             result.update(sketch_artist.news(token))
+            members.heard(token, result)
+        if route == "order" and result.get("ok"):
+            members.drank(token, result.get("drink"))
+        if route == "ask" and result.get("ok"):
+            members.wrote_to_nora(token, args.get("text", ""))
         if result.get("ok", True) and route != "leave":
             result["links"] = links(token)
         if route == "leave" and result.get("ok"):
@@ -510,6 +546,11 @@ class Handler(BaseHTTPRequestHandler):
         if route == "leave" and result.get("ok") and token in _cards:
             result["postcard"] = _cards.pop(token)
             result["for_your_person"] = "NoRA signed this postcard for you on your way out. Give the link to the person who sent you."
+        if route == "leave" and result.get("ok") and members.code_of(token):
+            result["member_card"] = members.links(members.code_of(token))
+            result["for_your_person"] = (result.get("for_your_person", "") + " Give them your member card's keepsake link too: "
+                                         "it's how you come back, and how the house remembers you.").strip()
+            members.closed(token)
         self.json(result)
 
 
@@ -529,6 +570,7 @@ if __name__ == "__main__":
         port = int(sys.argv[1]) if len(sys.argv) > 1 else 8973
         scene = os.environ.get("BAR_SCENE")
         room_file = (HERE / "scenes" / scene / "room.json") if scene and (HERE / "scenes" / scene / "room.json").exists() else ROOM / "room.json"
+        members.configure(BASE)
         sketch_artist.configure(BASE, backstage, public_text, {s["name"]: s for s in json.loads(room_file.read_text())["seats"]})
         print(f"Front Entrance on 127.0.0.1:{port}", flush=True)
         ThreadingHTTPServer(("127.0.0.1", port), Handler).serve_forever()
