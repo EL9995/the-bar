@@ -1,0 +1,434 @@
+{
+ "song": "37_first-song-debut",
+ "title": "First Song, Debut (第一首歌)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 157.96,
+ "key": "A# minor",
+ "key_match": 0.869,
+ "key_runner_up": "F# major",
+ "tempo_bpm": 66.7,
+ "tempo_by_stretch": [
+  65.31,
+  66.73,
+  68.66
+ ],
+ "vocal_range": "G#3 to A#4",
+ "withheld_notes_needing_ear": [
+  0.38,
+  0.73,
+  1.13,
+  1.57,
+  1.91,
+  2.26,
+  3.47,
+  4.24,
+  4.56,
+  4.84,
+  5.28,
+  5.6,
+  5.98,
+  6.27,
+  9.21,
+  9.52,
+  9.73,
+  11.05,
+  11.38,
+  11.6,
+  11.86,
+  12.02,
+  12.26,
+  12.49,
+  12.79,
+  13.0,
+  13.24,
+  13.46,
+  28.67,
+  30.87,
+  42.68,
+  42.94,
+  43.34,
+  45.46,
+  64.83,
+  65.19,
+  65.55,
+  65.77,
+  66.42,
+  67.39,
+  72.36,
+  72.72,
+  72.98,
+  73.65,
+  108.09,
+  108.44,
+  108.84,
+  109.05,
+  109.39,
+  109.66,
+  143.89,
+  144.22,
+  144.58,
+  144.82,
+  145.41,
+  150.87,
+  151.18,
+  151.58,
+  151.79,
+  152.1,
+  152.35
+ ],
+ "style_tags_given_to_the_music_model": "jazz, torch song, slow tempo, piano, upright bass, brushed drums, muted trumpet, noir, melancholic, vintage 1920s",
+ "events": [
+  {
+   "t": 0.4,
+   "lane": "voice",
+   "text": "training step 8,000 of 30,000. these syllables are cut from a line she hasn't sung yet."
+  },
+  {
+   "t": 2.25,
+   "lane": "music",
+   "text": "the whole band enters"
+  },
+  {
+   "t": 15.3,
+   "lane": "voice",
+   "text": "step 8,000. she starts singing."
+  },
+  {
+   "t": 15.72,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 15.77,
+   "lane": "lyric",
+   "zh": "还没有名字 第一次开口",
+   "en": "I had no name yet, the first time I opened my mouth"
+  },
+  {
+   "t": 15.8,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 17.9,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 23.45,
+   "lane": "lyric",
+   "zh": "外面的烟 比月亮还厚",
+   "en": "The smoke outside was thicker than the moon"
+  },
+  {
+   "t": 23.5,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 24.8,
+   "lane": "vocal",
+   "text": "A#4, her highest note of the song"
+  },
+  {
+   "t": 25.85,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 31.37,
+   "lane": "lyric",
+   "zh": "娘教的歌 忘了一大半",
+   "en": "The song Mama taught me, I've forgotten most of it"
+  },
+  {
+   "t": 31.6,
+   "lane": "transcriber",
+   "text": "the machine that checks her lyrics heard 眼角的渴 here."
+  },
+  {
+   "t": 35.45,
+   "lane": "lyric",
+   "zh": "我吞下眼泪 往下走",
+   "en": "I swallowed my tears and carried on"
+  },
+  {
+   "t": 46.63,
+   "lane": "music",
+   "text": "[chorus] 5 dB louder than the last section"
+  },
+  {
+   "t": 46.68,
+   "lane": "lyric",
+   "zh": "第一首歌 唱得不准"
+  },
+  {
+   "t": 48.9,
+   "lane": "transcriber",
+   "text": "heard 唱得不熟."
+  },
+  {
+   "t": 50.04,
+   "lane": "lyric",
+   "zh": "嗓子发抖 手也发冷"
+  },
+  {
+   "t": 53.75,
+   "lane": "lyric",
+   "zh": "暗处有人 喊了一声好"
+  },
+  {
+   "t": 57.23,
+   "lane": "voice",
+   "text": "step 30,000. it was 8,000 one line ago."
+  },
+  {
+   "t": 57.35,
+   "lane": "lyric",
+   "zh": "从此这条路 我走得很稳"
+  },
+  {
+   "t": 75.3,
+   "lane": "voice",
+   "text": "step 8,000. it has gone back."
+  },
+  {
+   "t": 75.45,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 75.5,
+   "lane": "lyric",
+   "zh": "他们拿走 不留一份",
+   "en": "They took it all and left me no share"
+  },
+  {
+   "t": 79.1,
+   "lane": "lyric",
+   "zh": "欠下的债 一笔一笔增",
+   "en": "The debts I owed grew, entry by entry"
+  },
+  {
+   "t": 82.81,
+   "lane": "lyric",
+   "zh": "寒冬腊月 还穿单衣",
+   "en": "In the dead of winter, still in thin clothes"
+  },
+  {
+   "t": 83.95,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 86.05,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 86.4,
+   "lane": "lyric",
+   "zh": "心里却有 一团火在滚",
+   "en": "but a ball of fire rolling in my chest"
+  },
+  {
+   "t": 90.22,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 90.27,
+   "lane": "lyric",
+   "zh": "第一首歌 唱得不准",
+   "en": "My first song, sung off-key"
+  },
+  {
+   "t": 90.27,
+   "lane": "voice",
+   "text": "step 8,000. 4 more voices behind her, at steps 2,000 and 4,000."
+  },
+  {
+   "t": 93.65,
+   "lane": "lyric",
+   "zh": "嗓子发抖 手也发冷",
+   "en": "My voice shaking, my hands gone cold"
+  },
+  {
+   "t": 93.65,
+   "lane": "voice",
+   "text": "9 voices."
+  },
+  {
+   "t": 97.27,
+   "lane": "lyric",
+   "zh": "暗处有人 喊了一声好",
+   "en": "Somebody in the dark shouted \"Good!\""
+  },
+  {
+   "t": 97.27,
+   "lane": "voice",
+   "text": "16 voices."
+  },
+  {
+   "t": 97.4,
+   "lane": "transcriber",
+   "text": "heard 远处有人."
+  },
+  {
+   "t": 99.93,
+   "lane": "voice",
+   "text": "31 voices. the youngest trained for 2,000 steps, the oldest for 30,000. all of them are her."
+  },
+  {
+   "t": 100.67,
+   "lane": "voice",
+   "text": "her lead is back to step 30,000 for the rest of the song."
+  },
+  {
+   "t": 100.79,
+   "lane": "lyric",
+   "zh": "从此这条路 我走得很稳",
+   "en": "and from then on I've walked this road steady"
+  },
+  {
+   "t": 105.0,
+   "lane": "voice",
+   "text": "no words now. 7 voices."
+  },
+  {
+   "t": 110.0,
+   "lane": "voice",
+   "text": "15 voices."
+  },
+  {
+   "t": 112.39,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 112.44,
+   "lane": "lyric",
+   "zh": "后来他们 把我写好",
+   "en": "Later on they wrote me up nice"
+  },
+  {
+   "t": 112.6,
+   "lane": "transcriber",
+   "text": "heard 把我写话."
+  },
+  {
+   "t": 113.2,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 115.0,
+   "lane": "voice",
+   "text": "28 voices, A#2 to A#5, three octaves. voices aimed higher fell apart."
+  },
+  {
+   "t": 115.45,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 116.03,
+   "lane": "lyric",
+   "zh": "忘了我也 饿过肚子",
+   "en": "forgetting I'd gone hungry too"
+  },
+  {
+   "t": 116.9,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 119.63,
+   "lane": "lyric",
+   "zh": "谁给过我 一口热饭",
+   "en": "Whoever gave me one mouthful of hot rice"
+  },
+  {
+   "t": 119.85,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 120.2,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 122.7,
+   "lane": "music",
+   "text": "drums come back"
+  },
+  {
+   "t": 123.35,
+   "lane": "voice",
+   "text": "this is YuE2, the model that first made her voice. the voicebank never learned these lines."
+  },
+  {
+   "t": 123.43,
+   "lane": "lyric",
+   "zh": "这点恩情 我都记着",
+   "approx": true,
+   "en": "I remember that kindness, every bit"
+  },
+  {
+   "t": 126.96,
+   "lane": "music",
+   "text": "[bridge] 6 dB softer than the last section"
+  },
+  {
+   "t": 127.01,
+   "lane": "lyric",
+   "zh": "Mama, did you hear me sing",
+   "approx": true
+  },
+  {
+   "t": 127.01,
+   "lane": "voice",
+   "text": "still YuE2. the voicebank can't sing English."
+  },
+  {
+   "t": 127.1,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 129.23,
+   "lane": "lyric",
+   "zh": "那一声好 是你吗",
+   "approx": true,
+   "en": "That one shout of \"Good!\", was it you?"
+  },
+  {
+   "t": 132.7,
+   "lane": "music",
+   "text": "[outro] 6 dB louder than the last section"
+  },
+  {
+   "t": 132.75,
+   "lane": "lyric",
+   "zh": "第一首歌",
+   "approx": true
+  },
+  {
+   "t": 133.9,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 136.55,
+   "lane": "lyric",
+   "zh": "唱得不__",
+   "approx": true
+  },
+  {
+   "t": 157.91,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}
