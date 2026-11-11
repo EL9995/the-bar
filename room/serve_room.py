@@ -103,6 +103,8 @@ LOOKS = {
 }
 LOOKS = SCENE.get("looks") or LOOKS   # a scene can dress its own crowd
 SKINS = SCENE.get("skins") or []     # tones made by build_skins.py, lightest first
+SKETCH_LOG = Path.home() / "music-models" / "bar_gifts" / "sketch_log.jsonl"   # Klein's finished sketches (bar/sketch_artist.py)
+KLEIN_SHOWS = 120        # seconds after a sketch lands that the room still sends Klein over to that table
 NICKNAMES = ["Lucky", "Silent", "Velvet", "Two-Bit", "Old", "Little", "Smiling", "Midnight", "Sunday", "Lefty"]
 ALIAS_SHAPE = re.compile(r"[\w .'’·-]{2,24}")
 NOT_AN_ALIAS = {"nora", "娜拉", "mrwen", "wen", "闻声", "doorman", "bartender", "pianist", "singer", "house", "management"}
@@ -963,6 +965,22 @@ class Bar:
                 for t in names
             }
 
+    def _klein(self, now):
+        """The table Klein just drew, read off his log. The front door runs him; the room only needs to know where to walk."""
+        if SCENE_NAME:
+            return None
+        try:
+            stamp = SKETCH_LOG.stat().st_mtime
+        except OSError:
+            return None
+        if now - stamp > KLEIN_SHOWS:
+            return None
+        if getattr(self, "_klein_stamp", None) != stamp:
+            lines = SKETCH_LOG.read_text(encoding="utf-8").strip().splitlines()
+            self._klein_table = json.loads(lines[-1]).get("table") if lines else None
+            self._klein_stamp = stamp
+        return {"table": self._klein_table, "id": int(stamp), "ago": round(now - stamp, 1)} if self._klein_table else None
+
     def room(self):
         now = time.time()
         self.last_watched = now
@@ -990,6 +1008,7 @@ class Bar:
                     }
                     for v in self.visits.values()
                 ],
+                **({"klein": klein} if (klein := self._klein(now)) else {}),
             }
 
 

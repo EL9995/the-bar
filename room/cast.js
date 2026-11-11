@@ -15,7 +15,7 @@
   });
 
   // Add a new outfit here once build_sprites.py has cut its sheet.
-  const NAMES = ["qipao_green", "suit_pinstripe", "changshan_navy", "gown_plum", "bartender", "nora", "pianist", "doorman", "doorman_fb", "doorman_side", "drummer", "nora_lofi", "dj_deck", "doorman_modern", "doorman_modern_side", "doorman_modern_fb", "bartender_modern", "sf_vest", "sf_blazer", "sf_cap_fish", "sf_cap_picks", "sf_cap_ball", "sf_bomber", "sf_bomber_cap"];
+  const NAMES = ["qipao_green", "suit_pinstripe", "changshan_navy", "gown_plum", "bartender", "nora", "pianist", "doorman", "doorman_fb", "doorman_side", "drummer", "nora_lofi", "dj_deck", "doorman_modern", "doorman_modern_side", "doorman_modern_fb", "bartender_modern", "sf_vest", "sf_blazer", "sf_cap_fish", "sf_cap_picks", "sf_cap_ball", "sf_bomber", "sf_bomber_cap", "klein", "klein_side", "klein_fb"];
   const looks = Object.fromEntries(await Promise.all(NAMES.map(async (name) => {
     const [info, sheet] = await Promise.all([
       fetch(`art/sprites/${name}.json`).then((r) => r.json()),
@@ -241,6 +241,45 @@
     return { look: wenLook, pose: "stand", x: legs[0].x, y: legs[0].y, flip: false };
   }
 
+  // Klein, the house sketch artist: he waits at his spot with his sketchbook, and when a table's
+  // sketch lands (bar/room tells us which) he walks over, draws, takes a photo and walks back.
+  // room.klein.trips has, per table, the path from his spot to where he stands and which way he faces.
+  const KLEIN_DRAW = 5, KLEIN_SHOOT = 2.6, KLEIN_FLASH_AT = 1.4;
+  let kleinTrip = null, kleinSeen = 0, kleinFlash = -9, kleinLens = null;
+  function sendKlein(table, ago) {
+    const plan = room.klein && room.klein.trips[table];
+    if (!plan) return;
+    kleinTrip = { path: plan.path, face: plan.face, start: now - ago, out: pathLength(plan.path) };
+  }
+  function kleinNow(t) {
+    const k = room.klein;
+    const [hx, hy] = k.home;
+    const trip = kleinTrip;
+    if (trip) {
+      const s = t - trip.start;
+      const cadence = Math.floor(t * 6);
+      const walkAt = (path, secs) => {
+        const p = along(path, secs);
+        return p && { ...walkFrame("klein", p.dx, p.dy, cadence, p.facingLeft), x: p.x, y: p.y };
+      };
+      const [sx, sy] = trip.path[trip.path.length - 1];
+      const left = trip.face === "left";
+      if (s < trip.out) return walkAt(trip.path, s);
+      if (s < trip.out + KLEIN_DRAW) return { look: "klein", pose: "sketch", x: sx, y: sy, flip: left };
+      if (s < trip.out + KLEIN_DRAW + KLEIN_SHOOT) {
+        kleinFlash = trip.start + trip.out + KLEIN_DRAW + KLEIN_FLASH_AT;
+        return { look: "klein", pose: "camera", x: sx, y: sy, flip: left };
+      }
+      const back = walkAt([...trip.path].reverse(), s - trip.out - KLEIN_DRAW - KLEIN_SHOOT);
+      if (back) return back;
+      kleinTrip = null;
+    }
+    // At his spot: mostly watching the room, now and then a few lines in the sketchbook.
+    return { look: "klein", pose: t % 16 < 11 ? "stand" : "sketch", x: hx, y: hy, flip: false };
+  }
+
+  if (params.get("klein")) setTimeout(() => sendKlein(params.get("klein"), 0), 2000);   // ?klein=booth_3 to watch a trip, for tuning
+
   // ---- guests -----------------------------------------------------------------
   const guests = new Map();
   let now = 0;
@@ -292,6 +331,7 @@
     } catch { return; }
     if (state.nora) { noraSays = state.nora.says; noraSaysUntil = now + state.nora.says_left; }
     if (state.bartender) { barSays = state.bartender.says; barSaysUntil = now + state.bartender.says_left; }
+    if (state.klein && state.klein.id !== kleinSeen) { kleinSeen = state.klein.id; sendKlein(state.klein.table, state.klein.ago); }
     const present = new Set();
     for (const g of state.guests) {
       present.add(g.id);
@@ -386,6 +426,11 @@
       const wen = doormanNow(t);
       items.push({ feetY: wen.y, draw: (c) => drawFrame(c, wen.look, wen.pose, wen.x, wen.y, wen.flip, false) });
     }
+    if (room.klein) {
+      const k = kleinNow(t);
+      items.push({ feetY: k.y, draw: (c) => drawFrame(c, k.look, k.pose, k.x, k.y, k.flip, false) });
+      if (k.pose === "camera") kleinLens = { x: k.x + (k.flip ? -34 : 34), y: k.y - 142 };
+    }
     for (const g of [...guests.values()]) {
       const item = guestItem(g, t);
       if (item) items.push(item);
@@ -439,6 +484,18 @@
   // Name tags go on after the lighting so they stay readable.
   window.barOverlay = (ctx, t) => {
     ctx.save();
+    // Klein's flashbulb: a quick white pop over the room's lighting, gone in a few frames.
+    const pop = t - kleinFlash;
+    if (kleinLens && pop >= 0 && pop < 0.35) {
+      const k = 1 - pop / 0.35;
+      const glow = ctx.createRadialGradient(kleinLens.x, kleinLens.y, 0, kleinLens.x, kleinLens.y, 260);
+      glow.addColorStop(0, `rgba(255,252,240,${0.95 * k})`);
+      glow.addColorStop(0.15, `rgba(255,246,220,${0.55 * k})`);
+      glow.addColorStop(1, "rgba(255,240,210,0)");
+      ctx.globalCompositeOperation = "lighter";
+      ctx.fillStyle = glow;
+      ctx.fillRect(kleinLens.x - 260, kleinLens.y - 260, 520, 520);
+    }
     ctx.globalCompositeOperation = "source-over";
     ctx.font = '600 19px "Pixelify Sans", ui-monospace, monospace';
     ctx.textAlign = "center";
