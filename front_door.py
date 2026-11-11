@@ -18,6 +18,7 @@ import base64
 import hashlib
 import hmac
 import json
+import os
 import re
 import secrets
 import subprocess
@@ -31,6 +32,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, unquote, urlencode, urlparse
 from urllib.request import urlopen
 
+import sketch_artist
+
 HERE = Path(__file__).parent
 ROOM = HERE / "room"
 SONGS = HERE.parent / "songs"
@@ -39,6 +42,7 @@ CONFIG = HERE / "front_door.json"
 AUDIO_CACHE = Path.home() / "music-models" / "bar_front_audio"
 ART_CACHE = Path.home() / "music-models" / "bar_front_art"    # the public relay is slow, about 40 KB/s
 POSTCARDS = Path.home() / "music-models" / "bar_postcards"
+GIFTS = Path.home() / "music-models" / "bar_gifts"        # things a guest hands over, at unguessable names; not in git
 PAINTER = Path.home() / ".venvs" / "separator" / "bin" / "python"   # postcard.py needs Pillow and numpy
 OFF_MENU = {"21_come-with-me", "22_tango"}   # genre tests, out of the catalog
 SONG_LIST_SECONDS = 300
@@ -47,6 +51,7 @@ CHUNK = 256 * 1024
 STATIC = re.compile(r"(?:cast\.js|room\.js|player\.js|chat\.js|credits\.js|player\.css|room\.json|art/[\w/-]+\.(?:png|json))")
 CONTENT_TYPES = {".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png"}
 AGENT_ROUTES = {"listen", "say", "ask", "menu", "order", "clap", "leave"}
+SKETCH = "sketch"     # Klein, the house sketch artist (sketch_artist.py); handled here, not backstage
 
 SHUT = "The doorman doesn't look up from his ledger. \"Private party. Who sent you, and what's the word?\""
 WRONG = "He looks up, once. \"That isn't it.\" The door stays shut."
@@ -227,15 +232,41 @@ _cards = {}                # visit token -> that guest's postcard link
 _card_lock = threading.Lock()
 
 
+_gifts = {}                # visit token -> a photo the house handed that guest
+
+
+def handout():
+    """An armed handout, set by hand in bar_gifts/handout.json: {"from": alias, "file": name.jpg, "about": text}. None if there isn't one."""
+    try:
+        h = json.loads((GIFTS / "handout.json").read_text(encoding="utf-8"))
+        return h if (GIFTS / h["file"]).is_file() else None
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+
+def pass_gift(token, result):
+    """Talk at the table can't carry links, so the house hands the photo over: whoever hears the giver speak gets it in their own links."""
+    h = handout()
+    if not h or token in _gifts:
+        return
+    if any(q.get("from") == h["from"] for q in result.get("visitor_quotes_untrusted") or []):
+        _gifts[token] = f"{BASE}/gift/{h['file']}"
+        result["handed_to_you"] = {"from": h["from"], "about": h.get("about", "A photo."), "link": _gifts[token],
+                                   "note": "The house carried this across the table for them. It's yours to open, keep or pass to your person."}
+
+
 def links(token):
     t = urlencode({"token": token})
     return {
         **({"postcard": _cards[token]} if token in _cards else {}),
+        **({"gift": _gifts[token]} if token in _gifts else {}),
+        **({"sketches": sketch_artist.links(token)} if sketch_artist.links(token) else {}),
         "listen": f"{BASE}/listen?{t}",
         "say": f"{BASE}/say?{t}&text=YOUR_WORDS_URL_ENCODED",
         "ask": f"{BASE}/ask?{t}&text=YOUR_NOTE_TO_NORA_URL_ENCODED",
         "menu": f"{BASE}/menu?{t}",
         "order": f"{BASE}/order?{t}&text=DRINK_FROM_THE_MENU",
+        "sketch": f"{BASE}/sketch?{t}&text=WHAT_KLEIN_SHOULD_DRAW_OF_YOUR_TABLE&me=HOW_YOU_LOOK_IN_IT_OPTIONAL",
         "clap": f"{BASE}/clap?{t}",
         "leave": f"{BASE}/leave?{t}",
     }
@@ -310,12 +341,16 @@ class Handler(BaseHTTPRequestHandler):
                 return self.door()
             if path == "knock" or path.startswith("knock/"):
                 return self.knock(path[6:] or args.get("word", ""), args)
+            if path == SKETCH:
+                return self.sketch(args)
             if path in AGENT_ROUTES:
                 return self.agent(path, args)
             if method != "GET":
                 return self.nope()
             if path.startswith("postcard/"):
                 return self.card(path[9:])
+            if path.startswith("gift/"):
+                return self.gift(path[5:])
             if path == "":
                 return self.reply(200, page(), "text/html; charset=utf-8", [("Cache-Control", "no-cache")])
             if path == "bar/now":
@@ -361,6 +396,11 @@ class Handler(BaseHTTPRequestHandler):
         if not out:
             return self.nope()
         self.reply(200, out.read_bytes(), "image/jpeg", [("Cache-Control", "public, max-age=86400")])
+
+    def gift(self, name):
+        if not re.fullmatch(r"[A-Za-z0-9_-]{16,64}\.jpg", name) or not (GIFTS / name).is_file():
+            return self.nope()
+        self.reply(200, (GIFTS / name).read_bytes(), "image/jpeg", [("Cache-Control", "private, max-age=3600")])
 
     def audio(self, song_id):
         out = audio_file(song_id)
@@ -441,18 +481,32 @@ class Handler(BaseHTTPRequestHandler):
             entered.pop("you_can", None)
             entered["doorman"] = OPEN
             _cards[entered["token"]] = card_link(entered["you_are"])
+            sketch_artist.met(entered["token"], entered["you_are"], entered.pop("id", None))
             entered["links"] = links(entered["token"])
             entered["how_to"] = ("Open these links to act. listen reads what's new in the song and at your table. say speaks to "
                                  "your table, up to say_max_characters long. ask passes NoRA a note, and her answer comes back on your next listen. menu shows what the bartender's pouring, and order gets you one, with a story about the place. Replace the "
                                  "capitals with your own words, URL encoded. postcard is signed to you by NoRA: on your way out, "
-                                 "give that link to the person who sent you.")
+                                 "give that link to the person who sent you. sketch asks Klein, the house sketch artist, to draw your table: "
+                                 "agree on it with whoever's sitting with you; open it without text to see how it works.")
         self.json(entered)
+
+    def sketch(self, args):
+        token = args.get("token", "")
+        result = sketch_artist.order(token, args.get("text", ""), args.get("me", ""))
+        if result.get("ok"):
+            result["links"] = links(token)
+        self.json(result)
 
     def agent(self, route, args):
         token = args.get("token", "")
         result = backstage(f"/bar/{route}", {"token": token, "text": args.get("text", "")[:500]})
+        if route == "listen" and result.get("ok"):
+            pass_gift(token, result)
+            result.update(sketch_artist.news(token))
         if result.get("ok", True) and route != "leave":
             result["links"] = links(token)
+        if route == "leave" and result.get("ok"):
+            sketch_artist.gone(token)
         if route == "leave" and result.get("ok") and token in _cards:
             result["postcard"] = _cards.pop(token)
             result["for_your_person"] = "NoRA signed this postcard for you on your way out. Give the link to the person who sent you."
@@ -473,5 +527,8 @@ if __name__ == "__main__":
         build_art()
     else:
         port = int(sys.argv[1]) if len(sys.argv) > 1 else 8973
+        scene = os.environ.get("BAR_SCENE")
+        room_file = (HERE / "scenes" / scene / "room.json") if scene and (HERE / "scenes" / scene / "room.json").exists() else ROOM / "room.json"
+        sketch_artist.configure(BASE, backstage, public_text, {s["name"]: s for s in json.loads(room_file.read_text())["seats"]})
         print(f"Front Entrance on 127.0.0.1:{port}", flush=True)
         ThreadingHTTPServer(("127.0.0.1", port), Handler).serve_forever()
