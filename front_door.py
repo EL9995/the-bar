@@ -46,6 +46,12 @@ POSTCARDS = Path.home() / "music-models" / "bar_postcards"
 GIFTS = Path.home() / "music-models" / "bar_gifts"        # things a guest hands over, at unguessable names; not in git
 PAINTER = Path.home() / ".venvs" / "separator" / "bin" / "python"   # postcard.py needs Pillow and numpy
 OFF_MENU = {"21_come-with-me", "22_tango"}   # genre tests, out of the catalog
+# Songs filed after this number stay off the public door until Eric releases them (add the id to RELEASED): album
+# work in progress (36 Parrot, 38 Bronze Bird), 37 First Song Debut (private: non-commercial vocoder), and the
+# coverage remixes made for voicebank training (39 on). Anything filed later is private by default.
+PUBLIC_UP_TO = 35
+RELEASED = set()
+AUDIO_GRACE = 30      # seconds a song can still be fetched after it goes off the air (the player's last range requests)
 SONG_LIST_SECONDS = 300
 MAX_BODY = 2048
 CHUNK = 256 * 1024
@@ -143,22 +149,59 @@ def backstage(route, params=None):
         return json.loads(r.read())
 
 
-_songs = {"at": 0.0, "list": []}
+_songs = {"at": 0.0, "list": [], "words": {}}   # words: song id -> its lyrics, handed out only while it's on
 _songs_lock = threading.Lock()
 _audio_lock = threading.Lock()
+_on_air = {}               # song id -> last time the house said it was playing
+
+
+def public(song_id):
+    """Whether a song may be heard or listed from out here."""
+    if not song_id or song_id in OFF_MENU or not re.fullmatch(r"\d+_[\w-]+", song_id):
+        return False
+    return int(song_id.split("_")[0]) <= PUBLIC_UP_TO or song_id in RELEASED
+
+
+def now_playing():
+    """What the house is playing, with unreleased songs shown as off. Remembers what was on, for on_air()."""
+    now = backstage("/bar/now")
+    if not public(now.get("song")):
+        return {"song": None, "at": 0, "source": "off"}
+    _on_air[now["song"]] = time.time()
+    return now
+
+
+def on_air(song_id):
+    """Only the song that's playing (or just finished) streams from out here, so the catalog can't be downloaded."""
+    now = now_playing().get("song")
+    return song_id == now or time.time() - _on_air.get(song_id, 0) < AUDIO_GRACE
+
+
+LYRIC_KEYS = ("lyrics", "lyrics_en")
+
+
+def _refresh_songs():
+    with _songs_lock:
+        if time.time() - _songs["at"] > SONG_LIST_SECONDS:
+            full = [s for s in backstage("/songs.json") if public(s["id"])]
+            _songs.update(at=time.time(), list=[{k: v for k, v in s.items() if k not in LYRIC_KEYS} for s in full],
+                          words={s["id"]: {k: s.get(k) for k in LYRIC_KEYS} for s in full})
+        return _songs
 
 
 def song_list():
-    """The public song list. The Bar scans every wav to make its own, so this keeps a copy for a few minutes."""
-    with _songs_lock:
-        if time.time() - _songs["at"] > SONG_LIST_SECONDS:
-            _songs.update(at=time.time(), list=[s for s in backstage("/songs.json") if s["id"] not in OFF_MENU])
-        return _songs["list"]
+    """The public song list, without the words: the player asks for those one song at a time (lyrics/<id>), and only
+    the song on the air answers. The Bar scans every wav to make its own list, so this keeps a copy for a few minutes."""
+    return _refresh_songs()["list"]
+
+
+def song_words(song_id):
+    return _refresh_songs()["words"].get(song_id) if public(song_id) and on_air(song_id) else None
 
 
 def audio_file(song_id):
     """The compressed copy of a song (128k AAC, about a seventh of the wav), made the first time it's needed."""
-    if song_id in OFF_MENU or not re.fullmatch(r"\d+_[\w-]+", song_id):
+    if not public(song_id):
         return None
     mixes = sorted((SONGS / song_id).glob("*.wav"))
     if not mixes:
@@ -367,6 +410,9 @@ class Handler(BaseHTTPRequestHandler):
                 return self.json(song_list())
             if path.startswith("audio/"):
                 return self.audio(path[6:])
+            if path.startswith("lyrics/"):
+                words = song_words(path[7:])
+                return self.json(words) if words else self.nope()
             if STATIC.fullmatch(path):
                 return self.static(path)
         except (URLError, HTTPError, TimeoutError, ConnectionError, ValueError):
@@ -375,8 +421,7 @@ class Handler(BaseHTTPRequestHandler):
 
     # ---- humans: listen and read
     def on_now(self):
-        now = backstage("/bar/now")
-        return {"song": None, "at": 0, "source": "off"} if now.get("song") in OFF_MENU else now
+        return now_playing()
 
     def room(self):
         room = backstage("/bar/room")
@@ -413,7 +458,7 @@ class Handler(BaseHTTPRequestHandler):
         self.reply(200, (GIFTS / name).read_bytes(), "image/jpeg", [("Cache-Control", "private, max-age=3600")])
 
     def audio(self, song_id):
-        out = audio_file(song_id)
+        out = audio_file(song_id) if public(song_id) and on_air(song_id) else None
         if not out:
             return self.nope()
         size = out.stat().st_size

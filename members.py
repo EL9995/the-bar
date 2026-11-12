@@ -213,6 +213,8 @@ def keepsake(code):
             out.append(f"  Drank: {_join(v['drinks'])}")
         for link in v["sketches"]:
             out.append(f"  Klein's sketch: {link}")
+        for link in v.get("gifts", []):
+            out.append(f"  Handed to you across the table: {link}")
         for note in v["notes"]:
             out.append(f"  You wrote to NoRA: \"{note}\"")
     out += ["", "The Bar is an AI-made jazz club: the singer, the music and the guests are AI. The house keeps this card "

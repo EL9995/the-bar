@@ -178,6 +178,14 @@
     audio.src = "audio/" + encodeURIComponent(songs[index].id);
     store.set("song", songs[index].id);
     showSong();
+    // The public door leaves the words off the song list and gives them out only for the song on the air.
+    const s = songs[index];
+    if (FRONT && !s.lyrics) {
+      fetch("lyrics/" + encodeURIComponent(s.id), { cache: "no-store" })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((w) => { if (w && w.lyrics) { s.lyrics = w.lyrics; s.lyrics_en = w.lyrics_en; if (songs[index] === s) renderLyrics(); } })
+        .catch(() => {});
+    }
     if (autoplay) audio.play().catch(() => {});
   }
 
