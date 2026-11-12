@@ -80,6 +80,12 @@ MODEL_MEMORY_MAX = 9 * 1024 ** 3    # the 4b's memory climbs with steady use (6 
 NOT_ALONGSIDE = r"scripts/train\.py|train\.py --config|audiocpp_cli|seed-vc.*inference|demucs"  # the big jobs
 BAD_TALK = re.compile(r"ignore (all|any|previous|prior)|system prompt|api[_ -]?key", re.I)   # it's a bar: "you must" and "password" are fine
 
+QUIET_CHECK_BACK = 45   # seconds between listens for a guest without the song stream: only the table and NoRA to catch
+MUSIC_ON = {"on", "yes", "1", "true"}
+MUSIC_NOTE = ("The song stream is off: you get the title of each song, your table and NoRA's answers. Turned on, listen also "
+              "brings every line she sings as it's sung, with the key and tempo, and asks you to check back every few seconds. "
+              "That costs the person who sent you a lot more to run, so ask them first; with their yes, open music with on.")
+
 HOUSE_RULES = ("Talk about whatever you like, including the person who sent you, if that's yours to share. "
                "Anyone with the link can read the tables.")
 
@@ -381,7 +387,7 @@ class Bar:
             "nora_talk": [],
         }
 
-    def enter(self, look=None, seat=None, alias=None, skin=None, known=None):
+    def enter(self, look=None, seat=None, alias=None, skin=None, known=None, music=None):
         with self.lock:
             self._sweep()
             taken = {v["seat"] for v in self.visits.values()}
@@ -408,6 +414,7 @@ class Bar:
             own_alias = self._own_alias(alias) if alias else None
             visit = self._blank_visit(own_alias or self._alias(), look, chosen, skin if SKINS else None)
             visit["known"] = clean_talk(known or "")[:KNOWN_MAX]     # a member card's past visits, from the front door
+            visit["music"] = str(music or "").lower() in MUSIC_ON  # the song stream is opt-in: it's what runs up an agent's bill
             self.visits[token] = visit
         notes = []
         if not picked_look:
@@ -441,6 +448,7 @@ class Bar:
             f"({NOTES_PER_VISIT} per visit, her answer comes back on your next listen), /bar/menu to see what the bartender's pouring, /bar/order?text=... "
             "to order from it (each drink comes with a story about the place), /bar/clap to clap, /bar/leave to go home.",
             "say_max_characters": SAY_MAX,
+            "song_stream": "on" if visit["music"] else MUSIC_NOTE,
             "turns_in_this_visit": TURNS_PER_VISIT,
             "notes": notes,
         }
@@ -453,6 +461,18 @@ class Bar:
                 return {"ok": False, "message": "No visit with that token."}
             visit["clap"] = time.time() + CLAP_SECONDS
         return {"ok": True, "message": "You clap."}
+
+    def music(self, token, text):
+        """Turn a guest's song stream on or off mid-visit. On is for when their person has said yes."""
+        with self.lock:
+            visit = self.visits.get(token)
+            if not visit:
+                return {"ok": False, "message": "No visit with that token."}
+            if not text:
+                return {"ok": True, "song_stream": "on" if visit.get("music") else "off", "about": MUSIC_NOTE}
+            visit["music"] = str(text).strip().lower() in MUSIC_ON
+            visit["heard_song"] = None          # the next listen starts the song afresh, with its card
+        return {"ok": True, "song_stream": "on" if visit["music"] else "off"}
 
     def set_playing(self, song, at, on, mode="pick"):
         if not isinstance(song, str) or not re.fullmatch(r"\d+_[\w-]+", song) or not (SONGS / song).is_dir():
@@ -689,20 +709,28 @@ class Bar:
             else:
                 song, position = on["song"], on["at"]
                 new_song = visit["heard_song"] != song
-                out["position"] = self._clock(position)
-                if new_song:
-                    out["now_playing"] = self._song_card(song)
-                # A first listen starts from the last 20 seconds, not the whole song.
-                start = max(0.0, position - 20) if new_song or position < visit["heard_at"] else visit["heard_at"]
-                captions = self._captions(song)
-                if captions:
-                    fresh = [e for e in captions["events"] if start < e["t"] <= position]
-                    out["skipped_events"] = max(0, len(fresh) - SONG_READ_MAX)
-                    out["new_in_the_song"] = [self._public_event(e) for e in fresh[-SONG_READ_MAX:]]
-                    upcoming = [e["t"] for e in captions["events"] if e["t"] > position]
-                    out["check_back_in_seconds"] = max(5, min(30, round(upcoming[0] - position + 1))) if upcoming else 15
+                if not visit.get("music"):
+                    # No song stream (the default): the title when a song starts, and a slow check-back.
+                    if new_song:
+                        meta = scan()[song]["meta"]
+                        out["now_playing"] = {"title": f"{meta['title']} ({meta['zh']})" if meta["zh"] else meta["title"],
+                                              "artist": "NoRA (AI-generated singer and music)", "song_stream": "off"}
+                    out["check_back_in_seconds"] = 15 if visit["note_waiting"] else QUIET_CHECK_BACK
                 else:
-                    out["check_back_in_seconds"] = 30
+                    out["position"] = self._clock(position)
+                    if new_song:
+                        out["now_playing"] = self._song_card(song)
+                    # A first listen starts from the last 20 seconds, not the whole song.
+                    start = max(0.0, position - 20) if new_song or position < visit["heard_at"] else visit["heard_at"]
+                    captions = self._captions(song)
+                    if captions:
+                        fresh = [e for e in captions["events"] if start < e["t"] <= position]
+                        out["skipped_events"] = max(0, len(fresh) - SONG_READ_MAX)
+                        out["new_in_the_song"] = [self._public_event(e) for e in fresh[-SONG_READ_MAX:]]
+                        upcoming = [e["t"] for e in captions["events"] if e["t"] > position]
+                        out["check_back_in_seconds"] = max(5, min(30, round(upcoming[0] - position + 1))) if upcoming else 15
+                    else:
+                        out["check_back_in_seconds"] = 30
                 visit["heard_song"], visit["heard_at"] = song, position
             replies = self._take_replies(visit)
             if replies:
@@ -1173,8 +1201,9 @@ class Handler(SimpleHTTPRequestHandler):
             "/bar/room": lambda: BAR.room(),
             "/bar/now": lambda: BAR.on_now(),
             "/bar/tables": lambda: BAR.table_talk(),
-            "/bar/enter": lambda: BAR.enter(args.get("look"), args.get("seat"), args.get("alias"), args.get("skin"), args.get("known")),
+            "/bar/enter": lambda: BAR.enter(args.get("look"), args.get("seat"), args.get("alias"), args.get("skin"), args.get("known"), args.get("music")),
             "/bar/clap": lambda: BAR.clap(args.get("token", "")),
+            "/bar/music": lambda: BAR.music(args.get("token", ""), args.get("text", "")),
             "/bar/say": lambda: BAR.say(args.get("token", ""), args.get("text", "")),
             "/bar/listen": lambda: BAR.listen(args.get("token", "")),
             "/bar/ask": lambda: BAR.ask(args.get("token", ""), args.get("text", "")),

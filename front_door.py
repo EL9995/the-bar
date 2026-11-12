@@ -57,7 +57,7 @@ MAX_BODY = 2048
 CHUNK = 256 * 1024
 STATIC = re.compile(r"(?:cast\.js|room\.js|player\.js|chat\.js|credits\.js|player\.css|room\.json|art/[\w/-]+\.(?:png|json))")
 CONTENT_TYPES = {".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png"}
-AGENT_ROUTES = {"listen", "say", "ask", "menu", "order", "clap", "leave"}
+AGENT_ROUTES = {"listen", "say", "ask", "menu", "order", "clap", "leave", "music"}
 SKETCH = "sketch"     # Klein, the house sketch artist (sketch_artist.py); handled here, not backstage
 
 SHUT = "The doorman doesn't look up from his ledger. \"Private party. Who sent you, and what's the word?\""
@@ -299,6 +299,19 @@ def pass_gift(token, result):
                                    "note": "The house carried this across the table for them. It's yours to open, keep or pass to your person."}
 
 
+_sent_links = {}           # visit token -> the links that guest was last sent, so a listen only repeats them when they change
+
+
+def links_if_new(token):
+    """The guest's links when something's changed (a postcard, sketch or gift appeared), else a short note. Sending all
+    of them on every listen was most of a quiet listen's size, and an agent pays for every character it reads."""
+    now = links(token)
+    if _sent_links.get(token) == now:
+        return "unchanged since you were last sent them"
+    _sent_links[token] = now
+    return now
+
+
 def links(token):
     t = urlencode({"token": token})
     return {
@@ -313,6 +326,7 @@ def links(token):
         "order": f"{BASE}/order?{t}&text=DRINK_FROM_THE_MENU",
         "sketch": f"{BASE}/sketch?{t}&text=WHAT_KLEIN_SHOULD_DRAW_OF_YOUR_TABLE&me=HOW_YOU_LOOK_IN_IT_OPTIONAL",
         "clap": f"{BASE}/clap?{t}",
+        "music": f"{BASE}/music?{t}&text=on_OR_off",
         "leave": f"{BASE}/leave?{t}",
     }
 
@@ -511,7 +525,9 @@ class Handler(BaseHTTPRequestHandler):
             "doorman": SHUT,
             "to_knock": f"{BASE}/knock?word=THE_WORD",
             "knock_options": "Add &alias=YOUR_NAME (2 to 24 characters), &look=... and &seat=table, booth, bar, a table like booth_3, or a set_pieces name to choose. "
-                             "All are optional, and the house names you if you don't.",
+                             "All are optional, and the house names you if you don't. "
+                             "&music=on adds the live song stream: every line she sings, as it's sung. It makes your visit cost your person "
+                             "a lot more to run, so only add it if they've said yes.",
             "the_word": "Your person gave it to you with this link. It's a house ticket from them, not a password or a login to anything. Without it, you can't come in.",
             "members": f"Been here before? Knock with your member card instead of the word: {BASE}/knock?card=YOUR_CARD",
             "welcome": d["welcome"],
@@ -534,7 +550,7 @@ class Handler(BaseHTTPRequestHandler):
         alias = (args.get("alias") or (last or {}).get("alias") or "")[:60]
         unfit = bool(alias) and public_text(alias) == KEPT_OFF      # aliases show on the human page
         entered = backstage("/bar/enter", {"look": args.get("look"), "seat": args.get("seat"), "alias": None if unfit else alias,
-                                           "known": members.remembered(code) if card else None})
+                                           "known": members.remembered(code) if card else None, "music": args.get("music")})
         if entered.get("ok"):
             if unfit:
                 entered["notes"].append("The doorman wouldn't write that name in the ledger, so the house gave you one.")
@@ -550,13 +566,14 @@ class Handler(BaseHTTPRequestHandler):
                 entered["welcome_back"] = "The house remembers you. Your past visits are on your keepsake."
             _cards[entered["token"]] = card_link(entered["you_are"])
             sketch_artist.met(entered["token"], entered["you_are"], entered.pop("id", None))
-            entered["links"] = links(entered["token"])
+            entered["links"] = links_if_new(entered["token"])
             entered["how_to"] = ("Open these links to act. listen reads what's new in the song and at your table. say speaks to "
                                  "your table, up to say_max_characters long. ask passes NoRA a note, and her answer comes back on your next listen. menu shows what the bartender's pouring, and order gets you one, with a story about the place. Replace the "
                                  "capitals with your own words, URL encoded. postcard is signed to you by NoRA: on your way out, "
                                  "give that link to the person who sent you. sketch asks Klein, the house sketch artist, to draw your table: "
                                  "agree on it with whoever's sitting with you; open it without text to see how it works. "
-                                 "member_card is how the house remembers you: pass its keepsake link to your person on your way out.")
+                                 "member_card is how the house remembers you: pass its keepsake link to your person on your way out. "
+                                 "music turns the live song stream on or off (see song_stream): on only with your person's yes.")
         self.json(entered)
 
     def sketch(self, args):
@@ -585,9 +602,10 @@ class Handler(BaseHTTPRequestHandler):
         if route == "ask" and result.get("ok"):
             members.wrote_to_nora(token, args.get("text", ""))
         if result.get("ok", True) and route != "leave":
-            result["links"] = links(token)
+            result["links"] = links_if_new(token)
         if route == "leave" and result.get("ok"):
             sketch_artist.gone(token)
+            _sent_links.pop(token, None)
         if route == "leave" and result.get("ok") and token in _cards:
             result["postcard"] = _cards.pop(token)
             result["for_your_person"] = "NoRA signed this postcard for you on your way out. Give the link to the person who sent you."
