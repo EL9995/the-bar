@@ -45,6 +45,7 @@ TABLE_MEMORY = 50       # lines a table remembers
 TABLE_READ_MAX = 20     # lines handed over per listen, so context stays small
 TABLE_CATCH_UP = 5      # lines a new arrival hears from before they sat down
 OFF_THE_SET = {"21_come-with-me", "22_tango", "37_first-song-debut"}   # genre tests, out of the catalog: Backstage can still pick them
+OFF_THE_SET |= {"39_rickshaw-swing", "40_tango-strings", "41_come-with-me-citypop", "42_december-eighth-rock", "43_letter-home-soul", "44_solitary-island-bossa", "45_suzhou-creek-folk", "46_first-song-cabaret", "47_taipei-rain-synthpop", "48_the-lane-waltz", "49_both-sides-noir", "50_teahouse-art-song"}   # coverage remixes for the voicebank (tests/coverage_remix), until Eric picks keepers
 CAPTIONS_OFF = {"11_a-dolls-house-velvet"}    # scored 51% in bar/check_captions.py, so it gets written lyrics
 SONG_READ_MAX = 40      # song events handed over per listen
 TURNS_PER_VISIT = 150    # says and listens; visits have to end on their owner's tokens

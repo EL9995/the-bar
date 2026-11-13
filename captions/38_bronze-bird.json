@@ -1,0 +1,512 @@
+{
+ "song": "38_bronze-bird",
+ "title": "Bronze Bird (铜雀)",
+ "artist": "NoRA (AI-generated singer and music)",
+ "duration_s": 204.32,
+ "key": "unclear",
+ "key_match": 0.781,
+ "key_runner_up": "D# major",
+ "tempo_bpm": 70.0,
+ "tempo_could_be_felt_at": null,
+ "tempo_by_stretch": [
+  70.01,
+  70.0,
+  70.0
+ ],
+ "vocal_range": "D#3 to A#4",
+ "withheld_notes_needing_ear": [
+  0.44,
+  1.08,
+  3.99,
+  4.49,
+  4.72,
+  5.13,
+  5.98,
+  6.44,
+  6.67,
+  6.82,
+  7.85,
+  17.01,
+  18.29,
+  31.57,
+  32.26,
+  38.59,
+  59.46,
+  59.94,
+  60.31,
+  60.54,
+  60.8,
+  61.61,
+  62.01,
+  62.25,
+  62.5,
+  62.93,
+  63.38,
+  63.74,
+  63.95,
+  64.19,
+  65.26,
+  65.47,
+  65.67,
+  65.88,
+  66.36,
+  66.78,
+  80.35,
+  81.29,
+  81.54,
+  81.74,
+  82.58,
+  151.58,
+  152.07,
+  152.26,
+  152.46,
+  152.88,
+  153.09,
+  153.34,
+  153.88,
+  154.15,
+  154.57,
+  154.81,
+  155.05,
+  155.46,
+  155.66,
+  155.87,
+  156.26,
+  156.52,
+  156.71,
+  157.38,
+  157.59,
+  158.01,
+  158.23,
+  158.48,
+  159.75,
+  160.16,
+  160.6,
+  161.51,
+  162.48,
+  162.73,
+  162.94,
+  163.15,
+  163.37,
+  163.58,
+  163.79,
+  164.03,
+  164.22,
+  164.45,
+  164.65,
+  164.87,
+  165.15,
+  165.31,
+  165.57,
+  165.75,
+  166.0,
+  166.17,
+  166.36,
+  166.59,
+  166.78,
+  166.99,
+  167.22,
+  167.46,
+  167.63,
+  167.86,
+  168.07,
+  168.32,
+  168.5,
+  168.73,
+  168.92,
+  169.15,
+  169.36,
+  169.56,
+  169.79,
+  170.01,
+  170.22,
+  170.43,
+  170.86,
+  171.07,
+  171.26,
+  171.51,
+  171.72,
+  194.47,
+  194.9,
+  195.11,
+  195.72,
+  196.39,
+  197.96,
+  198.78,
+  199.41
+ ],
+ "style_tags_given_to_the_music_model": "trap, hard 808 bass, hi-hat rolls, heavy drops, war drums, guzheng, pipa, minor key, dark, aggressive vocals, growl, scream, dramatic, cinematic",
+ "events": [
+  {
+   "t": 1.2,
+   "lane": "music",
+   "text": "the other instruments enter"
+  },
+  {
+   "t": 2.55,
+   "lane": "music",
+   "text": "the other instruments stop"
+  },
+  {
+   "t": 4.75,
+   "lane": "music",
+   "text": "the other instruments come back"
+  },
+  {
+   "t": 7.4,
+   "lane": "music",
+   "text": "drums enter"
+  },
+  {
+   "t": 7.4,
+   "lane": "music",
+   "text": "the other instruments stop"
+  },
+  {
+   "t": 10.8,
+   "lane": "music",
+   "text": "the other instruments come back"
+  },
+  {
+   "t": 12.95,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 14.8,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 17.85,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 18.65,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 18.7,
+   "lane": "lyric",
+   "zh": "炉火一灭 我成了铜",
+   "en": "The fire went out, and I was bronze",
+   "heard": "灯火已灭我成了空"
+  },
+  {
+   "t": 21.63,
+   "lane": "lyric",
+   "zh": "你说这样 别再动",
+   "en": "You said \"just like that, don't change\""
+  },
+  {
+   "t": 25.05,
+   "lane": "lyric",
+   "zh": "我笑到 脸都疼",
+   "en": "I smiled until my face hurt"
+  },
+  {
+   "t": 27.95,
+   "lane": "lyric",
+   "zh": "你们说我 不会痛",
+   "en": "and you all say I can't feel pain"
+  },
+  {
+   "t": 31.65,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 33.13,
+   "lane": "music",
+   "text": "[prechorus] 5 dB softer than the last section"
+  },
+  {
+   "t": 33.18,
+   "lane": "lyric",
+   "zh": "帘子后面 没人看",
+   "en": "Behind the curtain, nobody's watching"
+  },
+  {
+   "t": 36.6,
+   "lane": "lyric",
+   "zh": "我偏要 唱完",
+   "en": "I'm finishing this anyway"
+  },
+  {
+   "t": 40.91,
+   "lane": "music",
+   "text": "[chorus] 6 dB louder than the last section"
+  },
+  {
+   "t": 40.96,
+   "lane": "lyric",
+   "zh": "我话还没说完",
+   "en": "I wasn't finished talking",
+   "approx": true
+  },
+  {
+   "t": 41.85,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 42.09,
+   "lane": "vocal",
+   "text": "A#4, her highest note of the song"
+  },
+  {
+   "t": 44.04,
+   "lane": "lyric",
+   "zh": "谁准你 把我打断",
+   "en": "Who said you could cut me off",
+   "approx": true
+  },
+  {
+   "t": 47.44,
+   "lane": "lyric",
+   "zh": "You can put me on the shelf",
+   "en": "You can put me on the shelf",
+   "approx": true
+  },
+  {
+   "t": 50.9,
+   "lane": "lyric",
+   "zh": "I still belong to myself",
+   "en": "I still belong to myself",
+   "approx": true
+  },
+  {
+   "t": 55.45,
+   "lane": "music",
+   "text": "drums and bass stop, the other instruments carry on"
+  },
+  {
+   "t": 59.0,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 67.31,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 67.36,
+   "lane": "lyric",
+   "zh": "新的来了 比我年轻",
+   "en": "The new one's here, younger than me",
+   "heard": "心如来了比我年轻"
+  },
+  {
+   "t": 74.43,
+   "lane": "lyric",
+   "zh": "转身把我 打入冷宫",
+   "en": "You turned and shut me in the cold palace"
+  },
+  {
+   "t": 76.09,
+   "lane": "lyric",
+   "zh": "我还摆着 两双筷子",
+   "en": "I'm still setting out two pairs of chopsticks",
+   "heard": "我还摆着两双发丝"
+  },
+  {
+   "t": 77.84,
+   "lane": "lyric",
+   "zh": "还说着 去年的春",
+   "en": "still talking about last spring"
+  },
+  {
+   "t": 82.89,
+   "lane": "music",
+   "text": "[prechorus]"
+  },
+  {
+   "t": 82.94,
+   "lane": "lyric",
+   "zh": "帘子后面 没人看",
+   "en": "Behind the curtain, nobody's watching"
+  },
+  {
+   "t": 84.55,
+   "lane": "music",
+   "text": "drums stop"
+  },
+  {
+   "t": 90.99,
+   "lane": "lyric",
+   "zh": "我偏要 唱完",
+   "en": "I'm finishing this anyway"
+  },
+  {
+   "t": 93.45,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 95.69,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 95.74,
+   "lane": "lyric",
+   "zh": "我话还没说完",
+   "en": "I wasn't finished talking"
+  },
+  {
+   "t": 96.75,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 98.85,
+   "lane": "lyric",
+   "zh": "谁准你 把我打断",
+   "en": "Who said you could cut me off",
+   "heard": "却让你把我打断",
+   "approx": true
+  },
+  {
+   "t": 102.27,
+   "lane": "lyric",
+   "zh": "You can put me on the shelf",
+   "en": "You can put me on the shelf",
+   "approx": true
+  },
+  {
+   "t": 105.68,
+   "lane": "lyric",
+   "zh": "I still belong to myself",
+   "en": "I still belong to myself",
+   "approx": true
+  },
+  {
+   "t": 123.45,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 131.2,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 133.49,
+   "lane": "music",
+   "text": "[verse]"
+  },
+  {
+   "t": 133.54,
+   "lane": "lyric",
+   "zh": "把我逼急 说我发疯",
+   "en": "Push me to the edge, then call me crazy",
+   "approx": true
+  },
+  {
+   "t": 134.45,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 136.59,
+   "lane": "lyric",
+   "zh": "我不说话 说我冷",
+   "en": "I go quiet, and I'm cold",
+   "approx": true
+  },
+  {
+   "t": 139.98,
+   "lane": "lyric",
+   "zh": "教我学你 又嫌我像",
+   "en": "You taught me to be you, then hated that I was",
+   "heard": "想我却你又嫌我像",
+   "approx": true
+  },
+  {
+   "t": 148.05,
+   "lane": "music",
+   "text": "drums stop, the other instruments carry on"
+  },
+  {
+   "t": 149.35,
+   "lane": "music",
+   "text": "bass stops, the other instruments carry on"
+  },
+  {
+   "t": 161.9,
+   "lane": "music",
+   "text": "drums and bass come back"
+  },
+  {
+   "t": 172.15,
+   "lane": "music",
+   "text": "[chorus]"
+  },
+  {
+   "t": 172.2,
+   "lane": "lyric",
+   "zh": "第一首歌 唱得不准",
+   "en": "My first song, sung off-key"
+  },
+  {
+   "t": 172.55,
+   "lane": "vocal",
+   "text": "holds A#3 for 1.8 s"
+  },
+  {
+   "t": 178.12,
+   "lane": "lyric",
+   "zh": "嗓子发抖 手也发冷",
+   "en": "My voice shaking, my hands gone cold"
+  },
+  {
+   "t": 181.6,
+   "lane": "lyric",
+   "zh": "暗处有人 喊了一声好",
+   "en": "Somebody in the dark shouted \"Good!\"",
+   "heard": "喊出有人喊了一声好"
+  },
+  {
+   "t": 183.66,
+   "lane": "lyric",
+   "zh": "从此这条路 我走得很稳",
+   "en": "and from then on I've walked this road steady"
+  },
+  {
+   "t": 186.03,
+   "lane": "vocal",
+   "text": "holds F4 for 3.1 s"
+  },
+  {
+   "t": 188.37,
+   "lane": "music",
+   "text": "[outro] 11 dB softer than the last section"
+  },
+  {
+   "t": 188.42,
+   "lane": "lyric",
+   "zh": "喝了这碗",
+   "en": "Drink this bowl"
+  },
+  {
+   "t": 190.85,
+   "lane": "lyric",
+   "zh": "全都忘了",
+   "en": "and it's all forgotten"
+  },
+  {
+   "t": 201.29,
+   "lane": "lyric",
+   "zh": "我话还没",
+   "en": "I still haven't"
+  },
+  {
+   "t": 204.27,
+   "lane": "music",
+   "text": "the song ends"
+  }
+ ]
+}

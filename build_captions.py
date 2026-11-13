@@ -68,7 +68,7 @@ def sung_syllables(song, dry):
     def grids(run):
         d = WORK / run / "clips/TextGrid"
         return sorted(d.glob(f"{song}_*.TextGrid")) + sorted(d.glob(f"c?_??_{song[3:]}_*.TextGrid"))
-    for run in [max(("nora_v1", "nora_v0", "cov1", "cov2", "cov3"), key=lambda r: len(grids(r)))]:
+    for run in [max(("nora_v1", "nora_v0", "cov1", "cov2", "cov3", "bar_captions"), key=lambda r: len(grids(r)))]:   # bar_captions: labels for songs kept out of training
         for tg_path in grids(run):
             wav = WORK / run / "clips" / (tg_path.stem + ".wav")
             c8 = librosa.load(str(wav), sr=8000, mono=True)[0]

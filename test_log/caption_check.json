@@ -4574,5 +4574,178 @@
     "score": 1.0
    }
   ]
+ },
+ "38_bronze-bird": {
+  "song": "38_bronze-bird",
+  "timed_lines": 20,
+  "timed_score": 0.884,
+  "approx_lines": 6,
+  "approx_score": 0.47,
+  "suspect": [
+   {
+    "t": 18.7,
+    "zh": "炉火一灭 我成了铜",
+    "approx": false,
+    "score": 0.25
+   }
+  ],
+  "lines": [
+   {
+    "t": 18.7,
+    "zh": "炉火一灭 我成了铜",
+    "approx": false,
+    "score": 0.25
+   },
+   {
+    "t": 21.63,
+    "zh": "你说这样 别再动",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 25.05,
+    "zh": "我笑到 脸都疼",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 27.95,
+    "zh": "你们说我 不会痛",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 33.18,
+    "zh": "帘子后面 没人看",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 36.6,
+    "zh": "我偏要 唱完",
+    "approx": false,
+    "score": 0.8
+   },
+   {
+    "t": 40.96,
+    "zh": "我话还没说完",
+    "approx": true,
+    "score": 1.0
+   },
+   {
+    "t": 44.04,
+    "zh": "谁准你 把我打断",
+    "approx": true,
+    "score": 0.86
+   },
+   {
+    "t": 67.36,
+    "zh": "新的来了 比我年轻",
+    "approx": false,
+    "score": 0.5
+   },
+   {
+    "t": 74.43,
+    "zh": "转身把我 打入冷宫",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 76.09,
+    "zh": "我还摆着 两双筷子",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 77.84,
+    "zh": "还说着 去年的春",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 82.94,
+    "zh": "帘子后面 没人看",
+    "approx": false,
+    "score": 0.86
+   },
+   {
+    "t": 90.99,
+    "zh": "我偏要 唱完",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 95.74,
+    "zh": "我话还没说完",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 98.85,
+    "zh": "谁准你 把我打断",
+    "approx": true,
+    "score": 0.57
+   },
+   {
+    "t": 133.54,
+    "zh": "把我逼急 说我发疯",
+    "approx": true,
+    "score": 0.25
+   },
+   {
+    "t": 136.59,
+    "zh": "我不说话 说我冷",
+    "approx": true,
+    "score": 0.14
+   },
+   {
+    "t": 139.98,
+    "zh": "教我学你 又嫌我像",
+    "approx": true,
+    "score": 0.0
+   },
+   {
+    "t": 172.2,
+    "zh": "第一首歌 唱得不准",
+    "approx": false,
+    "score": 0.88
+   },
+   {
+    "t": 178.12,
+    "zh": "嗓子发抖 手也发冷",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 181.6,
+    "zh": "暗处有人 喊了一声好",
+    "approx": false,
+    "score": 0.89
+   },
+   {
+    "t": 183.66,
+    "zh": "从此这条路 我走得很稳",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 188.42,
+    "zh": "喝了这碗",
+    "approx": false,
+    "score": 0.75
+   },
+   {
+    "t": 190.85,
+    "zh": "全都忘了",
+    "approx": false,
+    "score": 1.0
+   },
+   {
+    "t": 201.29,
+    "zh": "我话还没",
+    "approx": false,
+    "score": 1.0
+   }
+  ]
  }
 }

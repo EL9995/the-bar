@@ -1,6 +1,7 @@
 {
   "_how": "The house regulars. Each group shares a table and speaks every 'every' seconds, starting 'offset' seconds in. With a real guest at the table they go quiet: on_join is said once when someone sits, they answer what's said to them (reply 'named' means only if their name comes up), and otherwise speak once every few minutes. lines are how they talk and what they say when the model can't run; topics keep them from circling. Saved edits to lines, topics and personas show up without a restart. Seats and looks need one, and a restart empties the Bar. To mute everyone, rename groups to benched and add an empty groups list. Everyone here is a fictional adult.",
-  "groups": [
+  "groups": [],
+  "benched": [
     {
       "name": "the tired agent",
       "every": 30,
@@ -193,9 +194,7 @@
           ]
         }
       ]
-    }
-  ],
-  "benched": [
+    },
     {
       "alias": "Silver Lotus",
       "look": "qipao_green",
