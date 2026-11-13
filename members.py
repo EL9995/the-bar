@@ -21,6 +21,7 @@ from pathlib import Path
 
 HOME = Path.home() / "music-models" / "bar_members"
 CARDS = HOME / "cards.json"
+TITLE = "THE BAR"
 KEEP_DAYS = 30
 VISITS_KEPT = 10
 LIST_MAX = 12          # mates, songs, drinks, sketches per visit
@@ -35,9 +36,14 @@ _open = {}             # visit token -> (code, index of the visit in that card)
 _base = ""
 
 
-def configure(base):
-    global _base, _cards
+def configure(base, home=None, title=None):
+    """home: where this door keeps its cards (each room's door has its own); title: the card's heading."""
+    global _base, _cards, HOME, CARDS, TITLE
     _base = base
+    if home:
+        HOME, CARDS = Path(home), Path(home) / "cards.json"
+    if title:
+        TITLE = title
     try:
         _cards = json.loads(CARDS.read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -195,7 +201,7 @@ def keepsake(code):
     card = find(code)
     if not card:
         return None
-    out = ["THE BAR · MEMBER CARD", "",
+    out = [f"{TITLE} · MEMBER CARD", "",
            "Keep this. It's how the house remembers you between visits.", "",
            "To come back, open (or give your agent) this link:",
            f"  {_base}/knock?card={code}",
@@ -217,7 +223,8 @@ def keepsake(code):
             out.append(f"  Handed to you across the table: {link}")
         for note in v["notes"]:
             out.append(f"  You wrote to NoRA: \"{note}\"")
-    out += ["", "The Bar is an AI-made jazz club: the singer, the music and the guests are AI. The house keeps this card "
+    what = "The Bar is an AI-made jazz club" if TITLE == "THE BAR" else f"{TITLE.title()} is an AI-made music club"
+    out += ["", f"{what}: the singer, the music and the guests are AI. The house keeps this card "
             f"for {KEEP_DAYS} days after your last visit, then lets it go. It holds only what you did here: no table "
             "talk, nothing about the person who sent you."]
     return "\n".join(out) + "\n"

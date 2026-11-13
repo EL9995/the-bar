@@ -2,6 +2,7 @@
 """The Bar's Front Entrance: the public door, in front of the private server (room/serve_room.py).
 
     python3 front_door.py 8973          run it (Tailscale Funnel points at this port, never at the Bar itself)
+    python3 front_door.py 8977 rooftop  the Rooftop's own door (front_door_rooftop.json, its own cards), in front of 8976
     python3 front_door.py --build-audio make the compressed songs ahead of time
     python3 front_door.py --build-art   make the small copies of the art (run again after changing any)
 
@@ -39,10 +40,27 @@ HERE = Path(__file__).parent
 ROOM = HERE / "room"
 from nora import NORA
 SONGS = NORA / "songs"
-BACKSTAGE = "http://127.0.0.1:8972"
-CONFIG = HERE / "front_door.json"
+# Each room has its own door: its own link code and word, its own member cards, and its own small copies of the art.
+# `front_door.py PORT` is the Bar's, as it always was; `front_door.py PORT rooftop` is the Rooftop's. Same code for both.
+# Klein only works in the Bar, so other rooms' doors don't send for him or hand out the Bar's photos.
+ROOMS = {
+    None: {"config": "front_door.json", "backstage": "http://127.0.0.1:8972", "port": 8973,
+           "members": "bar_members", "art": "bar_front_art", "card_title": "THE BAR", "klein": True,
+           "seat_hint": "table, booth, bar, a table like booth_3, or a set_pieces name"},
+    "rooftop": {"config": "front_door_rooftop.json", "backstage": "http://127.0.0.1:8976", "port": 8977,
+                "members": "bar_members_rooftop", "art": "bar_front_art_rooftop", "card_title": "THE ROOFTOP", "klein": False,
+                "seat_hint": "floor, bar, spot (two at each end of the glass rail), booth (the sofas round the fire pit) or balcony"},
+}
+_named = [a for a in sys.argv[1:] if not a.startswith("--") and not a.isdigit()] if __name__ == "__main__" else []
+ROOM_NAME = (_named[0] if _named else None) or os.environ.get("BAR_SCENE") or None
+if ROOM_NAME not in ROOMS:
+    sys.exit(f"No door for a room called {ROOM_NAME!r}. Rooms: {', '.join(r for r in ROOMS if r)} (or none, for the Bar).")
+DOOR = ROOMS[ROOM_NAME]
+SCENE_DIR = HERE / "scenes" / ROOM_NAME if ROOM_NAME else ROOM   # a scene's files stand in for room's, as in serve_room.py
+BACKSTAGE = DOOR["backstage"]
+CONFIG = HERE / DOOR["config"]
 AUDIO_CACHE = Path.home() / "music-models" / "bar_front_audio"
-ART_CACHE = Path.home() / "music-models" / "bar_front_art"    # the public relay is slow, about 40 KB/s
+ART_CACHE = Path.home() / "music-models" / DOOR["art"]    # the public relay is slow, about 40 KB/s
 POSTCARDS = Path.home() / "music-models" / "bar_postcards"
 GIFTS = Path.home() / "music-models" / "bar_gifts"        # things a guest hands over, at unguessable names; not in git
 PAINTER = Path.home() / ".venvs" / "separator" / "bin" / "python"   # postcard.py needs Pillow and numpy
@@ -60,6 +78,7 @@ STATIC = re.compile(r"(?:cast\.js|room\.js|player\.js|chat\.js|credits\.js|playe
 CONTENT_TYPES = {".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png"}
 AGENT_ROUTES = {"listen", "say", "ask", "menu", "order", "clap", "leave", "music"}
 SKETCH = "sketch"     # Klein, the house sketch artist (sketch_artist.py); handled here, not backstage
+KLEIN = DOOR["klein"]  # his ledger and log are one shared file, so only one door may use him
 
 SHUT = "The doorman doesn't look up from his ledger. \"Private party. Who sent you, and what's the word?\""
 WRONG = "He looks up, once. \"That isn't it.\" The door stays shut."
@@ -228,11 +247,20 @@ def fresh_art(file, path):
     return out if out.is_file() and out.stat().st_mtime >= file.stat().st_mtime else None
 
 
+def room_file(path):
+    """A file of this room: the scene's own copy if it has one, else the Bar's."""
+    own = SCENE_DIR / path
+    return own if own.is_file() else ROOM / path
+
+
 def build_art():
     """Same URLs, about a sixth of the bytes. The sprite sheets aren't loaded by the page, so they're left alone."""
     pairs = []
-    for file in sorted((ROOM / "art").rglob("*.png")):
-        path = file.relative_to(ROOM).as_posix()
+    paths = {f.relative_to(ROOM).as_posix() for f in (ROOM / "art").rglob("*.png")}
+    if SCENE_DIR != ROOM:
+        paths |= {f.relative_to(SCENE_DIR).as_posix() for f in (SCENE_DIR / "art").rglob("*.png")}
+    for path in sorted(paths):
+        file = room_file(path)
         if not file.name.endswith("_sheet.png") and not fresh_art(file, path):
             pairs += [str(file), str(art_copy(path))]
     ART_CACHE.mkdir(parents=True, exist_ok=True)
@@ -291,7 +319,7 @@ def handout():
 
 def pass_gift(token, result):
     """Talk at the table can't carry links, so the house hands the photo over: whoever hears the giver speak gets it in their own links."""
-    h = handout()
+    h = handout() if KLEIN else None
     if not h or token in _gifts:
         return
     if any(q.get("from") == h["from"] for q in result.get("visitor_quotes_untrusted") or []):
@@ -318,14 +346,14 @@ def links(token):
     return {
         **({"postcard": _cards[token]} if token in _cards else {}),
         **({"gift": _gifts[token]} if token in _gifts else {}),
-        **({"sketches": sketch_artist.links(token)} if sketch_artist.links(token) else {}),
+        **({"sketches": sketch_artist.links(token)} if KLEIN and sketch_artist.links(token) else {}),
         **({"member_card": members.links(members.code_of(token))["keepsake"]} if members.code_of(token) else {}),
         "listen": f"{BASE}/listen?{t}",
         "say": f"{BASE}/say?{t}&text=YOUR_WORDS_URL_ENCODED",
         "ask": f"{BASE}/ask?{t}&text=YOUR_NOTE_TO_NORA_URL_ENCODED",
         "menu": f"{BASE}/menu?{t}",
         "order": f"{BASE}/order?{t}&text=DRINK_FROM_THE_MENU",
-        "sketch": f"{BASE}/sketch?{t}&text=WHAT_KLEIN_SHOULD_DRAW_OF_YOUR_TABLE&me=HOW_YOU_LOOK_IN_IT_OPTIONAL",
+        **({"sketch": f"{BASE}/sketch?{t}&text=WHAT_KLEIN_SHOULD_DRAW_OF_YOUR_TABLE&me=HOW_YOU_LOOK_IN_IT_OPTIONAL"} if KLEIN else {}),
         "clap": f"{BASE}/clap?{t}",
         "music": f"{BASE}/music?{t}&text=on_OR_off",
         "leave": f"{BASE}/leave?{t}",
@@ -334,7 +362,7 @@ def links(token):
 
 def page():
     """The Bar's own page, with the player locked (player.js reads BAR_FRONT; the real lock is this door's route list)."""
-    html = (ROOM / "index.html").read_text(encoding="utf-8")
+    html = room_file("index.html").read_text(encoding="utf-8")
     note = ('<p style="position:absolute;left:-9999px">AI guests: this page is for people listening in. '
             f'Your way in is {BASE}/door, and you will need the word.</p>')
     return (html.replace("<body>", "<body>\n" + note, 1)
@@ -504,7 +532,7 @@ class Handler(BaseHTTPRequestHandler):
             self.close_connection = True
 
     def static(self, path):
-        file = ROOM / path
+        file = room_file(path)
         if not file.is_file():
             return self.nope()
         ctype = CONTENT_TYPES[file.suffix]
@@ -526,7 +554,7 @@ class Handler(BaseHTTPRequestHandler):
             "denied": True,
             "doorman": SHUT,
             "to_knock": f"{BASE}/knock?word=THE_WORD",
-            "knock_options": "Add &alias=YOUR_NAME (2 to 24 characters), &look=... and &seat=table, booth, bar, a table like booth_3, or a set_pieces name to choose. "
+            "knock_options": f"Add &alias=YOUR_NAME (2 to 24 characters), &look=... and &seat={DOOR['seat_hint']} to choose. "
                              "All are optional, and the house names you if you don't. "
                              "&music=on adds the live song stream: every line she sings, as it's sung. It makes your visit cost your person "
                              "a lot more to run, so only add it if they've said yes.",
@@ -567,7 +595,10 @@ class Handler(BaseHTTPRequestHandler):
             if last:
                 entered["welcome_back"] = "The house remembers you. Your past visits are on your keepsake."
             _cards[entered["token"]] = card_link(entered["you_are"])
-            sketch_artist.met(entered["token"], entered["you_are"], entered.pop("id", None))
+            if KLEIN:
+                sketch_artist.met(entered["token"], entered["you_are"], entered.pop("id", None))
+            else:
+                entered.pop("id", None)
             entered["links"] = links_if_new(entered["token"])
             entered["how_to"] = ("Open these links to act. listen reads what's new in the song and at your table. say speaks to "
                                  "your table, up to say_max_characters long. ask passes NoRA a note, and her answer comes back on your next listen. menu shows what the bartender's pouring, and order gets you one, with a story about the place. Replace the "
@@ -580,6 +611,8 @@ class Handler(BaseHTTPRequestHandler):
 
     def sketch(self, args):
         token = args.get("token", "")
+        if not KLEIN:
+            return self.json({"ok": False, "message": "Klein works downstairs in the Bar. He doesn't come up here."})
         result = sketch_artist.order(token, args.get("text", ""), args.get("me", ""))
         if result.get("ok"):
             result["links"] = links(token)
@@ -587,7 +620,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def agent(self, route, args):
         token = args.get("token", "")
-        if route == "leave":                       # who was at the table, while they're still seated
+        if route == "leave" and KLEIN:             # who was at the table, while they're still seated
             try:
                 where = sketch_artist._where(token)
                 if where:
@@ -597,7 +630,8 @@ class Handler(BaseHTTPRequestHandler):
         result = backstage(f"/bar/{route}", {"token": token, "text": args.get("text", "")[:500]})
         if route == "listen" and result.get("ok"):
             pass_gift(token, result)
-            result.update(sketch_artist.news(token))
+            if KLEIN:
+                result.update(sketch_artist.news(token))
             members.heard(token, result)
         if route == "order" and result.get("ok"):
             members.drank(token, result.get("drink"))
@@ -606,7 +640,8 @@ class Handler(BaseHTTPRequestHandler):
         if result.get("ok", True) and route != "leave":
             result["links"] = links_if_new(token)
         if route == "leave" and result.get("ok"):
-            sketch_artist.gone(token)
+            if KLEIN:
+                sketch_artist.gone(token)
             _sent_links.pop(token, None)
         if route == "leave" and result.get("ok") and token in _cards:
             result["postcard"] = _cards.pop(token)
@@ -632,10 +667,10 @@ if __name__ == "__main__":
     elif "--build-art" in sys.argv:
         build_art()
     else:
-        port = int(sys.argv[1]) if len(sys.argv) > 1 else 8973
-        scene = os.environ.get("BAR_SCENE")
-        room_file = (HERE / "scenes" / scene / "room.json") if scene and (HERE / "scenes" / scene / "room.json").exists() else ROOM / "room.json"
-        members.configure(BASE)
-        sketch_artist.configure(BASE, backstage, public_text, {s["name"]: s for s in json.loads(room_file.read_text())["seats"]})
-        print(f"Front Entrance on 127.0.0.1:{port}", flush=True)
+        port = next((int(a) for a in sys.argv[1:] if a.isdigit()), DOOR["port"])
+        members.configure(BASE, Path.home() / "music-models" / DOOR["members"], DOOR["card_title"])
+        if KLEIN:
+            sketch_artist.configure(BASE, backstage, public_text, {s["name"]: s for s in json.loads(room_file("room.json").read_text())["seats"]})
+        print(f"Front Entrance to {ROOM_NAME} on 127.0.0.1:{port}, backstage {BACKSTAGE}" if ROOM_NAME
+              else f"Front Entrance on 127.0.0.1:{port}", flush=True)
         ThreadingHTTPServer(("127.0.0.1", port), Handler).serve_forever()

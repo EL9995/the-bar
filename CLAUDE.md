@@ -30,7 +30,9 @@ where that is: `../NoRA` by default, or `NORA_HOME`. Her persona is built there 
 
 - Backstage (Eric's door, Tailscale only): `python3 room/serve_room.py 8972`; a scene: `python3 room/serve_room.py 8976 rooftop`.
   The dev-server configs are in `.claude/launch.json`.
-- Front Entrance: `python3 front_door.py 8973`.
+- Front Entrance: `python3 front_door.py 8973`. The Rooftop's own door: `python3 front_door.py 8977 rooftop` (in front of 8976,
+  its word in `front_door_rooftop.json`, its cards in `~/music-models/bar_members_rooftop/`, no Klein). Rooms and ports are in
+  `ROOMS` at the top of `front_door.py`; build a room's art copies with `--build-art rooftop`.
 - Caches live outside the repo in `~/music-models/` (`bar_postcards/`, `bar_gifts/`, compressed audio and art).
 
 ## Rules

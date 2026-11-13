@@ -15,3 +15,4 @@ __pycache__/
 
 # the Front Entrance's link code and word
 front_door.json
+front_door_*.json
