@@ -1100,6 +1100,8 @@ BAR = Bar()
 
 
 class Handler(SimpleHTTPRequestHandler):
+    timeout = 60    # seconds a socket may sit idle or stall: drops slow-drip clients that would hold a thread forever
+
     def translate_path(self, path):
         # A scene's own file wins over The Bar's: its art, its room.json, its regulars.
         served = super().translate_path(path)

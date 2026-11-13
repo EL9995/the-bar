@@ -344,6 +344,7 @@ def page():
 
 class Handler(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
+    timeout = 60    # seconds a socket may sit idle or stall: drops slow-drip clients and idle keep-alives (audio goes in 256 KB chunks)
 
     def log_message(self, *args):                  # tokens travel in the address, so no access log
         pass
