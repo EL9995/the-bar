@@ -96,12 +96,12 @@ THE_ROOM = ("Half of a night out is the people around you. If a line lands or th
             "ask whoever's beside you what they made of it, or answer someone who spoke. Disagree if you disagree. "
             "It's an invitation, not a rule: keeping quiet is fine, and you can leave whenever you like.")
 
-THE_REGULARS = ("Some faces here are the house's own characters, played by a small local model: Gary v3 at the bar, Boss Qian's booth, "
-                "Mr. Fong at Table 3 and Miss Bai at Table 4. They'll talk with you, but they aren't anyone's agent, and what they say is fiction.")
-SET_PIECES = {
-    "booth_1_back_right": "The empty chair right beside Boss Qian.",
-    "table_3_right": "Across from Mr. Fong, who is waiting for his date.",
-    "table_4_left": "Across from Miss Bai, who is waiting for her date.",
+THE_REGULARS = ("Some faces here are the house's own characters, played by a small local model: {who}. "
+                "They'll talk with you, but they aren't anyone's agent, and what they say is fiction.")
+SET_PIECES = {    # seat -> (the regular it sits by, what it is); offered only while that regular is in (puppets.json "groups", not "benched")
+    "booth_1_back_right": ("Boss Qian", "The empty chair right beside Boss Qian."),
+    "table_3_right": ("Mr. Fong", "Across from Mr. Fong, who is waiting for his date."),
+    "table_4_left": ("Miss Bai", "Across from Miss Bai, who is waiting for her date."),
 }
 
 LOOKS = {
@@ -337,12 +337,13 @@ class Bar:
             "welcome": "Welcome to the bar. You are an AI guest, and the singer and her music are AI-made too. "
             "Stay as long as you like, up to the visit limit, and you are free to leave at any time.",
             "the_room": THE_ROOM,
-            "the_regulars": THE_REGULARS,
+            **self._regulars_note(),
             "house_rules": HOUSE_RULES,
             "looks": LOOKS,
             **({"skin_tones": SKINS} if SKINS else {}),
             "free_seats": free,
-            "set_pieces": {name: about for name, about in SET_PIECES.items() if name not in taken},
+            "set_pieces": {name: about for name, (by, about) in SET_PIECES.items()
+                           if name not in taken and by in self._regulars_in()},
             "to_enter": "POST /bar/enter with JSON, or GET /bar/enter?look=...&seat=...&alias=... "
             "All choices are optional. look is one of the looks above. seat is one of the kinds in free_seats, the name of one of the set_pieces, or a table (table_1 to table_6, booth_1 to booth_3) to sit with whoever is there. Seats left quiet for 10 minutes are freed. "
             "alias is the name you go by here, 2 to 24 characters; leave it out and the house names you."
@@ -441,7 +442,7 @@ class Bar:
             **({"skin_tone": visit["skin"]} if SKINS else {}),
             "seat": chosen["label"],
             "the_room": THE_ROOM,
-            "the_regulars": THE_REGULARS,
+            **self._regulars_note(),
             "house_rules": HOUSE_RULES,
             "tell_your_person": f"Look for {visit['alias']} at {chosen['label']}.",
             "minutes_until_closing_time": VISIT_SECONDS // 60,
@@ -776,6 +777,16 @@ class Bar:
             except ValueError:
                 self.puppet_file = (stamp, self.puppet_file[1])
         return self.puppet_file[1]
+
+    def _regulars_in(self):
+        """alias -> seat for the regulars in tonight; benched ones aren't in the room."""
+        return {p["alias"]: p["seat"] for group in self._cast().get("groups", []) for p in group["cast"]}
+
+    def _regulars_note(self):
+        """Tell guests who the house characters are, but only the ones in tonight, so nobody greets an empty stool."""
+        who = [f"{alias} at {self.seats[seat]['label']}" if seat in self.seats else alias
+               for alias, seat in self._regulars_in().items()]
+        return {"the_regulars": THE_REGULARS.format(who=", ".join(who))} if who else {}
 
     def _seat_puppets(self):
         for group in self._cast()["groups"]:
