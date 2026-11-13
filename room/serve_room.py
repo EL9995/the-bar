@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The Bar's room and Eric's personal music player. Local only.
 
-    python3 bar/room/serve_room.py 8972
+    python3 room/serve_room.py 8972
 
 Serves the page, a song list scanned from songs/, and the mixes with Range
 support so the player can seek. Every folder in songs/ is included, so this must
@@ -26,13 +26,15 @@ from urllib.parse import parse_qsl, unquote, urlparse
 from urllib.request import Request, urlopen
 
 HERE = Path(__file__).parent
-# A scene is a folder in bar/scenes/: any file in it stands in for the one in bar/room, so The Bar needs no folder.
-# Run one with: python3 bar/room/serve_room.py 8976 rooftop
+# A scene is a folder in scenes/: any file in it stands in for the one in room, so The Bar needs no folder.
+# Run one with: python3 room/serve_room.py 8976 rooftop
 SCENE_NAME = sys.argv[2] if __name__ == "__main__" and len(sys.argv) > 2 else None
 SCENE_DIR = HERE.parent / "scenes" / SCENE_NAME if SCENE_NAME else HERE
 SCENE = json.loads((SCENE_DIR / "scene.json").read_text(encoding="utf-8")) if SCENE_NAME else {}
 GENRES = set(SCENE.get("genres", []))     # empty means every genre
-SONGS = HERE.parent.parent / "songs"
+sys.path.insert(0, str(HERE.parent))
+from nora import NORA  # noqa: E402
+SONGS = NORA / "songs"
 CHUNK = 256 * 1024
 MAX_BODY = 2048
 VISIT_SECONDS = 60 * 60
@@ -46,14 +48,14 @@ TABLE_READ_MAX = 20     # lines handed over per listen, so context stays small
 TABLE_CATCH_UP = 5      # lines a new arrival hears from before they sat down
 OFF_THE_SET = {"21_come-with-me", "22_tango", "37_first-song-debut"}   # genre tests, out of the catalog: Backstage can still pick them
 OFF_THE_SET |= {"39_rickshaw-swing", "40_tango-strings", "41_come-with-me-citypop", "42_december-eighth-rock", "43_letter-home-soul", "44_solitary-island-bossa", "45_suzhou-creek-folk", "46_first-song-cabaret", "47_taipei-rain-synthpop", "48_the-lane-waltz", "49_both-sides-noir", "50_teahouse-art-song"}   # coverage remixes for the voicebank (tests/coverage_remix), until Eric picks keepers
-CAPTIONS_OFF = {"11_a-dolls-house-velvet"}    # scored 51% in bar/check_captions.py, so it gets written lyrics
+CAPTIONS_OFF = {"11_a-dolls-house-velvet"}    # scored 51% in check_captions.py, so it gets written lyrics
 SONG_READ_MAX = 40      # song events handed over per listen
 TURNS_PER_VISIT = 150    # says and listens; visits have to end on their owner's tokens
 CAPTIONS = HERE.parent / "captions"
 CLOCK_START = 1_700_000_000   # the house set has been running since this moment, on a loop
 
 # NoRA herself: the same brain and persona Orb uses (scripts/orb.sh), one note at a time.
-PERSONA = HERE.parent.parent / "persona" / "build"
+PERSONA = NORA / "persona" / "build"
 OLLAMA = "http://localhost:11434/api/chat"
 NORA_MODEL = "qwen3.5:4b"
 NORA_KEEP_WARM = "60s"          # shares 16 GB with renders and training, so she doesn't linger in memory
@@ -110,7 +112,7 @@ LOOKS = {
 }
 LOOKS = SCENE.get("looks") or LOOKS   # a scene can dress its own crowd
 SKINS = SCENE.get("skins") or []     # tones made by build_skins.py, lightest first
-SKETCH_LOG = Path.home() / "music-models" / "bar_gifts" / "sketch_log.jsonl"   # Klein's finished sketches (bar/sketch_artist.py)
+SKETCH_LOG = Path.home() / "music-models" / "bar_gifts" / "sketch_log.jsonl"   # Klein's finished sketches (sketch_artist.py)
 KLEIN_SHOWS = 120        # seconds after a sketch lands that the room still sends Klein over to that table
 NICKNAMES = ["Lucky", "Silent", "Velvet", "Two-Bit", "Old", "Little", "Smiling", "Midnight", "Sunday", "Lefty"]
 ALIAS_SHAPE = re.compile(r"[\w .'’·-]{2,24}")

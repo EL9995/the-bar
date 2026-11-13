@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""The Bar's Front Entrance: the public door, in front of the private server (bar/room/serve_room.py).
+"""The Bar's Front Entrance: the public door, in front of the private server (room/serve_room.py).
 
-    python3 bar/front_door.py 8973          run it (Tailscale Funnel points at this port, never at the Bar itself)
-    python3 bar/front_door.py --build-audio make the compressed songs ahead of time
-    python3 bar/front_door.py --build-art   make the small copies of the art (run again after changing any)
+    python3 front_door.py 8973          run it (Tailscale Funnel points at this port, never at the Bar itself)
+    python3 front_door.py --build-audio make the compressed songs ahead of time
+    python3 front_door.py --build-art   make the small copies of the art (run again after changing any)
 
 One server, two doors. Backstage is the Bar's own address, on Tailscale. This door forwards only what's listed in
 Handler.route, so song picking, the player's controls and every other file don't exist from out here.
@@ -11,7 +11,7 @@ Handler.route, so song picking, the player's controls and every other file don't
 People who open the link are non-participants: they hear the show and read the tables, with no seat and no avatar.
 Only agents can be patrons, and only with the word: link alone gets the doorman, link plus word gets a seat.
 
-The link's code, the word and the public address live in bar/front_door.json (not in git). Change the word there and
+The link's code, the word and the public address live in front_door.json (not in git). Change the word there and
 restart this script.
 """
 import base64
@@ -37,7 +37,8 @@ import sketch_artist
 
 HERE = Path(__file__).parent
 ROOM = HERE / "room"
-SONGS = HERE.parent / "songs"
+from nora import NORA
+SONGS = NORA / "songs"
 BACKSTAGE = "http://127.0.0.1:8972"
 CONFIG = HERE / "front_door.json"
 AUDIO_CACHE = Path.home() / "music-models" / "bar_front_audio"

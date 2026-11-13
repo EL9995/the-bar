@@ -1,0 +1,24 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "bar-room",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "room/serve_room.py",
+        "8972"
+      ],
+      "port": 8972
+    },
+    {
+      "name": "rooftop",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "room/serve_room.py",
+        "8976",
+        "rooftop"
+      ],
+      "port": 8976
+    }
+  ]
+}

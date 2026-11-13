@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Turn a GPT sprite sheet on magenta into clean frames sized for the room.
 
-    ~/.venvs/diffsinger/bin/python bar/room/build_sprites.py art/sprites/qipao_green_sheet.png qipao_green
+    ~/.venvs/diffsinger/bin/python room/build_sprites.py art/sprites/qipao_green_sheet.png qipao_green
 
 Writes art/sprites/<name>.png (frames side by side, bottoms aligned) and <name>.json.
 The first frame must be the standing pose. It sets the size: STAND sprite pixels

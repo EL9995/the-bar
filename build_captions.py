@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Turn a song folder into a two-lane caption track for The Bar: what the band does and what she sings.
 
-    ~/.venvs/diffsinger/bin/python bar/build_captions.py 03_the-last-boat [08_empty-chair ...]
+    ~/.venvs/diffsinger/bin/python build_captions.py 03_the-last-boat [08_empty-chair ...]
 
 Music lane: measured from the Demucs stems. Facts only, no adjectives. Lyric lane: lyrics.txt lines timed
 by aligning them to the DiffSinger clip labels (SOFA TextGrids) placed back at song time. A line with no
@@ -16,7 +16,7 @@ from scipy.signal import fftconvolve
 scipy.signal.hann = scipy.signal.windows.hann   # this librosa predates its removal from scipy.signal
 from pypinyin import lazy_pinyin
 
-ROOT = Path(__file__).resolve().parent.parent
+from nora import BAR, NORA
 WORK = Path.home() / "music-models/diffsinger/work"
 SR, FR = 22050, 0.05
 NAMES = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]
@@ -247,13 +247,13 @@ def music_events(st, lines, notes, dur):
 
 
 def build(song):
-    d = ROOT / "songs" / song
+    d = NORA / "songs" / song
     st = {k: load(d / "stems" / f"{k}.wav") for k in ("vocals", "drums", "bass", "other")}
     dry = load(d / "stems" / "vocals_dry.wav")
     dur = round(len(st["vocals"]) / SR, 2)
-    # Songs kept out of the melody model (city pop, tango) have their notes in bar/notes instead.
-    notes_path = ROOT / "melody/notes" / f"{song}.json"
-    notes = json.loads((notes_path if notes_path.exists() else ROOT / "bar/notes" / f"{song}.json").read_text())
+    # Songs kept out of the melody model (city pop, tango) have their notes in this repo's notes folder instead.
+    notes_path = NORA / "melody/notes" / f"{song}.json"
+    notes = json.loads((notes_path if notes_path.exists() else BAR / "notes" / f"{song}.json").read_text())
     recipe = json.loads((d / "recipe.json").read_text())
     syl, confs = sung_syllables(song, dry)
     lines = read_lyrics(d)
@@ -286,7 +286,7 @@ def build(song):
            "key": key if kc >= 0.7 and kc - ac >= 0.05 else "unclear", "key_match": kc, "key_runner_up": alt, "tempo_bpm": bpm, "tempo_could_be_felt_at": felt_double, "tempo_by_stretch": per,
            "vocal_range": f"{note(notes['_range'][0])} to {note(notes['_range'][1])}", "withheld_notes_needing_ear": notes["_withheld"],
            "style_tags_given_to_the_music_model": style, "events": ev}
-    (ROOT / "bar/captions" / f"{song}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    (BAR / "captions" / f"{song}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     t = sum(1 for l in lines if "t" in l and not l.get("approx")); ap = sum(1 for l in lines if l.get("approx")); no = sum(1 for l in lines if "t" not in l)
     print(f"{song}: {dur}s key {key} ({kc}; next {alt} {ac}) notes-key {notes['key']} bpm {bpm} {per} | clips located {sum(c>=.7 for c in confs)}/{len(confs)} min conf {min(confs):.2f} "
           f"| lines timed {t}, approx {ap}, untimed {no} of {len(lines)} | english {'yes' if en else 'NO'} | events {len(ev)}")

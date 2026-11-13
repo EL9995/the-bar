@@ -9,7 +9,7 @@ AI-made and handed to everyone at the table on their next listen.
 Klein is Flux.2 Klein in Draw Things (its HTTP API on port 7860 must be on). One drawing at a time,
 none while a big job runs. Sketches go to ~/music-models/bar_gifts at unguessable names, outside git,
 and the front door serves them through its gift route. Run with the Pillow venv to label a file:
-    ~/.venvs/separator/bin/python bar/sketch_artist.py --label IN.png OUT.jpg
+    ~/.venvs/separator/bin/python sketch_artist.py --label IN.png OUT.jpg
 """
 
 import base64

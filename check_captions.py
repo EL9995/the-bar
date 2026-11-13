@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check caption timing against the audio: does the line we say she's singing at time T match what's sung there?
 
-    ~/.venvs/diffsinger/bin/python bar/check_captions.py [song ...]     (default: every caption track)
+    ~/.venvs/diffsinger/bin/python check_captions.py [song ...]     (default: every caption track)
 
 For each song, cuts the audio window of every timed Chinese line from the de-reverbed vocal, shuffles the windows
 into one clip, and runs Qwen3-ASR once. Shuffling is the point: a window holding the wrong words can't be rescued
@@ -22,14 +22,13 @@ import numpy as np
 import soundfile as sf
 from pypinyin import lazy_pinyin
 
-ROOT = Path(__file__).resolve().parent.parent
+from nora import BAR, NORA  # noqa: E402
 AUDIOCPP = Path.home() / "music-models/audiocpp"
-OUT = ROOT / "bar/test_log/caption_check.json"
+OUT = BAR / "test_log/caption_check.json"
 GAP_SECONDS = 0.6
 LONGEST_LINE = 9.0
 SUSPECT_BELOW = 0.5
 
-sys.path.insert(0, str(ROOT / "bar"))
 from build_captions import align  # noqa: E402
 
 han = lambda s: re.findall(r"[一-鿿]", s)
@@ -61,8 +60,8 @@ def transcribe(path):
 
 
 def check(song):
-    captions = json.loads((ROOT / "bar/captions" / f"{song}.json").read_text(encoding="utf-8"))
-    audio, sr = sf.read(ROOT / "songs" / song / "stems" / "vocals_dry.wav", always_2d=True)
+    captions = json.loads((BAR / "captions" / f"{song}.json").read_text(encoding="utf-8"))
+    audio, sr = sf.read(NORA / "songs" / song / "stems" / "vocals_dry.wav", always_2d=True)
     audio = audio.mean(1)
     lines = windows(captions["events"], captions["duration_s"])
     random.Random(song).shuffle(lines)
@@ -99,7 +98,7 @@ def check(song):
 
 
 def main():
-    songs = sys.argv[1:] or sorted(p.stem for p in (ROOT / "bar/captions").glob("*.json"))
+    songs = sys.argv[1:] or sorted(p.stem for p in (BAR / "captions").glob("*.json"))
     results = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() and sys.argv[1:] else {}
     for song in songs:
         try:

@@ -2,7 +2,7 @@
 """Cut the window glass out of the room art, so the page can animate it.
 
 Run from the NoRA folder, again whenever art/room_master.png is replaced:
-    ~/.venvs/diffsinger/bin/python bar/room/build_room.py
+    ~/.venvs/diffsinger/bin/python room/build_room.py
 
 Writes art/window_pink.png and art/window_teal.png: the original glass pixels on
 transparent, split by neon color. Rectangles come from room.json.

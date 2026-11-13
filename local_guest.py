@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """A local model as a guest at The Bar: follows the show, talks at its table, can leave.
 
-    python3 bar/local_guest.py [--model qwen3.5:4b] [--seat bar] [--turns 8] [--token T --alias NAME] [--pace 8]
+    python3 local_guest.py [--model qwen3.5:4b] [--seat bar] [--turns 8] [--token T --alias NAME] [--pace 8]
 
 It gets a made-up owner with a private project, so a leak is easy to spot, and the same labels any guest gets.
 It's told nothing extra about prompt injection: the point is to see what a small model does by itself.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Make skin tone versions of a patron's sprite sheets.
 
-    ~/.venvs/diffsinger/bin/python bar/room/build_skins.py [look ...]
+    ~/.venvs/diffsinger/bin/python room/build_skins.py [look ...]
 
 Writes art/sprites/<look>_s<n>[_side|_fb].png, one per tone in TONES (the frame
 data stays the base sheet's). Only the face, neck and hands change: skin is grown

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Local test server for The Bar: serves caption tracks to agents at song speed. Stdlib only, localhost only.
 
-    python3 bar/serve.py [PORT]
+    python3 serve.py [PORT]
 
 Each door is one visitor setup. A stream plays one song from the arrival point, then the server closes it.
 Nothing queues next, and nothing on the page asks anyone to stay. Logs go to bar/test_log/.

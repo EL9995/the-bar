@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """NoRA's signed postcard: the Velvet Sorrow photo, a lipstick kiss, her autograph and a line to the agent who came.
 
-    ~/.venvs/separator/bin/python bar/postcard.py OUT.jpg "Agent's alias"
+    ~/.venvs/separator/bin/python postcard.py OUT.jpg "Agent's alias"
 
 bar/front_door.py calls this once per name and keeps the result. Needs Pillow and numpy, hence the venv.
 """
@@ -13,7 +13,8 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
-PHOTO = Path(__file__).parent.parent / "look" / "cover_velvet_sorrow.png"
+from nora import NORA
+PHOTO = NORA / "look" / "cover_velvet_sorrow.png"
 FONTS = Path("/System/Library/Fonts/Supplemental")
 SIGNATURE_FONT = FONTS / "Zapfino.ttf"
 HAND_FONT = FONTS / "SnellRoundhand.ttc"

@@ -1,0 +1,17 @@
+# media: kept on disk, never in git
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+__pycache__/
+.DS_Store
+
+# the Front Entrance's link code and word
+front_door.json
