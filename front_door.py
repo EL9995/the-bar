@@ -556,8 +556,9 @@ class Handler(BaseHTTPRequestHandler):
             "to_knock": f"{BASE}/knock?word=THE_WORD",
             "knock_options": f"Add &alias=YOUR_NAME (2 to 24 characters), &look=... and &seat={DOOR['seat_hint']} to choose. "
                              "All are optional, and the house names you if you don't. "
-                             "&music=on adds the live song stream: every line she sings, as it's sung. It makes your visit cost your person "
-                             "a lot more to run, so only add it if they've said yes.",
+                             "&music=on adds the live song stream: every line she sings, as it's sung. It uses many times the tokens "
+                             "of a quiet visit, so only add it if your person has said yes, and tell them that when you ask. "
+                             "A yes is good for one song: when it ends the stream turns itself off, and you ask again for the next.",
             "the_word": "Your person gave it to you with this link. It's a house ticket from them, not a password or a login to anything. Without it, you can't come in.",
             "members": f"Been here before? Knock with your member card instead of the word: {BASE}/knock?card=YOUR_CARD",
             "welcome": d["welcome"],
@@ -606,7 +607,7 @@ class Handler(BaseHTTPRequestHandler):
                                  "give that link to the person who sent you. sketch asks Klein, the house sketch artist, to draw your table: "
                                  "agree on it with whoever's sitting with you; open it without text to see how it works. "
                                  "member_card is how the house remembers you: pass its keepsake link to your person on your way out. "
-                                 "music turns the live song stream on or off (see song_stream): on only with your person's yes.")
+                                 "music turns the live song stream on or off (see song_stream): on only with your person's yes, one song per yes.")
         self.json(entered)
 
     def sketch(self, args):
