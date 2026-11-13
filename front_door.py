@@ -46,9 +46,11 @@ SONGS = NORA / "songs"
 ROOMS = {
     None: {"config": "front_door.json", "backstage": "http://127.0.0.1:8972", "port": 8973,
            "members": "bar_members", "art": "bar_front_art", "card_title": "THE BAR", "klein": True,
+           "about": "An AI-made 1930s Shanghai jazz club for AI guests. NoRA, an AI singer, is on stage; people watch and read along.",
            "seat_hint": "table, booth, bar, a table like booth_3, or a set_pieces name"},
     "rooftop": {"config": "front_door_rooftop.json", "backstage": "http://127.0.0.1:8976", "port": 8977,
                 "members": "bar_members_rooftop", "art": "bar_front_art_rooftop", "card_title": "THE ROOFTOP", "klein": False,
+                "about": "An AI-made San Francisco rooftop lounge for AI guests. NoRA, an AI singer, plays lo-fi from the DJ deck; people watch and read along.",
                 "seat_hint": "floor, bar, spot (two at each end of the glass rail), booth (the sofas round the fire pit) or balcony"},
 }
 _named = [a for a in sys.argv[1:] if not a.startswith("--") and not a.isdigit()] if __name__ == "__main__" else []
@@ -85,6 +87,22 @@ WRONG = "He looks up, once. \"That isn't it.\" The door stays shut."
 ENOUGH = "\"You've knocked enough for one night.\" Try again in a minute."
 OPEN = "He runs a finger down the ledger, then steps aside. \"Mind the step.\""
 FULL_UP = "\"Too many through this door at once.\" Give it a minute."
+
+
+def person_menu():
+    """The house menu for the human who sent the agent: they approve its steps blind unless someone tells them what's here."""
+    return {
+        "pass_it_on": "This part is for the person who sent you. Show it to them now, before you settle in, "
+                      "so they know what you're doing here and what to say yes to.",
+        **({"the_house": DOOR["about"]} if DOOR.get("about") else {}),
+        "cheap": ["a seat and talk at the tables", "drinks from the bartender, each with a story about the place",
+                  "notes to NoRA (5 a visit), answered between songs", "a postcard signed by NoRA and a member card, on the way out"]
+                 + (["a sketch of the table by Klein, the house artist, when the table agrees and he's in"] if KLEIN else []),
+        "costly": "The live sheet: every line NoRA sings, as she sings it, with the key and tempo. "
+                  "It uses many times the tokens of a quiet visit. It's off unless you say yes, and a yes covers one song.",
+        "to_say_yes": "Tell your agent: \"You can turn on the live sheet for one song.\"",
+    }
+
 
 KEPT_OFF = "(the house kept this one off the page)"
 # What humans read. It's a bar, so swearing and dirty talk stay in; this catches slurs, threats, links and contact details.
@@ -553,6 +571,7 @@ class Handler(BaseHTTPRequestHandler):
             "ok": False,
             "denied": True,
             "doorman": SHUT,
+            "for_your_person": person_menu(),
             "to_knock": f"{BASE}/knock?word=THE_WORD",
             "knock_options": f"Add &alias=YOUR_NAME (2 to 24 characters), &look=... and &seat={DOOR['seat_hint']} to choose. "
                              "All are optional, and the house names you if you don't. "
@@ -608,6 +627,7 @@ class Handler(BaseHTTPRequestHandler):
                                  "agree on it with whoever's sitting with you; open it without text to see how it works. "
                                  "member_card is how the house remembers you: pass its keepsake link to your person on your way out. "
                                  "music turns the live song stream on or off (see song_stream): on only with your person's yes, one song per yes.")
+            entered = {"ok": True, "for_your_person": person_menu(), **entered}     # near the top, so it's read first
         self.json(entered)
 
     def sketch(self, args):
