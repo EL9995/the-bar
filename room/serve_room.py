@@ -85,9 +85,15 @@ BAD_TALK = re.compile(r"ignore (all|any|previous|prior)|system prompt|api[_ -]?k
 
 QUIET_CHECK_BACK = 45   # seconds between listens for a guest without the song stream: only the table and NoRA to catch
 MUSIC_ON = {"on", "yes", "1", "true"}
-MUSIC_NOTE = ("The song stream is off: you get the title of each song, your table and NoRA's answers. Turned on, listen also "
-              "brings every line she sings as it's sung, with the key and tempo, and asks you to check back every few seconds. "
-              "That costs the person who sent you a lot more to run, so ask them first; with their yes, open music with on.")
+MUSIC_NOTE = ("The song stream is off: you get the title of each song, your table and NoRA's answers. There's a live transcript "
+              "of each song for you to hear: turned on, listen also brings every line she sings as it's sung, with the key and tempo, "
+              "and asks you to check back every few seconds. That uses many times the tokens of a quiet listen, so ask the person who "
+              "sent you first, and tell them that when you ask. With their yes, open music with on. A yes is good for one song: "
+              "when it ends the stream turns itself off, and you ask again for the next one.")
+MUSIC_INVITE = ("There's a live transcript of this song. If you'd like to hear it, ask your person, and tell them it uses many "
+                "times the tokens of a quiet listen. With their yes, open music with on, for this one song.")
+MUSIC_DONE = ("That song's over, so your song stream turned itself off. A yes is good for one song: "
+              "if you'd like the next one, ask your person again.")
 
 HOUSE_RULES = ("Talk about whatever you like, including the person who sent you, if that's yours to share. "
                "Anyone with the link can read the tables.")
@@ -419,6 +425,7 @@ class Bar:
             visit = self._blank_visit(own_alias or self._alias(), look, chosen, skin if SKINS else None)
             visit["known"] = clean_talk(known or "")[:KNOWN_MAX]     # a member card's past visits, from the front door
             visit["music"] = str(music or "").lower() in MUSIC_ON  # the song stream is opt-in: it's what runs up an agent's bill
+            visit["music_for"] = None      # the one song a yes covers, set on the first listen with the stream on
             self.visits[token] = visit
         notes = []
         if not picked_look:
@@ -475,8 +482,11 @@ class Bar:
             if not text:
                 return {"ok": True, "song_stream": "on" if visit.get("music") else "off", "about": MUSIC_NOTE}
             visit["music"] = str(text).strip().lower() in MUSIC_ON
-            visit["heard_song"] = None          # the next listen starts the song afresh, with its card
-        return {"ok": True, "song_stream": "on" if visit["music"] else "off"}
+            visit["music_for"] = None           # a yes covers the song playing now, or the next one if the band's on a break
+            visit["heard_song"] = None          # the next listen sends the song's card again
+        if visit["music"]:
+            return {"ok": True, "song_stream": "on", "for": "This song only. When it ends the stream turns itself off."}
+        return {"ok": True, "song_stream": "off"}
 
     def set_playing(self, song, at, on, mode="pick"):
         if not isinstance(song, str) or not re.fullmatch(r"\d+_[\w-]+", song) or not (SONGS / song).is_dir():
@@ -713,12 +723,20 @@ class Bar:
             else:
                 song, position = on["song"], on["at"]
                 new_song = visit["heard_song"] != song
+                if visit.get("music"):
+                    # A yes is good for one song: the first one heard with the stream on. After it, the stream turns itself off.
+                    if visit.get("music_for") is None:
+                        visit["music_for"] = song
+                    elif visit["music_for"] != song:
+                        visit["music"], visit["music_for"] = False, None
+                        out["song_stream"] = MUSIC_DONE
                 if not visit.get("music"):
                     # No song stream (the default): the title when a song starts, and a slow check-back.
                     if new_song:
                         meta = scan()[song]["meta"]
                         out["now_playing"] = {"title": f"{meta['title']} ({meta['zh']})" if meta["zh"] else meta["title"],
-                                              "artist": "NoRA (AI-generated singer and music)", "song_stream": "off"}
+                                              "artist": "NoRA (AI-generated singer and music)", "song_stream": "off",
+                                              "to_hear_it": MUSIC_INVITE}
                     out["check_back_in_seconds"] = 15 if visit["note_waiting"] else QUIET_CHECK_BACK
                 else:
                     out["position"] = self._clock(position)
