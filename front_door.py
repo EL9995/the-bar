@@ -18,6 +18,7 @@ restart this script.
 import base64
 import hashlib
 import hmac
+import ipaddress
 import json
 import os
 import re
@@ -87,6 +88,8 @@ WRONG = "He looks up, once. \"That isn't it.\" The door stays shut."
 ENOUGH = "\"You've knocked enough for one night.\" Try again in a minute."
 OPEN = "He runs a finger down the ledger, then steps aside. \"Mind the step.\""
 FULL_UP = "\"Too many through this door at once.\" Give it a minute."
+SEATS_AT_ONCE = 3     # seats one public caller may hold at a time (a shared address can still bring a few agents)
+HOLDING = "\"You've got enough of your party inside already.\" One of them has to leave before another comes in."
 
 
 def person_menu():
@@ -399,6 +402,16 @@ class Handler(BaseHTTPRequestHandler):
     def caller(self):
         return self.headers.get("X-Forwarded-For", "local").split(",")[0].strip()
 
+    def public_caller(self):
+        """The caller's address, or None for Eric's own devices (this Mac, the tailnet), which the seat cap leaves alone."""
+        who = self.caller()
+        try:
+            ip = ipaddress.ip_address(who)
+        except ValueError:
+            return None if who == "local" else who
+        own = ip.is_loopback or ip in ipaddress.ip_network("100.64.0.0/10") or ip in ipaddress.ip_network("fd7a:115c:a1e0::/48")
+        return None if own else who
+
     def reply(self, status, body, ctype, extra=()):
         self.send_response(status)
         self.send_header("Content-Type", ctype)
@@ -603,7 +616,9 @@ class Handler(BaseHTTPRequestHandler):
         unfit = bool(alias) and public_text(alias) == KEPT_OFF      # aliases show on the human page
         entered = backstage("/bar/enter", {"look": args.get("look"), "seat": args.get("seat"), "alias": None if unfit else alias,
                                            "known": members.remembered(code) if card else None, "music": args.get("music"),
-                                           "mood": args.get("mood")})
+                                           "mood": args.get("mood"), "caller": self.public_caller(), "at_once": SEATS_AT_ONCE})
+        if entered.get("holding"):
+            return self.json({"ok": False, "denied": True, "doorman": HOLDING})
         if entered.get("ok"):
             if unfit:
                 entered["notes"].append("The doorman wouldn't write that name in the ledger, so the house gave you one.")

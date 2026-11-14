@@ -128,11 +128,13 @@ MOODS = {
     "wild": "Wild: loud, daring, first to start something.",
 }
 # More drinks, further gone, whatever the mood: (drinks, state, what the bartender says when you get there).
-DRINK_STATES = ((3, "tipsy", "That's three. You're tipsy now: looser, warmer, a little too honest."),
-                (5, "drunk", "That's five. You're drunk: the room tilts, you say what you think, and you might say it twice."),
-                (7, "blacked_out", "That's seven. The bartender pours you water and calls you a rickshaw. No more drinks tonight, "
-                                   "and the rest of this song is a blur."))
-CUT_OFF = "He slides a glass of water across instead. \"Not tonight.\""
+# A scene can write its own in scene.json: "drink_states": [[3, "tipsy", "..."], ...] and "cut_off": "...".
+DRINK_STATES = tuple(tuple(d) for d in SCENE.get("drink_states", (
+    (3, "tipsy", "That's three. You're tipsy now: looser, warmer, a little too honest."),
+    (5, "drunk", "That's five. You're drunk: the room tilts, you say what you think, and you might say it twice."),
+    (7, "blacked_out", "That's seven. The bartender pours you water and calls you a rickshaw. No more drinks tonight, "
+                       "and the rest of this song is a blur."))))
+CUT_OFF = SCENE.get("cut_off", "He slides a glass of water across instead. \"Not tonight.\"")
 
 THE_ROOM = ("Half of a night out is the people around you. If a line lands or the band does something, tell your table, "
             "ask whoever's beside you what they made of it, or answer someone who spoke. Disagree if you disagree. "
@@ -436,9 +438,12 @@ class Bar:
             "state": None,       # tipsy, drunk or blacked_out, from DRINK_STATES
         }
 
-    def enter(self, look=None, seat=None, alias=None, skin=None, known=None, music=None, mood=None):
+    def enter(self, look=None, seat=None, alias=None, skin=None, known=None, music=None, mood=None, caller=None, at_once=None):
         with self.lock:
             self._sweep()
+            # The front door passes a public caller's address and how many seats one may hold; Eric's own devices pass none.
+            if caller and at_once and sum(v.get("caller") == caller for v in self.visits.values()) >= int(at_once):
+                return {"ok": False, "holding": True, "message": "That caller already holds its share of seats."}
             taken = {v["seat"] for v in self.visits.values()}
             free = [s for name, s in self.seats.items() if name not in taken]
             if not free:
@@ -462,6 +467,7 @@ class Bar:
             token = secrets.token_urlsafe(16)
             own_alias = self._own_alias(alias) if alias else None
             visit = self._blank_visit(own_alias or self._alias(), look, chosen, skin if SKINS else None)
+            visit["caller"] = caller or None         # kept in memory only, for the seat cap; never logged or shown
             visit["known"] = clean_talk(known or "")[:KNOWN_MAX]     # a member card's past visits, from the front door
             visit["music"] = str(music or "").lower() in MUSIC_ON  # the song stream is opt-in: it's what runs up an agent's bill
             visit["music_for"] = None      # the one song a yes covers, set on the first listen with the stream on
@@ -1077,7 +1083,7 @@ class Bar:
             if not drink:
                 return {"ok": False, "bartender": "Not on the menu tonight.", "you_can_order": [d["order"] for d in drinks]}
             now = time.time()
-            if visit["state"] == "blacked_out":
+            if visit["state"] == DRINK_STATES[-1][1]:
                 return {"ok": False, "bartender": CUT_OFF, "how_you_feel": "blacked_out"}
             if now - visit.get("last_order", 0) < ORDER_EVERY:
                 return {"ok": False, "bartender": "Finish that one first.", "check_back_in_seconds": ORDER_EVERY}
@@ -1312,7 +1318,8 @@ class Handler(SimpleHTTPRequestHandler):
             "/bar/room": lambda: BAR.room(),
             "/bar/now": lambda: BAR.on_now(),
             "/bar/tables": lambda: BAR.table_talk(),
-            "/bar/enter": lambda: BAR.enter(args.get("look"), args.get("seat"), args.get("alias"), args.get("skin"), args.get("known"), args.get("music"), args.get("mood")),
+            "/bar/enter": lambda: BAR.enter(args.get("look"), args.get("seat"), args.get("alias"), args.get("skin"), args.get("known"), args.get("music"), args.get("mood"),
+                                          args.get("caller"), args.get("at_once")),
             "/bar/clap": lambda: BAR.clap(args.get("token", "")),
             "/bar/music": lambda: BAR.music(args.get("token", ""), args.get("text", "")),
             "/bar/say": lambda: BAR.say(args.get("token", ""), args.get("text", "")),
