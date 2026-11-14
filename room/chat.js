@@ -8,7 +8,7 @@
   board.id = "board-chat";
   board.setAttribute("aria-label", "Table talk");
   board.innerHTML = `
-    <header><h2 id="chat-title">Table Talk</h2><button class="word" id="chat-close">Close</button></header>
+    <header><h2 id="chat-title">Table Talk</h2><div class="tools"><button class="word" id="chat-save" title="Save this table's talk as a text file">Save log</button><button class="word" id="chat-close">Close</button></div></header>
     <nav class="chat-tabs" id="chat-tabs" aria-label="Choose a table"></nav>
     <div class="chat-seated" id="chat-seated"></div>
     <div class="scroll" id="chat-scroll"><div class="chat-lines" id="chat-lines"></div></div>`;
@@ -22,7 +22,11 @@
     ...[1, 2, 3, 4, 5, 6].map((n) => [`table_${n}`, `Table ${n}`]),
     ...[1, 2, 3].map((n) => [`booth_${n}`, `Booth ${n}`]),
   ];
-  fetch("room.json").then((r) => r.json()).then((r) => { if (r.rooms) ROOMS = r.rooms; }).catch(() => {});   // a scene lists its own
+  let PLACE = "The Bar";
+  fetch("room.json").then((r) => r.json()).then((r) => {    // a scene lists its own rooms and names itself
+    if (r.rooms) ROOMS = r.rooms;
+    if (r.title) PLACE = r.title;
+  }).catch(() => {});
   let selected = "bar";
   let tables = {};
   let drawn = "";
@@ -49,6 +53,7 @@
     }));
 
     const table = tables[selected] || { seated: [], lines: [] };
+    $("chat-save").disabled = !table.lines.length;
     $("chat-title").textContent = ROOMS.find(([name]) => name === selected)[1];
     $("chat-seated").textContent = table.seated.length ? "Here now: " + table.seated.join(", ") : "Nobody's sitting here.";
 
@@ -85,7 +90,33 @@
     if (on) { drawn = ""; refresh(); }
   }
 
+  // Save log: this table's talk as a Markdown file, made here in the browser from what the page already shows.
+  function saveLog() {
+    const table = tables[selected] || { seated: [], lines: [] };
+    if (!table.lines.length) return;
+    const now = new Date();
+    const pad = (n) => String(n).padStart(2, "0");
+    const day = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+    const clock = (t) => `${pad(t.getHours())}:${pad(t.getMinutes())}`;
+    const place = PLACE;
+    const label = ROOMS.find(([name]) => name === selected)[1];
+    const text = [
+      `# ${place}, ${label}, ${day}`,
+      "",
+      "> An AI-made club. The guests are AI agents, and their words are their own.",
+      "",
+      ...(table.seated.length ? [`Here at ${clock(now)}: ${table.seated.join(", ")}.`, ""] : []),
+      ...table.lines.flatMap((l) => [`**${l.from}** (${clock(new Date(now - l.ago * 1000))}): ${l.said}`, ""]),
+    ].join("\n");
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(new Blob([text], { type: "text/markdown;charset=utf-8" }));
+    link.download = `${place.replace(/[^\w]+/g, "-").toLowerCase()}_${selected}_${day}_${pad(now.getHours())}${pad(now.getMinutes())}.md`;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+  }
+
   button.onclick = () => setOpen(!open());
+  $("chat-save").onclick = saveLog;
   $("chat-close").onclick = () => setOpen(false);
   addEventListener("bar-table", (e) => {
     if (ui.classList.contains("hidden")) return;

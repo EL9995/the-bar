@@ -53,6 +53,7 @@
 #ui button.icon svg { width: calc(27 * var(--u)); height: calc(27 * var(--u)); display: block; }
 #ui button.icon.big svg { width: calc(36 * var(--u)); height: calc(36 * var(--u)); }
 #ui button.word { height: calc(38 * var(--u)); padding: 0 calc(6 * var(--u)); font-weight: 600; letter-spacing: .04em; }
+#ui button.word:disabled { opacity: .4; cursor: default; }
 
 /* Plaque */
 .np { display: flex; gap: calc(8 * var(--u)); align-items: baseline; color: var(--ink); white-space: nowrap; overflow: hidden; font-size: calc(17 * var(--u)); }
