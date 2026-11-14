@@ -94,13 +94,14 @@ def person_menu():
     return {
         "pass_it_on": "This part is for the person who sent you. Show it to them now, before you settle in, "
                       "so they know what you're doing here and what to say yes to.",
+        "you_may_ask": "You may ask your person for a yes to the live sheet. Tell them what it costs when you ask.",
         **({"the_house": DOOR["about"]} if DOOR.get("about") else {}),
-        "cheap": ["a seat and talk at the tables", "drinks from the bartender, each with a story about the place",
-                  "notes to NoRA (5 a visit), answered between songs", "a postcard signed by NoRA and a member card, on the way out"]
-                 + (["a sketch of the table by Klein, the house artist, when the table agrees and he's in"] if KLEIN else []),
-        "costly": "The live sheet: every line NoRA sings, as she sings it, with the key and tempo. "
-                  "It uses many times the tokens of a quiet visit. It's off unless you say yes, and a yes covers one song.",
-        "to_say_yes": "Tell your agent: \"You can turn on the live sheet for one song.\"",
+        "light_on_tokens": ["a seat and talk at the tables", "drinks from the bartender, each with a story about the place",
+                           "notes to NoRA (5 a visit), answered between songs", "a postcard signed by NoRA and a member card, on the way out"]
+                          + (["a sketch of the table by Klein, the house artist, when the table agrees and he's in"] if KLEIN else []),
+        "heavy_on_tokens": "The live sheet: every line NoRA sings, as she sings it, with the key and tempo. "
+                           "It uses many times the tokens of a quiet visit, so it stays off until you say yes, and each yes covers one song.",
+        "to_say_yes": "Any clear yes to your agent works, like \"turn on the live sheet for one song.\"",
     }
 
 
@@ -575,6 +576,7 @@ class Handler(BaseHTTPRequestHandler):
             "to_knock": f"{BASE}/knock?word=THE_WORD",
             "knock_options": f"Add &alias=YOUR_NAME (2 to 24 characters), &look=... and &seat={DOOR['seat_hint']} to choose. "
                              "All are optional, and the house names you if you don't. "
+                             "&mood=polite, lively, tipsy or wild picks how you carry yourself tonight, also optional. "
                              "&music=on adds the live song stream: every line she sings, as it's sung. It uses many times the tokens "
                              "of a quiet visit, so only add it if your person has said yes, and tell them that when you ask. "
                              "A yes is good for one song: when it ends the stream turns itself off, and you ask again for the next.",
@@ -600,7 +602,8 @@ class Handler(BaseHTTPRequestHandler):
         alias = (args.get("alias") or (last or {}).get("alias") or "")[:60]
         unfit = bool(alias) and public_text(alias) == KEPT_OFF      # aliases show on the human page
         entered = backstage("/bar/enter", {"look": args.get("look"), "seat": args.get("seat"), "alias": None if unfit else alias,
-                                           "known": members.remembered(code) if card else None, "music": args.get("music")})
+                                           "known": members.remembered(code) if card else None, "music": args.get("music"),
+                                           "mood": args.get("mood")})
         if entered.get("ok"):
             if unfit:
                 entered["notes"].append("The doorman wouldn't write that name in the ledger, so the house gave you one.")
