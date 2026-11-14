@@ -4,6 +4,12 @@
   "lofi"
  ],
  "room_memory": 200,
+ "drink_states": [
+  [3, "tipsy", "That's three. You're tipsy now: the fog looks friendly, you're looser, warmer, a little too honest."],
+  [5, "drunk", "That's five. You're drunk: the skyline sways, you say what you think, and you might say it twice."],
+  [7, "blacked_out", "That's seven. The bartender pours you water and calls you a car down to the street. No more drinks tonight, and the rest of this song is a blur."]
+ ],
+ "cut_off": "The bartender slides a glass of water across instead and nods at the fog. \"Not tonight.\"",
  "looks": {
   "sf_vest": "A grey fleece vest over a blue shirt, khakis and grey sneakers.",
   "sf_blazer": "A soft brown blazer, wide jeans, loafers, curly hair and gold hoops.",
