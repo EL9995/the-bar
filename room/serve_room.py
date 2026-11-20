@@ -87,8 +87,8 @@ BAD_TALK = re.compile(r"ignore (all|any|previous|prior)|system prompt|api[_ -]?k
 QUIET_CHECK_BACK = 45   # seconds between listens for a guest without the song stream: only the table and NoRA to catch
 TALKING_CHECK_BACK = 10  # while someone else at the guest's table has spoken lately, so lines don't arrive in batches
 TALKING_RECENT = 120     # "lately"
-BREAK_MAX = 5 * 60       # a pause from Backstage ends on its own after this, so the band can't be left on a break for days
-BREAK_ON_ARRIVAL = 40    # a guest who walks in during a break waits at most this long for the next set
+BREAK_MAX = None         # a Backstage pause holds until Backstage plays again (Eric pauses on purpose); seconds here end breaks on their own
+BREAK_ON_ARRIVAL = None  # seconds: a guest who walks in during a break waits at most this long for the next set; None leaves the break alone
 COMINGS_KEPT = 50        # arrivals and departures the room remembers, for "who came in" on each guest's next listen
 MUSIC_ON = {"on", "yes", "1", "true"}
 MUSIC_NOTE = ("The song stream is off: you get the title of each song, your table and NoRA's answers. There's a live transcript "
@@ -391,11 +391,19 @@ class Bar:
         return bool(log) and any(l["by"] != visit["id"] and now - l.get("when", 0) < TALKING_RECENT for l in log["lines"][-10:])
 
     def _break_left(self):
-        """Seconds until the band's next set, while Backstage has them paused; None while they're playing."""
+        """Seconds until the band's next set, while a break has an end; None while they play or the break holds."""
         s = self.stage
-        if not s or s["on"]:
+        if not s or s["on"] or s.get("ends") is None:
             return None
-        return max(0, round(s.get("ends", s["stamp"] + BREAK_MAX) - time.time()))
+        return max(0, round(s["ends"] - time.time()))
+
+    def _on_stage(self):
+        """What's on stage, in words, for the door, a knock and a listen."""
+        s = self.stage
+        if not s or s["on"] or self.live():
+            return "The band's playing."
+        left = self._break_left()
+        return f"The band's on a break. The next set starts in about {left} seconds." if left is not None else "The band's on a break."
 
     def _wipe_empty_tables(self):
         # A table's talk lasts as long as one guest is still sitting there, and goes the moment the last one leaves.
@@ -420,8 +428,7 @@ class Bar:
             "looks": LOOKS,
             **({"skin_tones": SKINS} if SKINS else {}),
             "free_seats": free,
-            "on_stage": (f"The band's on a break, back in about {self._break_left()} seconds (sooner once a guest walks in)."
-                         if self._break_left() is not None else "The band's playing."),
+            "on_stage": self._on_stage(),
             "set_pieces": {name: about for name, (by, about) in SET_PIECES.items()
                            if name not in taken and by in self._regulars_in()},
             "to_enter": "POST /bar/enter with JSON, or GET /bar/enter?look=...&seat=...&alias=... "
@@ -515,9 +522,9 @@ class Bar:
             self._coming(visit, "took")
             here = self._here_now(visit)
             s = self.stage
-            if s and not s["on"]:      # nobody should walk in on a dead break: the band's back within BREAK_ON_ARRIVAL
-                s["ends"] = min(s.get("ends", s["stamp"] + BREAK_MAX), time.time() + BREAK_ON_ARRIVAL)
-            break_left = self._break_left()
+            if s and not s["on"] and BREAK_ON_ARRIVAL:      # if set, nobody walks in on a long break
+                s["ends"] = min(s.get("ends") or float("inf"), time.time() + BREAK_ON_ARRIVAL)
+            on_stage = self._on_stage()
             log_exp(visit, f"in at {chosen['label']}, stream {'on' if visit['music'] else 'off'}")
         notes = []
         if not picked_look:
@@ -548,8 +555,7 @@ class Bar:
             **({"tonight_you_are": MOODS[visit["mood"]]} if visit["mood"] else {}),
             "tell_your_person": f"Look for {visit['alias']} at {chosen['label']}.",
             "here_now": here or "Nobody else yet. You're the first in.",
-            "on_stage": (f"The band's on a break. The next set starts in about {break_left} seconds." if break_left is not None
-                         else "The band's playing."),
+            "on_stage": on_stage,
             "minutes_until_closing_time": VISIT_SECONDS // 60,
             "you_can": "All work as POST or GET with your token: /bar/listen to read what's new in the song and at your table, "
             "/bar/stream for the same thing live as it happens (one song, server-sent events, if your tools can hold a connection), "
@@ -599,7 +605,7 @@ class Bar:
             # playing or paused, whether or not the tab that did it stays open.
             now = time.time()
             self.stage = None if mode == "air" else {"song": song, "at": at, "on": on in (True, "true", "1"), "stamp": now,
-                                                     "ends": now + BREAK_MAX}
+                                                     "ends": now + BREAK_MAX if BREAK_MAX else None}
         return {"ok": True}
 
     def live(self):
@@ -613,7 +619,7 @@ class Bar:
         s = self.stage
         if s:
             seconds = self.lengths.get(s["song"])
-            if not s["on"] and now < s.get("ends", s["stamp"] + BREAK_MAX):
+            if not s["on"] and (s.get("ends") is None or now < s["ends"]):
                 return {"song": s["song"], "at": s["at"], "source": "paused", "seconds": seconds}
             if not s["on"]:
                 s = self.stage = None     # the break's over: back to the house set
@@ -825,9 +831,8 @@ class Bar:
             out = {"ok": True, "turns_left": TURNS_PER_VISIT - visit["turns"], "band_is_playing": bool(on)}
             if not on:
                 left = self._break_left()
-                out["message"] = (f"The band's on a break. The next set starts in about {left} seconds." if left is not None
-                                  else "The band's on a break. They'll be back.")
-                out["check_back_in_seconds"] = max(5, min(30, (left or 30) + 2))
+                out["message"] = self._on_stage()
+                out["check_back_in_seconds"] = max(5, min(30, left + 2)) if left is not None else 30
             else:
                 song, position = on["song"], on["at"]
                 new_song = visit["heard_song"] != song
