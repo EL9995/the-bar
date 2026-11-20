@@ -105,7 +105,9 @@
   let stagePaused = false;   // the DJ has the band paused
   let breakNote = null;
 
-  const GENRES = [["all", "All"], ["torch", "Torch"], ["ballad", "Ballad"], ["lofi", "Lo-Fi"], ["other", "Others"]];
+  // Only the genres the set holds get a tab (the Bar's playlist has no ballads).
+  const GENRES = [["all", "All"], ["torch", "Torch"], ["ballad", "Ballad"], ["lofi", "Lo-Fi"], ["other", "Others"]]
+    .filter(([key]) => key === "all" || songs.some((s) => s.genre === key));
   if (!GENRES.some(([key]) => key === genre)) genre = "all";
 
   // The queue is whatever the chosen genre holds; next and shuffle stay inside it.

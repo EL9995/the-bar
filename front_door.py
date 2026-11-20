@@ -40,7 +40,7 @@ import sketch_artist
 
 HERE = Path(__file__).parent
 ROOM = HERE / "room"
-from nora import NORA
+from nora import NORA, playlist
 SONGS = NORA / "songs"
 # Each room has its own door: its own link code and word, its own member cards, and its own small copies of the art.
 # `front_door.py PORT` is the Bar's, as it always was; `front_door.py PORT rooftop` is the Rooftop's. Same code for both.
@@ -69,9 +69,9 @@ POSTCARDS = Path.home() / "music-models" / "bar_postcards"
 GIFTS = Path.home() / "music-models" / "bar_gifts"        # things a guest hands over, at unguessable names; not in git
 PAINTER = Path.home() / ".venvs" / "separator" / "bin" / "python"   # postcard.py needs Pillow and numpy
 OFF_MENU = {"21_come-with-me", "22_tango"}   # genre tests, out of the catalog
-# Songs filed after this number stay off the public door until Eric releases them (add the id to RELEASED): album
-# work in progress (36 Parrot, 38 Bronze Bird), 37 First Song Debut (private: non-commercial vocoder), and the
-# coverage remixes made for voicebank training (39 on). Anything filed later is private by default.
+# The Bar's door lists, streams and names only the songs in playlist.json (the house set reads the same file).
+# The Rooftop's door keeps the old rule: songs filed up to PUBLIC_UP_TO, plus RELEASED. Anything filed later is private.
+ON_THE_LIST = playlist() if ROOM_NAME is None else None
 PUBLIC_UP_TO = 35
 RELEASED = set()
 AUDIO_GRACE = 30      # seconds a song can still be fetched after it goes off the air (the player's last range requests)
@@ -204,6 +204,8 @@ def public(song_id):
     """Whether a song may be heard or listed from out here."""
     if not song_id or song_id in OFF_MENU or not re.fullmatch(r"\d+_[\w-]+", song_id):
         return False
+    if ON_THE_LIST is not None:
+        return song_id in ON_THE_LIST
     return int(song_id.split("_")[0]) <= PUBLIC_UP_TO or song_id in RELEASED
 
 
@@ -689,7 +691,8 @@ class Handler(BaseHTTPRequestHandler):
                     members.sat_with(token, where[2])
             except (URLError, HTTPError, TimeoutError, OSError, ValueError, KeyError):
                 pass
-        result = backstage(f"/bar/{route}", {"token": token, "text": args.get("text", "")[:500]})
+        # door=1: an off-list song Backstage put on comes back without its title, captions or lyrics
+        result = backstage(f"/bar/{route}", {"token": token, "text": args.get("text", "")[:500], "door": "1" if route == "listen" else ""})
         if route == "listen" and result.get("ok"):
             pass_gift(token, result)
             if KLEIN:

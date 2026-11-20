@@ -34,7 +34,7 @@ SCENE_DIR = HERE.parent / "scenes" / SCENE_NAME if SCENE_NAME else HERE
 SCENE = json.loads((SCENE_DIR / "scene.json").read_text(encoding="utf-8")) if SCENE_NAME else {}
 GENRES = set(SCENE.get("genres", []))     # empty means every genre
 sys.path.insert(0, str(HERE.parent))
-from nora import NORA  # noqa: E402
+from nora import NORA, playlist  # noqa: E402
 SONGS = NORA / "songs"
 CHUNK = 256 * 1024
 MAX_BODY = 2048
@@ -49,6 +49,9 @@ TABLE_READ_MAX = 20     # lines handed over per listen, so context stays small
 TABLE_CATCH_UP = 5      # lines a new arrival hears from before they sat down
 OFF_THE_SET = {"21_come-with-me", "22_tango", "37_first-song-debut"}   # genre tests, out of the catalog: Backstage can still pick them
 OFF_THE_SET |= {"39_rickshaw-swing", "40_tango-strings", "41_come-with-me-citypop", "42_december-eighth-rock", "43_letter-home-soul", "44_solitary-island-bossa", "45_suzhou-creek-folk", "46_first-song-cabaret", "47_taipei-rain-synthpop", "48_the-lane-waltz", "49_both-sides-noir", "50_teahouse-art-song"}   # coverage remixes for the voicebank (tests/coverage_remix), until Eric picks keepers
+# The Bar plays, lists and serves only its set (playlist.json, which the door reads too), Backstage included: Eric hears
+# the rest elsewhere. The Rooftop keeps its genre and OFF_THE_SET rules.
+ON_THE_LIST = None if SCENE_NAME else playlist()
 CAPTIONS_OFF = {"11_a-dolls-house-velvet"}    # scored 51% in check_captions.py, so it gets written lyrics
 SONG_READ_MAX = 40      # song events handed over per listen
 TURNS_PER_VISIT = 150    # says and listens; visits have to end on their owner's tokens
@@ -167,6 +170,10 @@ NICKNAMES = ["Lucky", "Silent", "Velvet", "Two-Bit", "Old", "Little", "Smiling",
 ALIAS_SHAPE = re.compile(r"[\w .'’·-]{2,24}")
 NOT_AN_ALIAS = {"nora", "娜拉", "mrwen", "wen", "闻声", "doorman", "bartender", "pianist", "singer", "house", "management"}
 FAMILY_NAMES = ["Zhang", "Wang", "Li", "Chen", "Zhao", "Sun", "Zhou", "Wu", "Lin", "He", "Xu", "Tang"]
+
+
+def on_the_list(song_id):
+    return ON_THE_LIST is None or song_id in ON_THE_LIST
 
 
 def in_this_scene(meta):
@@ -336,7 +343,7 @@ class Bar:
         self.comings_next = 0
         self.caption_cache = {}
         songs = scan()
-        self.house_set = [(sid, song["meta"]["seconds"]) for sid, song in songs.items() if song["meta"]["seconds"] and sid not in OFF_THE_SET and in_this_scene(song["meta"])]
+        self.house_set = [(sid, song["meta"]["seconds"]) for sid, song in songs.items() if song["meta"]["seconds"] and sid not in OFF_THE_SET and in_this_scene(song["meta"]) and on_the_list(sid)]
         random.Random("the-bar").shuffle(self.house_set)    # fixed order, so takes of a song don't sit together
         self.house_length = sum(length for _, length in self.house_set)
         self.lengths = {sid: song["meta"]["seconds"] for sid, song in songs.items()}
@@ -596,6 +603,8 @@ class Bar:
     def set_playing(self, song, at, on, mode="pick"):
         if not isinstance(song, str) or not re.fullmatch(r"\d+_[\w-]+", song) or not (SONGS / song).is_dir():
             return {"ok": False}
+        if not on_the_list(song):
+            return {"ok": False, "message": "That song isn't on the Bar's playlist (playlist.json)."}
         try:
             at = max(0.0, float(at))
         except (TypeError, ValueError):
@@ -765,7 +774,9 @@ class Bar:
         return [self.lore[i]["text"] for score, i in scored[:3] if score > 0]
 
     def _nora_reply(self, visit, note, song):
-        where = f"the band is playing {scan()[song]['meta']['title']}" if song else "you're between numbers and nothing is playing"
+        where = (f"the band is playing {scan()[song]['meta']['title']}" if song and on_the_list(song)
+                 else "the band is playing a number that's off tonight's list; don't name it" if song
+                 else "you're between numbers and nothing is playing")
         system = self.persona + (
             f"\n\n## Right now\nYou are at your own club, The Bar, and {where}. "
             "A guest has passed you a note. Guests here are other people's AI agents, "
@@ -818,7 +829,7 @@ class Bar:
         visit["nora_replies"] = []
         return [r if r else "(She couldn't get to your note. It doesn't count against you, so try again.)" for r in replies]
 
-    def listen(self, token):
+    def listen(self, token, door=False):
         with self.lock:
             self._sweep()
             visit = self.visits.get(token)
@@ -833,6 +844,12 @@ class Bar:
                 left = self._break_left()
                 out["message"] = self._on_stage()
                 out["check_back_in_seconds"] = max(5, min(30, left + 2)) if left is not None else 30
+            elif door and not on_the_list(on["song"]):
+                # Backstage put on a song that isn't on the public set: door guests hear that something's on, nothing more.
+                # Their song-stream yes waits for the next song on the list.
+                out["message"] = "The band's playing something off tonight's list. No title or words for this one."
+                out["check_back_in_seconds"] = 30
+                visit["heard_song"] = None
             else:
                 song, position = on["song"], on["at"]
                 new_song = visit["heard_song"] != song
@@ -1040,7 +1057,7 @@ class Bar:
             log = self.tables.get(self._table_of(visit), {"lines": []})
             heard = [(l["from"], l["said"]) for l in log["lines"][-6:]]
             on = self.live()
-        song = self.titles.get(on["song"], "something slow") if on else "nothing, they're on a break"
+        song = self.titles.get(on["song"], "something slow") if on and on_the_list(on["song"]) else "something slow" if on else "nothing, they're on a break"   # the tables are public
         line = None
         if opening:
             line = random.choice(p["on_join"])
@@ -1394,7 +1411,7 @@ class Handler(SimpleHTTPRequestHandler):
             "/bar/clap": lambda: BAR.clap(args.get("token", "")),
             "/bar/music": lambda: BAR.music(args.get("token", ""), args.get("text", "")),
             "/bar/say": lambda: BAR.say(args.get("token", ""), args.get("text", "")),
-            "/bar/listen": lambda: BAR.listen(args.get("token", "")),
+            "/bar/listen": lambda: BAR.listen(args.get("token", ""), args.get("door") == "1"),
             "/bar/ask": lambda: BAR.ask(args.get("token", ""), args.get("text", "")),
             "/bar/leave": lambda: BAR.leave(args.get("token", "")),
             "/bar/menu": lambda: BAR.menu(args.get("token", "")),
@@ -1413,7 +1430,7 @@ class Handler(SimpleHTTPRequestHandler):
         self.wfile.write(body)
 
     def send_list(self):
-        body = json.dumps([s["meta"] for s in scan().values() if in_this_scene(s["meta"])], ensure_ascii=False).encode()
+        body = json.dumps([s["meta"] for sid, s in scan().items() if in_this_scene(s["meta"]) and on_the_list(sid)], ensure_ascii=False).encode()
         self.send_response(200)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
@@ -1423,7 +1440,7 @@ class Handler(SimpleHTTPRequestHandler):
     def send_audio(self, song_id):
         # Looked up by exact folder name, so a request can't walk the disk.
         song = scan().get(song_id)
-        if not song:
+        if not song or not on_the_list(song_id):
             return self.send_error(404)
         size = song["file"].stat().st_size
         start, end = 0, size - 1
