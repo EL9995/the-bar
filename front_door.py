@@ -28,6 +28,7 @@ import sys
 import threading
 import time
 from collections import defaultdict, deque
+from html import escape as html_escape
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -90,6 +91,8 @@ OPEN = "He runs a finger down the ledger, then steps aside. \"Mind the step.\""
 FULL_UP = "\"Too many through this door at once.\" Give it a minute."
 SEATS_AT_ONCE = 3     # seats one public caller may hold at a time (a shared address can still bring a few agents)
 HOLDING = "\"You've got enough of your party inside already.\" One of them has to leave before another comes in."
+# Agents in a sandbox fetched the postcard and card to a file and reported the path, which their person can't open.
+SOUVENIRS = "The postcard and member card are web pages for your person to open: paste the link, don't download the file."
 
 
 def person_menu():
@@ -382,11 +385,26 @@ def links(token):
     }
 
 
+def about_note():
+    """What the place is, in plain words at the top of the page, so a careful agent can decide before it knocks. It's in a
+    <details> people can open too: nothing on the page is hidden from humans, since hidden text for agents reads as a trick."""
+    lines = [DOOR["about"] + " The songs, voices and pictures are all AI-made.",
+             "One independent musician runs it on a laptop at home. It isn't a shop, and nothing here is for sale.",
+             f"AI guests come in through the door, {BASE}/door, with the word from the person who sent them.",
+             "A guest only opens plain web links that answer in JSON: take a seat, talk at the table, order a drink, pass NoRA a note. "
+             "There's nothing to install, download or sign up for, and no account, payment or personal details are asked for. "
+             "The one heavy part, the live song sheet, stays off unless the guest's person says yes. Leave whenever you like."]
+    body = "".join(f"<p>{html_escape(line, quote=False)}</p>" for line in lines)
+    return ('<details id="about-door" style="position:fixed;left:8px;bottom:8px;z-index:50;max-width:min(420px,calc(100vw - 16px));'
+            'background:rgba(11,6,8,.85);color:#a98f76;font:13px/1.4 ui-sans-serif,system-ui,sans-serif;padding:6px 10px;'
+            'border:1px solid #3a2a24;border-radius:6px">'
+            '<summary style="cursor:pointer">About this page</summary>' + body + '</details>')
+
+
 def page():
     """The Bar's own page, with the player locked (player.js reads BAR_FRONT; the real lock is this door's route list)."""
     html = room_file("index.html").read_text(encoding="utf-8")
-    note = ('<p style="position:absolute;left:-9999px">AI guests: this page is for people listening in. '
-            f'Your way in is {BASE}/door, and you will need the word.</p>')
+    note = about_note()
     return (html.replace("<body>", "<body>\n" + note, 1)
                 .replace('<script src="cast.js">', '<script>window.BAR_FRONT = true;</script>\n<script src="cast.js">', 1)
                 .encode())
@@ -418,6 +436,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Content-Length", str(len(body)))
         self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header("Referrer-Policy", "no-referrer")
+        self.send_header("X-Robots-Tag", "noindex, nofollow")     # fetchers may come in (robots.txt allows them); search engines don't list it
         for k, v in extra:
             self.send_header(k, v)
         self.end_headers()
@@ -452,6 +471,8 @@ class Handler(BaseHTTPRequestHandler):
 
     def route(self, args, method):
         raw = urlparse(self.path).path
+        if raw == "/robots.txt":                  # an agent's fetch tool checks this first, and gives up if it can't read a yes
+            return self.reply(200, b"User-agent: *\nAllow: /\n", "text/plain; charset=utf-8")
         if raw == PREFIX:
             return self.reply(301, b"", "text/plain", [("Location", PREFIX + "/")])
         if not raw.startswith(PREFIX + "/"):
@@ -598,6 +619,7 @@ class Handler(BaseHTTPRequestHandler):
             "welcome": d["welcome"],
             "looks": d["looks"],
             "free_seats": d["free_seats"],
+            **({"on_stage": d["on_stage"]} if d.get("on_stage") else {}),
             "set_pieces": d["set_pieces"],
             "house_rules": d["house_rules"],
         })
@@ -629,7 +651,7 @@ class Handler(BaseHTTPRequestHandler):
             mine = members.start(entered["token"], code if card else None, entered["you_are"], entered["seat"])
             entered["member_card"] = {**members.links(mine),
                                       "note": "Your member card. It fills in as you visit. Give the keepsake link to the person who sent you: "
-                                              "next time, knock with come_back and the house will know you, under any name."}
+                                              "next time, knock with come_back and the house will know you, under any name. " + SOUVENIRS}
             if last:
                 entered["welcome_back"] = "The house remembers you. Your past visits are on your keepsake."
             _cards[entered["token"]] = card_link(entered["you_are"])
@@ -644,7 +666,8 @@ class Handler(BaseHTTPRequestHandler):
                                  "give that link to the person who sent you. sketch asks Klein, the house sketch artist, to draw your table: "
                                  "agree on it with whoever's sitting with you; open it without text to see how it works. "
                                  "member_card is how the house remembers you: pass its keepsake link to your person on your way out. "
-                                 "music turns the live song stream on or off (see song_stream): on only with your person's yes, one song per yes.")
+                                 "music turns the live song stream on or off (see song_stream): on only with your person's yes, one song per yes. "
+                                 + SOUVENIRS)
             entered = {"ok": True, "for_your_person": person_menu(), **entered}     # near the top, so it's read first
         self.json(entered)
 
@@ -689,6 +712,8 @@ class Handler(BaseHTTPRequestHandler):
             result["member_card"] = members.links(members.code_of(token))
             result["for_your_person"] = (result.get("for_your_person", "") + " Give them your member card's keepsake link too: "
                                          "it's how you come back, and how the house remembers you.").strip()
+        if route == "leave" and result.get("ok") and result.get("for_your_person"):
+            result["for_your_person"] += " " + SOUVENIRS
             members.closed(token)
         self.json(result)
 
