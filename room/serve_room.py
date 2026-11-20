@@ -34,7 +34,7 @@ SCENE_DIR = HERE.parent / "scenes" / SCENE_NAME if SCENE_NAME else HERE
 SCENE = json.loads((SCENE_DIR / "scene.json").read_text(encoding="utf-8")) if SCENE_NAME else {}
 GENRES = set(SCENE.get("genres", []))     # empty means every genre
 sys.path.insert(0, str(HERE.parent))
-from nora import NORA, playlist  # noqa: E402
+from nora import NORA, playlist_genres  # noqa: E402
 SONGS = NORA / "songs"
 CHUNK = 256 * 1024
 MAX_BODY = 2048
@@ -51,7 +51,7 @@ OFF_THE_SET = {"21_come-with-me", "22_tango", "37_first-song-debut"}   # genre t
 OFF_THE_SET |= {"39_rickshaw-swing", "40_tango-strings", "41_come-with-me-citypop", "42_december-eighth-rock", "43_letter-home-soul", "44_solitary-island-bossa", "45_suzhou-creek-folk", "46_first-song-cabaret", "47_taipei-rain-synthpop", "48_the-lane-waltz", "49_both-sides-noir", "50_teahouse-art-song"}   # coverage remixes for the voicebank (tests/coverage_remix), until Eric picks keepers
 # The Bar plays, lists and serves only its set (playlist.json, which the door reads too), Backstage included: Eric hears
 # the rest elsewhere. The Rooftop keeps its genre and OFF_THE_SET rules.
-ON_THE_LIST = None if SCENE_NAME else playlist()
+ON_THE_LIST = None if SCENE_NAME else playlist_genres()   # song id -> genre tab: the Bar files songs by its own groups, not their recipes
 CAPTIONS_OFF = {"11_a-dolls-house-velvet"}    # scored 51% in check_captions.py, so it gets written lyrics
 SONG_READ_MAX = 40      # song events handed over per listen
 TURNS_PER_VISIT = 150    # says and listens; visits have to end on their owner's tokens
@@ -321,7 +321,7 @@ def scan():
                 "n": folder.name.split("_")[0],
                 "title": title,
                 "zh": zh,
-                "genre": genre(folder),
+                "genre": (ON_THE_LIST or {}).get(folder.name) or genre(folder),
                 "seconds": duration(mixes[0]),
                 "lyrics": read_zh(folder / "lyrics.txt"),
                 "lyrics_en": read_en(folder / "lyrics_en.md"),
@@ -347,8 +347,10 @@ class Bar:
         random.Random("the-bar").shuffle(self.house_set)    # fixed order, so takes of a song don't sit together
         self.house_length = sum(length for _, length in self.house_set)
         self.lengths = {sid: song["meta"]["seconds"] for sid, song in songs.items()}
-        self.persona = (PERSONA / "nora_orb.md").read_text(encoding="utf-8")
-        self.lore = json.loads((PERSONA / "nora_orb.lore.json").read_text(encoding="utf-8"))
+        # The Bar's NoRA is the Shanghai one only (build_persona.py --bar); other scenes are other eras, so they keep Orb's.
+        brain = "nora_orb" if SCENE_NAME else "nora_bar"
+        self.persona = (PERSONA / f"{brain}.md").read_text(encoding="utf-8")
+        self.lore = json.loads((PERSONA / f"{brain}.lore.json").read_text(encoding="utf-8"))
         self.notes = queue.Queue(maxsize=NOTES_WAITING_MAX)
         self.nora_bubble = {"says": None, "until": 0}
         self.bartender_bubble = {"says": None, "until": 0}

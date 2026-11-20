@@ -9,8 +9,16 @@ BAR = Path(__file__).resolve().parent
 NORA = Path(os.environ.get("NORA_HOME") or BAR.parent / "NoRA").expanduser().resolve()
 
 
-def playlist():
-    """The Bar's public set (playlist.json): every song id in it, whatever group it's under. Both servers read it."""
+PLAYLIST_GENRES = {"torch": "torch", "lofi": "lofi", "ballad": "ballad", "others": "other"}
+
+
+def playlist_genres():
+    """The Bar's set (playlist.json): song id -> its genre tab, from the group it's listed under. Both servers read it."""
     import json
     data = json.loads((BAR / "playlist.json").read_text(encoding="utf-8"))
-    return frozenset(sid for group, ids in data.items() if group != "about" for sid in ids)
+    return {sid: PLAYLIST_GENRES[group] for group, ids in data.items() if group != "about" for sid in ids}
+
+
+def playlist():
+    """Every song id in the Bar's set, whatever group it's under."""
+    return frozenset(playlist_genres())

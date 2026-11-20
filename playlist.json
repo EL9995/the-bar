@@ -1,6 +1,7 @@
 {
- "about": "The Bar's set: the only songs the house set plays, Backstage lists and picks, and the door lists, streams or names. Add a new render's folder name here to put it on; restart both servers after an edit. The Rooftop keeps its own rules.",
+ "about": "The Bar's set: the only songs the house set plays, Backstage lists and picks, and the door lists, streams or names. A song's group here is its genre tab on the Bar, whatever its recipe says. Add a new render's folder name here to put it on; restart both servers after an edit. The Rooftop keeps its own rules.",
  "torch": [
+  "01_velvet-sorrow",
   "02_neon-rain",
   "05_lamplight",
   "08_empty-chair",
@@ -10,22 +11,35 @@
   "18_the-lane",
   "27_first-song",
   "28_nora",
-  "29_both-sides-wine"
+  "29_both-sides-wine",
+  "76_calendar-girl"
  ],
  "lofi": [
   "04_sing-till-dawn",
   "07_old-letters",
   "09_a-dolls-house",
   "16_rickshaw",
-  "20_the-teahouse"
+  "20_the-teahouse",
+  "64_last-boat-lo-fi-b",
+  "67_good-morning-goodnight",
+  "69_closed-for-rain",
+  "70_after-hours",
+  "71_the-last-tram",
+  "72_summer-on-the-terrace",
+  "73_the-dressing-mirror"
  ],
  "others": [
-  "01_velvet-sorrow",
   "51_tarantella",
   "53_the-tabloids",
   "55_mahjong",
   "56_night-market",
   "57_the-ledger",
-  "58_urgent-telegram"
+  "58_urgent-telegram",
+  "60_last-dance-swing",
+  "65_foxtrot",
+  "66_hit-it-boys",
+  "68_we-dont-close",
+  "74_race-day",
+  "75_tell-him-im-out"
  ]
 }
